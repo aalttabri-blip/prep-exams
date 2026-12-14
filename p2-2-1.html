@@ -297,135 +297,73 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('4x + 8 = 4( x + 2 )'),
-    ans:0,
-    explain:'العامل المشترك الأكبر للحدين هو 4، وبالقسمة عليه:'+EQ(M('4x + 8 = 4( x + 2 )'))
-  },
+    math:M('4x + 8 = 4( x + 2 )')},
   { level:'easy', type:'mcq', pts:5,
     text:'العامل المشترك الأكبر للحدين التاليين هو:',
     math:M('15'+P('a','2')+'b ,  25a'+P('b','2')),
-    opts:[M('5'+P('a','2')+P('b','2')),M('5a'+P('b','2')),M('5ab'),M('15ab')],
-    ans:2,
-    explain:'ع.م.أ للأعداد '+M('15 , 25')+' هو 5، ولكل متغير نأخذ أصغر أس:'
-            +EQ(M('5ab'))
-  },
+    opts:[M('5'+P('a','2')+P('b','2')),M('5a'+P('b','2')),M('5ab'),M('15ab')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد العامل العددي المشترك الأكبر للحدين:',
-    math:M('20'+P('x','2')+' + 15x'),
-    ans:['5'], unit:'',
-    explain:'أكبر عدد يقسم العددين معًا هو 5:'+EQ(M('20'+P('x','2')+' + 15x'))+EQ(M('= 5x( 4x + 3 )'))
-  },
+    math:M('20'+P('x','2')+' + 15x'), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للحدود التالية هو:',
     math:M('5a + 5b − 5c'),
-    opts:[M('5( a + b − c )'),M('5( a + b + c )'),M('5( a − b − c )'),M('a( 5 + b − c )')],
-    ans:0,
-    explain:'العامل المشترك هو 5، ونقسم كل حد عليه:'+EQ(M('5a + 5b − 5c'))+EQ(M('= 5( a + b − c )'))
-  },
+    opts:[M('5( a + b − c )'),M('5( a + b + c )'),M('5( a − b − c )'),M('a( 5 + b − c )')]},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للحدين هو:',
     math:M(P('x','2')+' + 3x'),
-    opts:[M('x( x + 3x )'),M('3x( x + 1 )'),M(P('x','2')+'( 1 + 3 )'),M('x( x + 3 )')],
-    ans:3,
-    explain:'العامل المشترك هو x:'+EQ(M(P('x','2')+' + 3x = x( x + 3 )'))
-  },
+    opts:[M('x( x + 3x )'),M('3x( x + 1 )'),M(P('x','2')+'( 1 + 3 )'),M('x( x + 3 )')]},
   { level:'easy', type:'tf', pts:5,
-    text:'العبارة التالية صحيحة: العامل المشترك الأكبر للحدين '+M('6'+P('x','2'))+' و '+M('9'+P('x','3'))+' يساوي '+M('3'+P('x','3')),
-    ans:1,
-    explain:'لكل متغير نأخذ أصغر أس، وأصغر أس للمتغير x هو 2 لا 3، فالعامل هو '+M('3'+P('x','2'))+' وليس '+M('3'+P('x','3'))+'.'
-  },
+    text:'العبارة التالية صحيحة: العامل المشترك الأكبر للحدين '+M('6'+P('x','2'))+' و '+M('9'+P('x','3'))+' يساوي '+M('3'+P('x','3'))},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل تحليلًا تامًا للمقدار التالي هو:',
     math:M('12'+P('x','2')+'y − 16x'+P('y','3')),
-    opts:[M('4xy( 3x − 4y )'),M('4xy( 3x − 4'+P('y','2')+' )'),M('2xy( 6x − 8'+P('y','2')+' )'),M('4'+P('x','2')+'y( 3 − 4y )')],
-    ans:1,
-    explain:'ع.م.أ هو 4xy، وبالقسمة عليه:'+EQ(M('12'+P('x','2')+'y − 16x'+P('y','3')))+EQ(M('= 4xy( 3x − 4'+P('y','2')+' )'))
-  },
+    opts:[M('4xy( 3x − 4y )'),M('4xy( 3x − 4'+P('y','2')+' )'),M('2xy( 6x − 8'+P('y','2')+' )'),M('4'+P('x','2')+'y( 3 − 4y )')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد العامل المشترك الأكبر للأعداد التالية:',
-    math:M('8 , 12 , 20'),
-    ans:['4'], unit:'',
-    explain:'أكبر عدد يقسم الثلاثة معًا هو 4:'+EQ(M('8 = 4 × 2 , 12 = 4 × 3'))+EQ(M('20 = 4 × 5'))
-  },
+    math:M('8 , 12 , 20'), unit:''},
   { level:'medium', type:'num', pts:5,
     text:'باستخدام التحليل بإخراج العامل المشترك الأكبر أوجد قيمة المقدار التالي:',
-    math:M('38 × 24 − 38 × 14'),
-    ans:['380'], unit:'',
-    explain:'نأخذ 38 عاملًا مشتركًا:'+EQ(M('38 × 24 − 38 × 14'))+EQ(M('= 38( 24 − 14 )'))+EQ(M('38 × 10 = 380'))
-  },
+    math:M('38 × 24 − 38 × 14'), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للمقدار التالي هو:',
     math:M('−7a + 14b'),
-    ans:2,
-    opts:[M('7( a − 2b )'),M('−7( a + 2b )'),M('−7( a − 2b )'),M('7( 2b − a )')],
-    explain:'نأخذ العامل المشترك بإشارة سالبة كما في الحد الأول:'+EQ(M('−7a + 14b = −7( a − 2b )'))
-  },
+    opts:[M('7( a − 2b )'),M('−7( a + 2b )'),M('−7( a − 2b )'),M('7( 2b − a )')]},
   { level:'medium', type:'mcq', pts:5,
     text:'العامل المشترك الأكبر للحدين التاليين هو:',
     math:M('4'+P('x','2')+P('y','3')+' ,  6'+P('x','3')+P('y','2')),
-    opts:[M('2'+P('x','2')+P('y','2')),M('2'+P('x','3')+P('y','3')),M('2xy'),M('12'+P('x','3')+P('y','3'))],
-    ans:0,
-    explain:'ع.م.أ للأعداد '+M('4 , 6')+' هو 2، ولكل متغير أصغر أس:'+EQ(M('2'+P('x','2')+P('y','2')))
-  },
+    opts:[M('2'+P('x','2')+P('y','2')),M('2'+P('x','3')+P('y','3')),M('2xy'),M('12'+P('x','3')+P('y','3'))]},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للمقدار التالي هو:',
     math:M('x( 2x + 1 ) − 4( 2x + 1 )'),
-    opts:[M('( 2x + 1 )( x + 4 )'),M('4x( 2x + 1 )'),M('( 2x + 1 )( 4 − x )'),M('( 2x + 1 )( x − 4 )')],
-    ans:3,
-    explain:'القوس '+M('( 2x + 1 )')+' عامل مشترك في الحدين:'+EQ(M('( 2x + 1 )( x − 4 )'))
-  },
+    opts:[M('( 2x + 1 )( x + 4 )'),M('4x( 2x + 1 )'),M('( 2x + 1 )( 4 − x )'),M('( 2x + 1 )( x − 4 )')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد الحل الموجب للمعادلة التالية:',
-    math:M(P('x','2')+' − 7x = 0'),
-    ans:['7'], unit:'',
-    explain:'نحلل بإخراج x:'+EQ(M('x( x − 7 ) = 0'))+'فيأتي الحلان صفرًا وسبعة، والموجب هو 7.'
-  },
+    math:M(P('x','2')+' − 7x = 0'), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للمقدار التالي هو:',
     math:M('3a( c − d ) + 4b( c − d )'),
-    opts:[M('( c + d )( 3a + 4b )'),M('( c − d )( 3a + 4b )'),M('7ab( c − d )'),M('( c − d )( 3a − 4b )')],
-    ans:1,
-    explain:'القوس '+M('( c − d )')+' عامل مشترك:'+EQ(M('( c − d )( 3a + 4b )'))
-  },
+    opts:[M('( c + d )( 3a + 4b )'),M('( c − d )( 3a + 4b )'),M('7ab( c − d )'),M('( c − d )( 3a − 4b )')]},
   { level:'medium', type:'num', pts:5,
     text:'باستخدام التحليل بإخراج العامل المشترك الأكبر أوجد قيمة المقدار التالي:',
-    math:M('62 × 37 + 62 × 63'),
-    ans:['6200'], unit:'',
-    explain:'نأخذ 62 عاملًا مشتركًا:'+EQ(M('62 × 37 + 62 × 63'))+EQ(M('= 62( 37 + 63 )'))+EQ(M('62 × 100 = 6200'))
-  },
+    math:M('62 × 37 + 62 × 63'), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للمقدار التالي هو:',
     math:M(P('( x − 3 )','2')+' − x + 3'),
-    opts:[M('( x − 3 )( x + 4 )'),M('( x − 3 )( x − 3 )'),M('( x − 3 )( x − 4 )'),M('( x − 3 )( 4 − x )')],
-    ans:2,
-    explain:'نكتب '+M('−x + 3')+' على الصورة '+M('−( x − 3 )')+':'+EQ(M(P('( x − 3 )','2')+' − ( x − 3 )'))+EQ(M('= ( x − 3 )( x − 4 )'))
-  },
+    opts:[M('( x − 3 )( x + 4 )'),M('( x − 3 )( x − 3 )'),M('( x − 3 )( x − 4 )'),M('( x − 3 )( 4 − x )')]},
   { level:'hard', type:'num', pts:5,
     text:'باستخدام التحليل بإخراج العامل المشترك الأكبر أوجد قيمة المقدار التالي:',
-    math:M(P('75','2')+' + 13 × 75 + 75 × 12'),
-    ans:['7500'], unit:'',
-    explain:'العامل المشترك هو 75:'+EQ(M('75( 75 + 13 + 12 )'))+EQ(M('= 75 × 100'))+EQ(M('= 7500'))
-  },
+    math:M(P('75','2')+' + 13 × 75 + 75 × 12'), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'أوجد الحل الموجب للمعادلة التالية:',
-    math:M('5'+P('x','2')+' = 15x'),
-    ans:['3'], unit:'',
-    explain:'ننقل كل الحدود إلى طرف واحد ثم نحلل:'+EQ(M('5'+P('x','2')+' − 15x = 0'))+EQ(M('5x( x − 3 ) = 0'))+'فيأتي الحلان صفرًا وثلاثة، والموجب هو 3.'
-  },
+    math:M('5'+P('x','2')+' = 15x'), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'التحليل تحليلًا تامًا للمقدار التالي هو:',
     math:M('18'+P('x','2')+'y + 24x'+P('y','2')+' + 30'+P('x','2')+P('y','2')),
-    opts:[M('6xy( 3x + 4y + 5xy )'),M('6xy( 3x + 4y + 5 )'),M('6( 3'+P('x','2')+'y + 4x'+P('y','2')+' + 5'+P('x','2')+P('y','2')+' )'),M('2xy( 9x + 12y + 15xy )')],
-    ans:0,
-    explain:'ع.م.أ للأعداد '+M('18 , 24 , 30')+' هو 6، وللمتغيرات أصغر أس '+M('x')+' وأصغر أس '+M('y')+':'
-            +EQ(M('6xy( 3x + 4y + 5xy )'))
-  },
+    opts:[M('6xy( 3x + 4y + 5xy )'),M('6xy( 3x + 4y + 5 )'),M('6( 3'+P('x','2')+'y + 4x'+P('y','2')+' + 5'+P('x','2')+P('y','2')+' )'),M('2xy( 9x + 12y + 15xy )')]},
   { level:'hard', type:'num', pts:5,
     text:'مستطيل بعداه كما يلي، أوجد محيطه عند القيمة المعطاة:',
-    math:M('5x ,  x + 2 ,  x = 3'),
-    ans:['40'], unit:'',
-    explain:'المحيط يساوي ضعف مجموع البعدين:'+EQ(M('2( 5x + x + 2 )'))+EQ(M('= 2( 6x + 2 )'))+EQ(M('= 12x + 4'))+EQ(M('12 × 3 + 4 = 40'))
-  }
+    math:M('5x ,  x + 2 ,  x = 3'), unit:''}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -932,6 +870,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -953,13 +892,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-2-1';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
