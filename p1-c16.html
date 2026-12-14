@@ -291,122 +291,62 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'في التناسب '+M(F('2','5')+' = '+F('6','15'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.',
-    ans:0,
-    explain:'خاصية الضرب التبادلي: '+M('2 × 15 = 6 × 5')+'، والنتيجة واحدة في الطرفين.'
-  },
+    text:'في التناسب '+M(F('2','5')+' = '+F('6','15'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي من نواتج الضرب التالية تكون إشارته سالبة؟',
-    opts:[M('(8) × (2)'), M('(3) × (7)'), M('(−5) × (−6)'), M('(5) × (−7)')],
-    ans:3,
-    explain:'حاصل ضرب عددين مختلفين في الإشارة يكون سالبًا، وحاصل ضرب عددين متشابهين في الإشارة يكون موجبًا.'
-  },
+    opts:[M('(8) × (2)'), M('(3) × (7)'), M('(−5) × (−6)'), M('(5) × (−7)')]},
   { level:"easy", type:"mcq", pts:5,
     text:'المعادلة '+M('x² + 3x = 5')+' تكون:',
-    opts:['ليست معادلة خطية', 'معادلة خطية في متغير واحد', 'معادلة خطية في متغيرين', 'متباينة من الدرجة الأولى'],
-    ans:0,
-    explain:'المعادلة الخطية في متغير واحد أُسّ المتغير فيها يساوي 1، وفي '+M('x² + 3x = 5')+' يوجد حد أُسّه 2، فهي ليست خطية.'
-  },
+    opts:['ليست معادلة خطية', 'معادلة خطية في متغير واحد', 'معادلة خطية في متغيرين', 'متباينة من الدرجة الأولى']},
   { level:"easy", type:"tf", pts:5,
-    text:'مجموع النسب المئوية لجميع القطاعات في مخطط القطاعات الدائرية يساوي 100%.',
-    ans:0,
-    explain:'الدائرة كاملة تمثل 100%، ومجموع الزوايا المركزية 360°، إذن مجموع النسب المئوية للقطاعات 100%.'
-  },
+    text:'مجموع النسب المئوية لجميع القطاعات في مخطط القطاعات الدائرية يساوي 100%.'},
   { level:"easy", type:"tf", pts:5,
-    text:'يمكن رسم مثلث أطوال أضلاعه 2 سم و3 سم و6 سم.',
-    ans:1,
-    explain:'مجموع طولي أصغر ضلعين '+M('2 + 3 = 5')+' سم، وهو أصغر من طول الضلع الثالث 6 سم، فلا يمكن رسم المثلث.'
-  },
+    text:'يمكن رسم مثلث أطوال أضلاعه 2 سم و3 سم و6 سم.'},
   { level:"easy", type:"tf", pts:5,
-    text:'المضلع المنتظم جميع أضلاعه متساوية وجميع زواياه متساوية.',
-    ans:0,
-    explain:'هذا هو تعريف المضلع المنتظم: تتساوى أضلاعه وتتساوى زواياه، مثل المثلث المتساوي الأضلاع والمربع.'
-  },
+    text:'المضلع المنتظم جميع أضلاعه متساوية وجميع زواياه متساوية.'},
   { level:"easy", type:"mcq", pts:5,
     text:'النقطة '+M('(3 , −5)')+' تقع في الربع:',
-    opts:['الأول', 'الثاني', 'الثالث', 'الرابع'],
-    ans:3,
-    explain:'الربع الأول: الإحداثيان موجبان، والثاني: x سالب وy موجب، والثالث: الإحداثيان سالبان، والرابع: x موجب وy سالب. وهنا الإحداثيان مختلفان في الإشارة.'
-  },
+    opts:['الأول', 'الثاني', 'الثالث', 'الرابع']},
   { level:"medium", type:"num", pts:5,
     text:'مقياس رسم مخطط '+M('1 : 2000')+' والطول في المخطط 4 سم. فما الطول الحقيقي بالمتر؟',
-    ans:["80"],
-    unit:"متر",
-    explain:'الطول الحقيقي = '+M('4 × 2000 = 8000')+' سم، وبالتحويل إلى المتر: '+M(F('8000','100')+' = 80')+' متر.'
-  },
+    unit:"متر"},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري: '+M(F('1','2')+' × '+F('3','10')),
-    ans:["0.15"],
-    unit:"",
-    explain:'نضرب البسط في البسط والمقام في المقام: '+M(F('1','2')+' × '+F('3','10')+' = '+F('3','20')+' = 0.15')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'يوضح الجدول المقابل عدد أفراد عينة من الأسر وعدد الأبناء في كل أسرة. فما عدد الأسر في العينة؟',
-    ans:["19"],
     unit:"أسرة",
-    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "6", "7", "3", "3"]]},
-    explain:'عدد الأسر = مجموع التكرارات = '+M('6 + 7 + 3 + 3 = 19')+' أسرة.'
-  },
+    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "6", "7", "3", "3"]]}},
   { level:"medium", type:"num", pts:5,
     text:'زاويتان متجاورتان تقعان على مستقيم واحد، قياس إحداهما 55° والأخرى 90°. فما قياس الزاوية الثالثة المجاورة لهما على المستقيم نفسه؟',
-    ans:["35"],
-    unit:"°",
-    explain:'مجموع الزوايا المتجاورة على مستقيم واحد 180°، إذن القياس = '+M('180° − 55° − 90° = 35°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'في مثلث، قياسا زاويتين داخليتين غير مجاورتين لزاوية خارجة هما 45° و65°. فما قياس الزاوية الخارجة؟',
-    ans:["110"],
-    unit:"°",
-    explain:'قياس الزاوية الخارجة يساوي مجموع قياسي الزاويتين الداخليتين غير المجاورتين لها: '+M('45° + 65° = 110°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'في متوازي الأضلاع، قياس إحدى الزاويتين 75°. فما قياس الزاوية المجاورة لها على الضلع نفسه؟',
-    ans:["105"],
-    unit:"°",
-    explain:'كل زاويتين متتاليتين في متوازي الأضلاع متكاملتان (مجموعهما 180°)، إذن القياس = '+M('180° − 75° = 105°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'أوجد الإحداثي y لمنتصف القطعة AB حيث '+M('A(2 , −2)')+' و'+M('B(10 , 4)')+'.',
-    ans:["1"],
-    unit:"y =",
-    explain:'إحداثي المنتصف = متوسط الإحداثيين: '+M('y = '+F('−2 + 4','2')+' = 1')+'.'
-  },
+    unit:"y ="},
   { level:"hard", type:"num", pts:5,
     text:'في فصل عدد طلابه 22 طالبًا، يشترك 18 طالبًا في النشاط الرياضي و10 في النشاط الفني و6 في النشاطين معًا. فما عدد الطلاب المشتركين في نشاط واحد على الأقل؟',
-    ans:["22"],
-    unit:"طالبًا",
-    explain:'عدد المشتركين في نشاط واحد على الأقل = '+M('18 + 10 − 6 = 22')+'، لأن الطلاب المشتركين في النشاطين حُسبوا مرتين، فنطرح عددهم مرة واحدة.'
-  },
+    unit:"طالبًا"},
   { level:"hard", type:"num", pts:5,
     text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 25n + 30')+'، حيث n عدد الطلاب. فما تكلفة رحلة يشترك فيها 12 طالبًا؟',
-    ans:["330"],
-    unit:"جنيهًا",
-    explain:'نعوّض بـ '+M('n = 12')+': '+M('C = 25 × 12 + 30 = 300 + 30 = 330')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'الوسط الحسابي لـ 4 قيم يساوي 8. إذا أضفنا إليها القيمة 18، فما الوسط الحسابي الجديد؟',
-    ans:["10"],
-    unit:"",
-    explain:'مجموع القيم = '+M('8 × 4 = 32')+'، وبعد الإضافة = '+M('32 + 18 = 50')+'، والوسط الجديد = '+M(F('50','5')+' = 10')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'قطع مستقيم مستقيمين متوازيين، فكان قياسا زاويتين متناظرتين '+M('(3x + 15)°')+' و'+M('(105)°')+'. فما قيمة x؟',
-    ans:["30"],
-    unit:"x =",
-    explain:'الزاويتان المتناظرتان متساويتان: '+M('3x + 15 = 105')+'، ومنها '+M('3x = 90')+'، إذن '+M('x = '+F('90','3')+' = 30')+'.'
-  },
+    unit:"x ="},
   { level:"hard", type:"num", pts:5,
     text:'النسبة بين قياسات زوايا شكل رباعي '+M('1 : 1 : 2 : 2')+'. فما قياس أكبر زاوية؟',
-    ans:["120"],
-    unit:"°",
-    explain:'مجموع الأجزاء = '+M('1 + 1 + 2 + 2 = 6')+'، وقيمة الجزء = '+M(F('360','6')+' = 60')+'، وأكبر زاوية = '+M('2 × 60 = 120°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'مضلع منتظم قياس كل زاوية داخلة فيه 120°. فكم عدد أضلاعه؟',
-    ans:["6"],
-    unit:"ضلعًا",
-    explain:'نفرض عدد الأضلاع n: '+M(F('(n − 2) × 180','n')+' = 120')+'، وبالحل '+M('n = 6')+'.'
-  }
+    unit:"ضلعًا"}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -893,6 +833,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -914,13 +855,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c16';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
