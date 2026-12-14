@@ -321,120 +321,60 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:"easy", type:"num", pts:5,
     text:'أوجد قيمة: '+M(F('3⁵','3¹'))+' ؟',
-    ans:["81"],
-    unit:"",
-    explain:'نطرح الأسس: '+M(F('3⁵','3¹')+' = 3⁴ = 81')
-  },
+    unit:""},
   { level:"easy", type:"num", pts:5,
     text:'أوجد قيمة: '+M('2³ × 2²')+' ؟',
-    ans:["32"],
-    unit:"",
-    explain:'نجمع الأسس لأن الأساس واحد: '+M('2³ × 2² = 2⁵ = 32')
-  },
+    unit:""},
   { level:"easy", type:"mcq", pts:5,
     text:'إذا كانت '+M('<bdi dir="rtl">د</bdi>(<bdi dir="rtl">س</bdi>) = −2<bdi dir="rtl">س</bdi>² + 3<bdi dir="rtl">س</bdi> − 1')+' فإن منحنى الدالة:',
-    opts:['يفتح لأعلى وله قيمة عظمى', 'يفتح لأعلى وله قيمة صغرى', 'يفتح لأسفل وله قيمة صغرى', 'يفتح لأسفل وله قيمة عظمى'],
-    ans:3,
-    explain:'معامل '+M('<bdi dir="rtl">س</bdi>²')+' سالب ('+M('−2')+')، فاتجاه الفتحة لأسفل وللدالة قيمة عظمى.'
-  },
+    opts:['يفتح لأعلى وله قيمة عظمى', 'يفتح لأعلى وله قيمة صغرى', 'يفتح لأسفل وله قيمة صغرى', 'يفتح لأسفل وله قيمة عظمى']},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M(F('1','<bdi dir="rtl">س</bdi>')+' + '+F('1','<bdi dir="rtl">س</bdi>')+' = '+F('2','<bdi dir="rtl">س</bdi>²'))+'.'+'</div>',
-    ans:1,
-    explain:'خطأ: المقام واحد فنجمع البسطين: '+M(F('2','<bdi dir="rtl">س</bdi>'))+'.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M(F('1','<bdi dir="rtl">س</bdi>')+' + '+F('1','<bdi dir="rtl">س</bdi>')+' = '+F('2','<bdi dir="rtl">س</bdi>²'))+'.'+'</div>'},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'المضلعان المتشابهان متساويان في المساحة دائمًا.'+'</div>',
-    ans:1,
-    explain:'خطأ: التشابه يحافظ على الزوايا ويناسب الأضلاع، أما المساحة فتتغير بنسبة مربع معامل التشابه.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'المضلعان المتشابهان متساويان في المساحة دائمًا.'+'</div>'},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'التمدد الذي معامله '+M('<bdi dir="rtl">ك</bdi> = 1')+' يجعل الصورة منطبقة على الشكل الأصلي.'+'</div>',
-    ans:0,
-    explain:'صحيحة: عند '+M('<bdi dir="rtl">ك</bdi> = 1')+' لا يتغير أي طول أو موضع.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'التمدد الذي معامله '+M('<bdi dir="rtl">ك</bdi> = 1')+' يجعل الصورة منطبقة على الشكل الأصلي.'+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'في المثلث القائم، نسبة المجاور إلى الوتر تُسمّى:',
-    opts:['ظل الزاوية'+' '+'(ظا)', 'جيب التمام'+' '+'(جتا)', 'جيب الزاوية'+' '+'(جا)', 'قاطع الزاوية'+' '+'(قا)'],
-    ans:1,
-    explain:M(F('<bdi dir="rtl">المجاور</bdi>','<bdi dir="rtl">الوتر</bdi>'))+' هو جيب تمام الزاوية (جتا).'
-  },
+    opts:['ظل الزاوية'+' '+'(ظا)', 'جيب التمام'+' '+'(جتا)', 'جيب الزاوية'+' '+'(جا)', 'قاطع الزاوية'+' '+'(قا)']},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('<bdi dir="rtl">جا</bdi> 60° = '+F('1','2'))+'.'+'</div>',
-    ans:1,
-    explain:'خطأ: '+M('<bdi dir="rtl">جا</bdi> 60° = '+F(RT('3'),'2'))+'، و'+M('<bdi dir="rtl">جا</bdi> 30° = '+F('1','2'))+'.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('<bdi dir="rtl">جا</bdi> 60° = '+F('1','2'))+'.'+'</div>'},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'المستقيمان المتعامدان حاصل ضرب ميلهما يساوي −1.'+'</div>',
-    ans:0,
-    explain:'صحيحة، وهي شرط التعامد.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'المستقيمان المتعامدان حاصل ضرب ميلهما يساوي −1.'+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'معادلة المستقيم الذي ميله صفر ويمر بالنقطة (0 ، 5) هي:',
-    opts:[M('<bdi dir="rtl">ص</bdi> = 5<bdi dir="rtl">س</bdi>'), M('<bdi dir="rtl">ص</bdi> = 0'), M('<bdi dir="rtl">ص</bdi> = 5'), M('<bdi dir="rtl">س</bdi> = 5')],
-    ans:2,
-    explain:'الميل صفر يعني مستقيم أفقي موازٍ لمحور السينات، فمعادلته ص = 5.'
-  },
+    opts:[M('<bdi dir="rtl">ص</bdi> = 5<bdi dir="rtl">س</bdi>'), M('<bdi dir="rtl">ص</bdi> = 0'), M('<bdi dir="rtl">ص</bdi> = 5'), M('<bdi dir="rtl">س</bdi> = 5')]},
   { level:"medium", type:"mcq", pts:5,
     text:'عدد الأصفار الحقيقية للدالة '+M('<bdi dir="rtl">د</bdi>(<bdi dir="rtl">س</bdi>) = <bdi dir="rtl">س</bdi>² − 16')+' هو:',
-    opts:['صفران', 'ثلاثة أصفار', 'صفر واحد', 'لا يوجد صفر حقيقي'],
-    ans:0,
-    explain:'من '+M('<bdi dir="rtl">س</bdi>² = 16')+' نجد '+M('<bdi dir="rtl">س</bdi> = ±4')+'، أي صفران.'
-  },
+    opts:['صفران', 'ثلاثة أصفار', 'صفر واحد', 'لا يوجد صفر حقيقي']},
   { level:"medium", type:"num", pts:5,
     text:'إذا كانت '+M('<bdi dir="rtl">د</bdi>(<bdi dir="rtl">س</bdi>) = '+F('<bdi dir="rtl">س</bdi>² + 9','<bdi dir="rtl">س</bdi> + 1'))+' فأوجد '+M('<bdi dir="rtl">د</bdi>(2)'),
-    ans:["13/3"],
-    unit:"",
-    explain:'بالتعويض: '+M('<bdi dir="rtl">د</bdi>(2) = '+F('4 + 9','3')+' = '+F('13','3'))+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'إذا كان '+M('<bdi dir="rtl">س</bdi> = 2')+' فأوجد قيمة: '+M(F('5','<bdi dir="rtl">س</bdi>')+' + '+F('4','<bdi dir="rtl">س</bdi>')),
-    ans:["9/2"],
-    unit:"",
-    explain:'نجمع البسطين أولًا: '+M(F('5 + 4','2')+' = '+F('9','2'))+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'في المثلث القائم في الشكل، أوجد جا الزاوية المقابلة للضلع '+M('5 <bdi dir="rtl">سم</bdi>')+'.',
-    ans:["5/13"],
     unit:"",
-    fig2:{"k": "rt", "a": "5", "b": "12", "c": "13"},
-    explain:M('<bdi dir="rtl">جا</bdi> = '+F('<bdi dir="rtl">المقابل</bdi>','<bdi dir="rtl">الوتر</bdi>')+' = '+F('5','13'))+'.'
-  },
+    fig2:{"k": "rt", "a": "5", "b": "12", "c": "13"}},
   { level:"medium", type:"mcq", pts:5,
     text:'المستقيمان '+M('<bdi dir="rtl">ص</bdi> = 2<bdi dir="rtl">س</bdi> + 1')+' و '+M('<bdi dir="rtl">ص</bdi> = 2<bdi dir="rtl">س</bdi> − 3')+' :',
-    opts:['متعامدان', 'متقاطعان وغير متعامدين', 'متطابقان', 'متوازيان لأن ميلهما'+' '+M('2')],
-    ans:3,
-    explain:'الميلان متساويان (2) والجزء المقطوع مختلف، فهما متوازيان.'
-  },
+    opts:['متعامدان', 'متقاطعان وغير متعامدين', 'متطابقان', 'متوازيان لأن ميلهما'+' '+M('2')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد تباين البيانات: '+M('3 ، 3 ، 3'),
-    ans:["0"],
-    unit:"",
-    explain:'كل القيم تساوي المتوسط 3، فمجموع مربعات الانحرافات صفر، والتباين صفر.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'أوجد قيمة س: '+M('(3²)'+'<sup>'+'<bdi dir="rtl">س</bdi>'+'</sup>'+' = 3'+'<sup>'+'(<bdi dir="rtl">س</bdi> + 2)'+'</sup>'),
-    ans:["2"],
-    unit:"",
-    explain:'نوحّد الأساس: '+M('(3²)'+'<sup>'+'<bdi dir="rtl">س</bdi>'+'</sup>'+' = 3'+'<sup>'+'(2<bdi dir="rtl">س</bdi>)'+'</sup>')+'، فنجد '+M('2<bdi dir="rtl">س</bdi> = <bdi dir="rtl">س</bdi> + 2')+' ومنها '+M('<bdi dir="rtl">س</bdi> = 2')+'.'
-  },
+    unit:""},
   { level:"hard", type:"mcq", pts:5,
     text:'الدالتان '+M('<bdi dir="rtl">د</bdi>(<bdi dir="rtl">س</bdi>) = '+F('<bdi dir="rtl">س</bdi>² − 1','<bdi dir="rtl">س</bdi> − 1'))+' و '+M('<bdi dir="rtl">هـ</bdi>(<bdi dir="rtl">س</bdi>) = <bdi dir="rtl">س</bdi> + 1')+' :',
-    opts:['متساويتان لأن البسط يقبل الاختصار', 'لا تتساويان لأن المجالين مختلفان', 'متساويتان عند كل الأعداد الحقيقية', 'لا يمكن الحكم'],
-    ans:1,
-    explain:'بعد الاختصار تتشابه قاعدتا التعيين، لكن مجال د(س) يستبعد '+M('<bdi dir="rtl">س</bdi> = 1')+' فالمجالان مختلفان، فلا تتساويان.'
-  },
+    opts:['متساويتان لأن البسط يقبل الاختصار', 'لا تتساويان لأن المجالين مختلفان', 'متساويتان عند كل الأعداد الحقيقية', 'لا يمكن الحكم']},
   { level:"hard", type:"mcq", pts:5,
     text:'بعد الاختصار: '+M(F('<bdi dir="rtl">س</bdi>² − 4','<bdi dir="rtl">س</bdi> − 2'))+' =',
-    opts:[M(F('1','<bdi dir="rtl">س</bdi> + 2')), M('<bdi dir="rtl">س</bdi>² + 2'), M('<bdi dir="rtl">س</bdi> + 2'), M('<bdi dir="rtl">س</bdi> − 2')],
-    ans:2,
-    explain:'نحلل البسط: '+M('(<bdi dir="rtl">س</bdi> − 2)'+F('<bdi dir="rtl">س</bdi> + 2','<bdi dir="rtl">س</bdi> − 2')+' = <bdi dir="rtl">س</bdi> + 2')+' (مع '+M('<bdi dir="rtl">س</bdi> ≠ 2')+').'
-  },
+    opts:[M(F('1','<bdi dir="rtl">س</bdi> + 2')), M('<bdi dir="rtl">س</bdi>² + 2'), M('<bdi dir="rtl">س</bdi> + 2'), M('<bdi dir="rtl">س</bdi> − 2')]},
   { level:"hard", type:"num", pts:5,
     text:'مثلثان متشابهان نسبة التشابه بين ضلعيهما المتناظرين (الصغير إلى الكبير) '+M('3 : 4')+'. إذا كان الفرق بين مساحتيهما '+M('35 <bdi dir="rtl">سم</bdi>²')+' فما مساحة المثلث الصغير؟',
-    ans:["45"],
-    unit:"",
-    explain:'نسبة المساحتين '+M('9 : 16')+'، والفرق '+M('16 − 9 = 7')+' أجزاء تساوي '+M('35')+'، فالجزء الواحد '+M('5')+' ومساحة الصغير '+M('9 × 5 = 45')+' سم².'
-  }
+    unit:""}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -839,6 +779,8 @@ function fig5SVG(f){
 
 const MINS = 40;               // مدة الامتحان التراكمي
 const DURATION = MINS * 60;    // 22 دقيقة
+const API_URL = 'https://script.google.com/macros/s/AKfycbyaNqvbAUf-kta_NjJGNKbg2lV82-GUUmhVgFzdMMkSl8YLgdqpBYGL-s7RzhdC8Z8/exec';
+const EXAM_ID = 'p3-daily-2026-12-13';
 const STORE_KEY = 'exam_p3_daily_20261213_v1';
 
 /* ============================================================
@@ -1107,9 +1049,19 @@ function numDisp(x){
 
 function renderResult(){
   setHeader(true, 100);
-  const score = scoreNow();
-  const correct = QUESTIONS.filter((q,k)=>isCorrect(q, state.answers[k])).length;
-  const pct = Math.round(score / TOTAL_PTS * 100);
+  if(state.submitError){
+    screen.innerHTML = `<div class="card"><h2>تعذّر إرسال إجاباتك</h2>
+      <p class="lead">النتيجة بتتحسب على السيرفر، والاتصال ما نجحش. إجاباتك لسه محفوظة على جهازك.</p>
+      <button class="btn" id="retry">إعادة المحاولة</button></div>`;
+    el('retry').onclick = () => { state.submitError = false; render(); submit(); };
+    return;
+  }
+  const res = state.result || {score:0, total:TOTAL_PTS, items:[]};
+  const score = Number(res.score) || 0;
+  const total = Number(res.total) || TOTAL_PTS;
+  const pct = total ? Math.round(score / total * 100) : 0;
+  const byId = {}; (res.items || []).forEach(it => { byId[it.id] = it; });
+  const correct = (res.items || []).filter(it => it.ok).length;
   let msg = ICON.redo+' محتاج مراجعة الدرس من الأول';
   if(pct >= 90) msg = ICON.star+' ممتاز! أتقنت الدرس';
   else if(pct >= 75) msg = ICON.check+' جيد جدًا، راجع الأسئلة اللي غلطت فيها';
@@ -1118,7 +1070,7 @@ function renderResult(){
   screen.innerHTML = `
     <div class="card">
       <div class="score">
-        <div class="ring" style="--p:${pct}"><div style="text-align:center"><b>${pct}%</b><small>${score} من ${TOTAL_PTS}</small></div></div>
+        <div class="ring" style="--p:${pct}"><div style="text-align:center"><b>${pct}%</b><small>${score} من ${total}</small></div></div>
         <div class="txt">
           <b>${msg}</b>
           <span>إجابات صحيحة: ${correct} من ${QUESTIONS.length}</span>
@@ -1128,24 +1080,20 @@ function renderResult(){
       <div class="rlist">
         ${QUESTIONS.map((q,k)=>{
           const v = state.answers[k];
-          const ok = isCorrect(q, v);
+          const it = byId[k+1] || {};
+          const ok = it.ok === true;
           let yours = 'لم تُجب';
           if(answered(v)){
             if(q.type === 'mcq' || q.type === 'graph'){ const kk = Number(v); yours = (kk>=0 && kk<q.opts.length) ? (['أ','ب','ج','د'][kk] + ') ' + q.opts[kk]) : esc(String(v)); }
             else if(q.type === 'tf') yours = Number(v)===0 ? 'صواب' : 'خطأ';
             else yours = numDisp(v);
           }
-          let right = '';
-          if(q.type === 'mcq' || q.type === 'graph') right = ['أ','ب','ج','د'][q.ans] + ') ' + q.opts[q.ans];
-          else if(q.type === 'tf') right = q.ans===0 ? 'صواب' : 'خطأ';
-          else right = numDisp(q.ans[0]) + (q.unit ? ' ' + q.unit : '');
           return `<div class="ritem ${ok?'ok':'no'}">
             <div class="rhead"><span class="badge ${ok?'ok':'no'}">${ok?'صحيحة':'خطأ'}</span> السؤال ${k+1}</div>
             <div class="rq">${q.text}${q.math ? ' <span class="rm">'+q.math+'</span>' : ''}</div>
             ${figHTML(q)}
             <div class="ansline">إجابتك: <b>${yours}</b></div>
-            ${ok?'':`<div class="ansline">الإجابة الصحيحة: <b>${right}</b></div>`}
-            <div class="explain">${q.explain}</div>
+            <div class="explain">${it.explain || ''}</div>
           </div>`;
         }).join('')}
       </div>
@@ -1191,12 +1139,20 @@ function updateTimerUI(){
 }
 
 function submit(auto){
-  if(state.submitted) return;
-  state.submitted = true;
+  if(state.submitted || state.submitting) return;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  const payload = {exam:EXAM_ID, answers:{}};
+  QUESTIONS.forEach((q,k)=>{ const v=state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+  fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+    .then(r=>r.text())
+    .then(txt=>{
+      const data = JSON.parse(txt);
+      if(!data || data.ok !== true) throw new Error('server');
+      state.result = data; state.submitted = true; state.submitting = false;
+      storageClear(); state.screen = 'result'; render();
+    })
+    .catch(()=>{ state.submitting = false; state.submitError = true; render(); });
 }
 
 function resetAll(){
