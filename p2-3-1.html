@@ -297,130 +297,70 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('AB ≅ CD')+'<br>'+M('AB = CD'),
-    ans:0,
-    explain:'تطابق قطعتين مستقيمتين يعني تساوي طوليهما:'+EQ(M('AB = CD'))
-  },
+    math:M('AB ≅ CD')+'<br>'+M('AB = CD')},
   { level:'easy', type:'mcq', pts:5,
     text:'الرمز ≅ في الهندسة يُقرأ:',
-    opts:['يطابق','يشابه','يوازي','يعامد'],
-    ans:0,
-    explain:'الرمز ≅ يعني التطابق، أي تساوي الأطوال والقياسات المتناظرة.'
-  },
+    opts:['يطابق','يشابه','يوازي','يعامد']},
   { level:'easy', type:'num', pts:5,
     text:'الزاويتان A و B متطابقتان. أوجد قياس كل منهما.',
-    math:M('m( A ) = m( B )')+'<br>'+M('m( B ) = 45°'),
-    ans:['45'], unit:'°',
-    explain:'الزاويتان المتطابقتان متساويتان في القياس:'+EQ(M('m( A ) = 45°'))
-  },
+    math:M('m( A ) = m( B )')+'<br>'+M('m( B ) = 45°'), unit:'°'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي ليس من حالات تطابق المثلثين؟',
-    opts:['ثلاثة أضلاع','زاويتان والضلع المحصور بينهما','ضلعان وزاوية غير محصورة بينهما','وتر وضلع في مثلث قائم'],
-    ans:2,
-    explain:'ضلعان وزاوية غير محصورة بينهما لا يكفيان لضمان التطابق.'
-  },
+    opts:['ثلاثة أضلاع','زاويتان والضلع المحصور بينهما','ضلعان وزاوية غير محصورة بينهما','وتر وضلع في مثلث قائم']},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('A ≅ X')+'<br>'+M('m( A ) = m( X )'),
-    ans:0,
-    explain:'تطابق الزاويتين يعني تساوي قياسيهما.'
-  },
+    math:M('A ≅ X')+'<br>'+M('m( A ) = m( X )')},
   { level:'easy', type:'num', pts:5,
     text:'أوجد طول الضلع XY من التطابق التالي.',
-    math:M('AB ≅ XY , BC ≅ YZ , AC ≅ XZ')+'<br>'+M('AB = 9 سم'),
-    ans:['9'], unit:'سم',
-    explain:'الأضلاع المتناظرة متساوية في الطول:'+EQ(M('XY = AB = 9 سم'))
-  },
+    math:M('AB ≅ XY , BC ≅ YZ , AC ≅ XZ')+'<br>'+M('AB = 9 سم'), unit:'سم'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي زاوية تناظر الزاوية C في هذا التطابق؟',
     math:M('ABC ≅ XYZ'),
-    opts:['X','Z','Y','A'],
-    ans:1,
-    explain:'ترتيب الرؤوس في التطابق: الأول يقابل الأول، والثاني يقابل الثاني، والثالث يقابل الثالث.'+EQ(M('C ≅ Z'))
-  },
+    opts:['X','Z','Y','A']},
   { level:'easy', type:'mcq', pts:5,
     text:'أوجد قيمة x من التطابق التالي:',
     math:M('AB = 4x')+'<br>'+M('XY = 12 سم'),
-    opts:['2','4','12','3'],
-    ans:3,
-    explain:'الضلعان المتناظران متساويان:'+EQ(M('4x = 12'))+EQ(M('x = 3'))
-  },
+    opts:['2','4','12','3']},
   { level:'medium', type:'tf', pts:5,
     text:'إذا تحققت المعطيات التالية فإن المثلثين متطابقان:',
-    math:M('AB ≅ XY , BC ≅ YZ')+'<br>'+M('AC ≅ XZ'),
-    ans:0,
-    explain:'الحالة SSS: يتطابق المثلثان إذا تطابقت أضلاعهما الثلاثة المتناظرة.'
-  },
+    math:M('AB ≅ XY , BC ≅ YZ')+'<br>'+M('AC ≅ XZ')},
   { level:'medium', type:'mcq', pts:5,
     text:'أي حالة تثبت تطابق المثلثين في المعطيات التالية؟',
     math:M('AB ≅ XY')+'<br>'+M('∠B ≅ ∠Y , BC ≅ YZ'),
-    opts:['SSS','ASA','AAS','SAS'],
-    ans:3,
-    explain:'ضلعان والزاوية المحصورة بينهما، أي الحالة SAS.'
-  },
+    opts:['SSS','ASA','AAS','SAS']},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قياس الزاوية Z من التطابق التالي.',
-    math:M('ABC ≅ XYZ')+'<br>'+M('m( A ) = 50° , m( B ) = 60°'),
-    ans:['70'], unit:'°',
-    explain:'مجموع زوايا المثلث 180°:'+EQ(M('m( C ) = 180° − 110° = 70°'))+'والزاويتان المتناظرتان متساويتان.'
-  },
+    math:M('ABC ≅ XYZ')+'<br>'+M('m( A ) = 50° , m( B ) = 60°'), unit:'°'},
   { level:'medium', type:'mcq', pts:5,
     text:'أي عناصر تكفي لتطابق مثلثين قائمين؟',
-    opts:['وتر وضلع في أحدهما','ضلعان فقط','زاويتان حادتان','وتر فقط'],
-    ans:0,
-    explain:'هذه هي الحالة RHS: زاوية قائمة ووتر وضلع.'
-  },
+    opts:['وتر وضلع في أحدهما','ضلعان فقط','زاويتان حادتان','وتر فقط']},
   { level:'medium', type:'tf', pts:5,
     text:'إذا تحققت المعطيات التالية فإن المثلثين متطابقان:',
-    math:M('AB ≅ XY , AC ≅ XZ')+'<br>'+M('∠B ≅ ∠Y'),
-    ans:1,
-    explain:'العبارة خاطئة: ضلعان وزاوية غير محصورة بينهما لا يضمنان التطابق، ولهذا ليست من حالات التطابق.'
-  },
+    math:M('AB ≅ XY , AC ≅ XZ')+'<br>'+M('∠B ≅ ∠Y')},
   { level:'medium', type:'num', pts:5,
     text:'أوجد محيط المثلث XYZ من التطابق التالي.',
-    math:M('ABC ≅ XYZ')+'<br>'+M('AB = 6 , BC = 8 , AC = 10'),
-    ans:['24'], unit:'سم',
-    explain:'الأضلاع المتناظرة متساوية:'+EQ(M('XY = 6 , YZ = 8 , XZ = 10'))+'والمحيط '+M('6 + 8 + 10 = 24')+'.'
-  },
+    math:M('ABC ≅ XYZ')+'<br>'+M('AB = 6 , BC = 8 , AC = 10'), unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'أي حالة تثبت تطابق المثلثين في المعطيات التالية؟',
     math:M('∠B ≅ ∠Y , BC ≅ YZ')+'<br>'+M('∠C ≅ ∠Z'),
-    opts:['SSS','SAS','ASA','RHS'],
-    ans:2,
-    explain:'زاويتان والضلع المحصور بينهما، أي الحالة ASA.'
-  },
+    opts:['SSS','SAS','ASA','RHS']},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة y من التطابق التالي:',
-    math:M('ABC ≅ XYZ')+'<br>'+M('m( B ) = 2y , m( Y ) = 130°'),
-    ans:['65'], unit:'',
-    explain:'الزاويتان المتناظرتان متساويتان:'+EQ(M('2y = 130'))+EQ(M('y = 65'))
-  },
+    math:M('ABC ≅ XYZ')+'<br>'+M('m( B ) = 2y , m( Y ) = 130°'), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'أي حالة تثبت تطابق المثلثين ABD و CBD إذا كان BD ضلعًا مشتركًا؟',
     math:M('AB = CB , AD = CD'),
-    opts:['SAS','SSS','ASA','RHS'],
-    ans:1,
-    explain:'الأضلاع الثلاثة متناظرة ومتساوية، أي الحالة SSS.'
-  },
+    opts:['SAS','SSS','ASA','RHS']},
   { level:'hard', type:'mcq', pts:5,
     text:'محيط المثلث ABC يساوي 24 سم، والمثلثان متطابقان. أوجد طول الضلع الثالث في المثلث الثاني.',
     math:M('ABC ≅ XYZ')+'<br>'+M('XY = 7 , YZ = 9')+'<br>'+M('XZ = ?'),
-    opts:['8','6','10','7'],
-    ans:0,
-    explain:'الأضلاع المتناظرة متساوية:'+EQ(M('XZ = 24 − 7 − 9 = 8'))
-  },
+    opts:['8','6','10','7']},
   { level:'hard', type:'num', pts:5,
     text:'من التطابق التالي، أوجد قيمة المجموع المطلوب.',
-    math:M('x + y = ?')+'<br>'+M('ABC ≅ XYZ')+'<br>'+M('m( A ) = 3x , m( X ) = 75°')+'<br>'+M('m( B ) = 2y , m( Y ) = 50°'),
-    ans:['50'], unit:'',
-    explain:'الزوايا المتناظرة متساوية:'+EQ(M('3x = 75 , 2y = 50'))+EQ(M('x = 25 , y = 25'))+'ومجموعهما '+M('50')+'.'
-  },
+    math:M('x + y = ?')+'<br>'+M('ABC ≅ XYZ')+'<br>'+M('m( A ) = 3x , m( X ) = 75°')+'<br>'+M('m( B ) = 2y , m( Y ) = 50°'), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'المضلع ABEF صورة المضلع ABCD بالانعكاس في AB. أوجد قيمة y المطلوبة من المعطيات:',
-    math:M('m( ABE ) = 2y')+'<br>'+M('m( ABC ) = 130°'),
-    ans:['65'], unit:'',
-    explain:'الانعكاس يحافظ على قياسات الزوايا:'+EQ(M('2y = 130'))+EQ(M('y = 65'))
-  }
+    math:M('m( ABE ) = 2y')+'<br>'+M('m( ABC ) = 130°'), unit:''}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -926,6 +866,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -947,13 +888,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-3-1';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
