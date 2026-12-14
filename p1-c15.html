@@ -291,122 +291,62 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.',
-    ans:0,
-    explain:'مقياس الرسم يُكتب على صورة نسبة:'+M(F('الطول في الرسم','الطول الحقيقي'))+'، وهو ما يعني أن كل وحدة في الرسم تقابل عددًا من الوحدات في الحقيقة.'
-  },
+    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يمثل العدد '+M(F('7','10'))+' في صورة كسر عشري؟',
-    opts:[M('0.95'), M('0.7'), M('1.2'), M('7')],
-    ans:1,
-    explain:'نقسم البسط على المقام: '+M(F('7','10')+' = 0.7')+'.'
-  },
+    opts:[M('0.95'), M('0.7'), M('1.2'), M('7')]},
   { level:"easy", type:"tf", pts:5,
-    text:'المدى يتأثر بالقيم المتطرفة في البيانات.',
-    ans:0,
-    explain:'المدى يعتمد على أكبر قيمة وأصغر قيمة فقط، فأي قيمة متطرفة تزيده أو تنقصه، بخلاف الوسيط الذي لا يتأثر بها.'
-  },
+    text:'المدى يتأثر بالقيم المتطرفة في البيانات.'},
   { level:"easy", type:"tf", pts:5,
-    text:'الزاويتان المتقابلتان بالرأس متساويتان في القياس.',
-    ans:0,
-    explain:'عند تقاطع مستقيمين تتكون زاويتان متقابلتان بالرأس، وكل منهما مكملة للزاويتين المجاورتين لهما، فتكونان متساويتين.'
-  },
+    text:'الزاويتان المتقابلتان بالرأس متساويتان في القياس.'},
   { level:"easy", type:"tf", pts:5,
-    text:'يمكن رسم مثلث أطوال أضلاعه 2 سم و3 سم و6 سم.',
-    ans:1,
-    explain:'مجموع طولي أصغر ضلعين '+M('2 + 3 = 5')+' سم، وهو أصغر من طول الضلع الثالث 6 سم، فلا يمكن رسم المثلث.'
-  },
+    text:'يمكن رسم مثلث أطوال أضلاعه 2 سم و3 سم و6 سم.'},
   { level:"easy", type:"tf", pts:5,
-    text:'قطرا المعين متساويان في الطول دائمًا.',
-    ans:1,
-    explain:'قطرا المعين متعامدان وينصف كل منهما الآخر، لكنهما لا يكونان متساويين إلا في المربع.'
-  },
+    text:'قطرا المعين متساويان في الطول دائمًا.'},
   { level:"medium", type:"mcq", pts:5,
     text:'إذا كانت '+M('A = {4, 5, 6, 9}')+' و'+M('B = {2, 4, 5, 14}')+' فما المجموعة التي تعبّر عن '+M('A ∩ B')+'؟',
-    opts:[M('{4, 6, 9}'), M('{6, 9}'), M('{2, 4, 5, 6, 9, 14}'), M('{4, 5}')],
-    ans:3,
-    explain:'التقاطع '+M('A ∩ B')+' يضم العناصر المشتركة بين المجموعتين فقط، وهي '+M('{4, 5}')+'.'
-  },
+    opts:[M('{4, 6, 9}'), M('{6, 9}'), M('{2, 4, 5, 6, 9, 14}'), M('{4, 5}')]},
   { level:"medium", type:"mcq", pts:5,
     text:'ما أبسط صورة للمقدار: '+M('3x + 6x − 5x'),
-    opts:[M('4x'), M('14x'), M('4x²'), M('13x')],
-    ans:0,
-    explain:'الحدود متشابهة فنجمع معاملاتها: '+M('3 + 6 − 5 = 4')+'، إذن أبسط صورة '+M('4x')+'.'
-  },
+    opts:[M('4x'), M('14x'), M('4x²'), M('13x')]},
   { level:"medium", type:"num", pts:5,
     text:'يبين الجدول المقابل عدد الكتب التي قرأها طلاب فصل في شهر. فما الوسط الحسابي لعدد الكتب؟',
-    ans:["2"],
     unit:"كتاب",
-    table:{"head": ["عدد الكتب", "1", "2", "3", "4"], "rows": [["عدد الطلاب", "14", "5", "4", "5"]]},
-    explain:'مجموع حواصل الضرب = '+M('1 × 14 + 2 × 5 + 3 × 4 + 4 × 5 = 56')+'، وعدد الطلاب = '+M('28')+'، إذن الوسط = '+M(F('56','28')+' = 2')+' كتابًا.'
-  },
+    table:{"head": ["عدد الكتب", "1", "2", "3", "4"], "rows": [["عدد الطلاب", "14", "5", "4", "5"]]}},
   { level:"medium", type:"num", pts:5,
     text:'زاويتان متجاورتان تقعان على مستقيم واحد، قياس إحداهما 60° والأخرى 90°. فما قياس الزاوية الثالثة المجاورة لهما على المستقيم نفسه؟',
-    ans:["30"],
-    unit:"°",
-    explain:'مجموع الزوايا المتجاورة على مستقيم واحد 180°، إذن القياس = '+M('180° − 60° − 90° = 30°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'قطع مستقيم مستقيمين متوازيين، وكان قياس إحدى الزاويتين المتبادلتين داخليًا 57°. فما قياس الزاوية المتبادلة الأخرى؟',
-    ans:["57"],
-    unit:"°",
-    explain:'الزاويتان المتبادلتان داخليًا متساويتان عند توازي المستقيمين، إذن القياس 57°.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'في متوازي الأضلاع، قياس إحدى الزاويتين 115°. فما قياس الزاوية المجاورة لها على الضلع نفسه؟',
-    ans:["65"],
-    unit:"°",
-    explain:'كل زاويتين متتاليتين في متوازي الأضلاع متكاملتان (مجموعهما 180°)، إذن القياس = '+M('180° − 115° = 65°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'ما قياس الزاوية الداخلة الواحدة في مضلع منتظم عدد أضلاعه 9؟',
-    ans:["140"],
-    unit:"°",
-    explain:'مجموع الزوايا = '+M('(9 − 2) × 180° = 1260°')+'، وفي المضلع المنتظم تتساوى الزوايا، إذن كل زاوية = '+M(F('1260','9')+' = 140°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'قسّم شخص 840 جنيهًا بين أحمد وسارة بنسبة '+M('3 : 5')+'. فكم جنيهًا نصيب صاحب النصيب الأكبر؟',
-    ans:["525"],
-    unit:"جنيهًا",
-    explain:'مجموع الأجزاء = '+M('3 + 5 = 8')+'، وقيمة الجزء = '+M(F('840','8')+' = 105')+' جنيهًا، والنصيب الأكبر = '+M('5 × 105 = 525')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'كانت درجة الحرارة في أحد الأيام 4°، ثم انخفضت 11 درجات. فما درجة الحرارة الجديدة؟',
-    ans:["-7"],
-    unit:"°",
-    explain:'الانخفاض يعني الطرح: '+M('4 − 11 = −7')+'، فدرجة الحرارة الجديدة '+M('−7°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'أوجد حل المعادلة في '+M('Q')+': '+M(F('x','3')+' + 3 = 5'),
-    ans:["6"],
-    unit:"x =",
-    explain:'نطرح 3 من الطرفين: '+M(F('x','3')+' = 2')+'، ثم نضرب الطرفين في 3: '+M('x = 2 × 3 = 6')+'.'
-  },
+    unit:"x ="},
   { level:"hard", type:"num", pts:5,
     text:'يمثل مخطط القطاعات الدائرية المقابل مصروفات أسرة. فما قياس الزاوية المركزية لقطاع (أخرى)؟',
-    ans:["150"],
     unit:"°",
-    pie:{"items": [{"n": "الطعام", "v": "150°", "a": 150}, {"n": "الإيجار", "v": "60°", "a": 60}, {"n": "أخرى", "v": "؟", "a": 150}]},
-    explain:'مجموع الزوايا المركزية = 360°، إذن الزاوية = '+M('360° − (150° + 60°) = 150°')+'.'
-  },
+    pie:{"items": [{"n": "الطعام", "v": "150°", "a": 150}, {"n": "الإيجار", "v": "60°", "a": 60}, {"n": "أخرى", "v": "؟", "a": 150}]}},
   { level:"hard", type:"num", pts:5,
     text:'قطع مستقيم مستقيمين متوازيين، فكان قياسا زاويتين متناظرتين '+M('(3x + 30)°')+' و'+M('(105)°')+'. فما قيمة x؟',
-    ans:["25"],
-    unit:"x =",
-    explain:'الزاويتان المتناظرتان متساويتان: '+M('3x + 30 = 105')+'، ومنها '+M('3x = 75')+'، إذن '+M('x = '+F('75','3')+' = 25')+'.'
-  },
+    unit:"x ="},
   { level:"hard", type:"num", pts:5,
     text:'النسبة بين قياسات زوايا مثلث '+M('2 : 3 : 4')+'. فما قياس أكبر زاوية؟',
-    ans:["80"],
-    unit:"°",
-    explain:'مجموع الأجزاء = '+M('2 + 3 + 4 = 9')+'، وقيمة الجزء = '+M(F('180','9')+' = 20')+'، وأكبر زاوية = '+M('4 × 20 = 80°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'مضلع منتظم قياس كل زاوية داخلة فيه 140°. فكم عدد أضلاعه؟',
-    ans:["9"],
-    unit:"ضلعًا",
-    explain:'نفرض عدد الأضلاع n: '+M(F('(n − 2) × 180','n')+' = 140')+'، وبالحل '+M('n = 9')+'.'
-  }
+    unit:"ضلعًا"}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -893,6 +833,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -914,13 +855,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c15';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
