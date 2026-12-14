@@ -320,119 +320,59 @@ const ST = l => '<b class="st">'+l+'</b>';
 const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'العدد التالي عدد نسبي: '+M(RT('17'))+'</div>',
-    ans:1,
-    explain:'جذر '+M('17')+' ليس عددًا صحيحًا، ولا يمكن كتابته على صورة كسر، فهو عدد غير نسبي.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'العدد التالي عدد نسبي: '+M(RT('17'))+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'ناتج العملية التالية هو: '+M('3'+RT('7')+' + 4'+RT('7')),
-    opts:[M('8'+RT('7')), M('6'+RT('7')), M('7'+RT('7')), M('12'+RT('7'))],
-    ans:2,
-    explain:'الحدان متشابهان فنجمع المعاملين: '+M('3 + 4 = 7')+'، إذن الناتج '+M('7'+RT('7'))+'.'
-  },
+    opts:[M('8'+RT('7')), M('6'+RT('7')), M('7'+RT('7')), M('12'+RT('7'))]},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('2'+'<sup>'+'4'+'</sup>'+' × 2'+'<sup>'+'2'+'</sup>'+' = 2'+'<sup>'+'8'+'</sup>')+'</div>',
-    ans:1,
-    explain:'عند ضرب قوتين لهما الأساس نفسه نجمع الأسّين: '+M('2'+'<sup>'+'4'+'</sup>'+' × 2'+'<sup>'+'2'+'</sup>'+' = 2'+'<sup>'+'6'+'</sup>')+'.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('2'+'<sup>'+'4'+'</sup>'+' × 2'+'<sup>'+'2'+'</sup>'+' = 2'+'<sup>'+'8'+'</sup>')+'</div>'},
   { level:"easy", type:"num", pts:5,
     text:'إذا كان '+M('x² + 10x + 24 = (x + a)(x + b)')+' وكان a أكبر من b، فما قيمة a؟',
-    ans:["6"],
-    unit:"",
-    explain:'نبحث عن عددين حاصل ضربهما '+M('24')+' ومجموعهما '+M('10')+': '+M('6 <bdi dir="rtl">و</bdi> 4')+'، إذن a = '+M('6')+'.'
-  },
+    unit:""},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('x² − 2² = (x − 2)(x + 2)')+'</div>',
-    ans:0,
-    explain:'فرق بين مربعين يتحلل إلى (الأول − الثاني)(الأول + الثاني).'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('x² − 2² = (x − 2)(x + 2)')+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'الرمز ≅ في الهندسة يُقرأ:',
-    opts:['يشابه', 'يطابق', 'يوازي', 'يعامد'],
-    ans:1,
-    explain:'الرمز '+M('≅')+' يدل على التطابق: تساوي الأضلاع المتناظرة والزوايا المتناظرة.'
-  },
+    opts:['يشابه', 'يطابق', 'يوازي', 'يعامد']},
   { level:"easy", type:"num", pts:5,
     text:'في مثلث قائم الزاوية طولا ضلعيه القائمين '+M('6')+' و'+M('8')+' سم. أوجد طول الوتر.',
-    ans:["10"],
-    unit:"",
-    explain:'فيثاغورس: '+M('6² + 8² = 100')+'، إذن الوتر '+M('10')+' سم.'
-  },
+    unit:""},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'متوسط المثلث هو القطعة المستقيمة الواصلة بين رأس المثلث ومنتصف الضلع المقابل له.'+'</div>',
-    ans:0,
-    explain:'هذا هو تعريف متوسط المثلث، ولكل مثلث ثلاثة متوسطات تتقاطع في نقطة واحدة.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'متوسط المثلث هو القطعة المستقيمة الواصلة بين رأس المثلث ومنتصف الضلع المقابل له.'+'</div>'},
   { level:"medium", type:"mcq", pts:5,
     text:'العدد التالي في أبسط صورة هو: '+M(CR('135')),
-    opts:[M('3'+CR('5')), M('6'+CR('5')), M('3'+CR('125')), M(CR('135'))],
-    ans:0,
-    explain:'نكتب '+M('135')+' = '+M('27 × 5')+'، و'+M(CR('27'))+' = '+M('3')+'، إذن الناتج '+M('3'+CR('5'))+'.'
-  },
+    opts:[M('3'+CR('5')), M('6'+CR('5')), M('3'+CR('125')), M(CR('135'))]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد العامل العددي المشترك الأكبر للحدين:',
-    ans:["2"],
-    unit:"",
-    explain:'أكبر عامل عددي مشترك بين '+M('16')+' و'+M('30')+' هو '+M('2')+'.'
-  },
+    unit:""},
   { level:"medium", type:"mcq", pts:5,
     text:'التحليل الصحيح للمقدار التالي هو: '+M('9x² + 18x + 9'),
-    opts:[M('(9x + 9)²'), M('(3x + 3)(3x − 3)'), M('(3x − 3)²'), M('(3x + 3)²')],
-    ans:3,
-    explain:'الطرفان مربعان: '+M('9x² = (3x)²')+' و'+M('9 = 3²')+'، والأوسط '+M('2 × 3x × 3')+'، إذن '+M('(3x + 3)²')+'.'
-  },
+    opts:[M('(9x + 9)²'), M('(3x + 3)(3x − 3)'), M('(3x − 3)²'), M('(3x + 3)²')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد قيمة المقدار التالي عند x = '+M('4')+': '+M('x² + 4x + 4'),
-    ans:["36"],
-    unit:"",
-    explain:'بالتحليل: '+M('(x + 2)(x + 2)')+'، وعند x = '+M('4')+': '+M('6 × 6 = 36')+'.'
-  },
+    unit:""},
   { level:"medium", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا كان في مثلثين: ضلعان متناظران متساويان والزاوية المحصورة بينهما متساوية، فإن المثلثين متطابقان.'+'</div>',
-    ans:0,
-    explain:'هذه حالة التطابق (ض.ز.ض): ضلعان والزاوية المحصورة بينهما.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا كان في مثلثين: ضلعان متناظران متساويان والزاوية المحصورة بينهما متساوية، فإن المثلثين متطابقان.'+'</div>'},
   { level:"medium", type:"mcq", pts:5,
     text:'مثلث أطوال أضلاعه '+M('8')+'، '+M('15')+'، '+M('17')+' يكون:',
-    opts:['متساوي الأضلاع', 'حاد الزوايا', 'منفرج الزاوية', 'قائم الزاوية'],
-    ans:3,
-    explain:'بما أن '+M('8² + 15² = 17²')+'، فالعكس صحيح والمثلث قائم الزاوية.'
-  },
+    opts:['متساوي الأضلاع', 'حاد الزوايا', 'منفرج الزاوية', 'قائم الزاوية']},
   { level:"medium", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا قطع مستقيم مستقيمين متوازيين فإن الزوايا المتناظرة متكاملة.'+'</div>',
-    ans:1,
-    explain:'خطأ: الزوايا المتناظرة متساوية، والمتكاملة هي الزوايا الداخلية في جهة واحدة.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا قطع مستقيم مستقيمين متوازيين فإن الزوايا المتناظرة متكاملة.'+'</div>'},
   { level:"medium", type:"mcq", pts:5,
     text:'في المثلث المتساوي الساقين، الضلع الذي لا يشترك في التساوي يُسمّى:',
-    opts:['الوتر', 'أطول ضلع دائمًا', 'الضلع الثالث', 'أحد الضلعين المتساويين'],
-    ans:2,
-    explain:'الضلعان المتساويان هما الساقان، والثالث هو القاعدة.'
-  },
+    opts:['الوتر', 'أطول ضلع دائمًا', 'الضلع الثالث', 'أحد الضلعين المتساويين']},
   { level:"hard", type:"num", pts:5,
     text:'أوجد مجموع الأعداد الصحيحة في المجموعة التالية: '+M('[−2 , 2]'),
-    ans:["0"],
-    unit:"",
-    explain:'الأعداد الصحيحة من '+M('−2')+' إلى '+M('2')+' مجموعها '+M('0')+'.'
-  },
+    unit:""},
   { level:"easy", type:"num", pts:5,
     text:'في الشكل، مستقيمان متوازيان وقاطعهما. إذا كان قياس إحدى الزاويتين المتناظرتين '+M('45°')+'، فما قياس الزاوية المتناظرة لها؟',
-    ans:["45"],
-    unit:"°",
-    explain:'الزاويتان المتناظرتان متساويتان عند التوازي، إذن القياس '+M('45°')+'.'
-  },
+    unit:"°"},
   { level:"easy", type:"num", pts:5,
     text:'كم متوسطًا في المثلث؟',
-    ans:["3"],
-    unit:"",
-    explain:'لكل رأس متوسط واحد، وللمثلث ثلاثة رؤوس، إذن له ثلاثة متوسطات.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'مثلث متساوي الساقين محيطه '+M('22')+' سم وطول قاعدته '+M('6')+' سم. أوجد طول أحد الساقين.',
-    ans:["8"],
-    unit:"",
-    explain:'المحيط = 2 × الساق + القاعدة، إذن '+M('2 ×')+' '+'الساق'+' '+M('= 22 − 6 = 16')+'، فالساق '+M('8')+' سم.'
-  }
+    unit:""}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -1167,6 +1107,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1188,13 +1129,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-daily-2026-12-13';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
