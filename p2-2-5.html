@@ -297,133 +297,73 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('6'+P('x','2')+' + 9x =')+'<br>'+M('3x( 2x + 3 )'),
-    ans:0,
-    explain:'نأخذ العامل المشترك الأكبر:'+EQ(M('6'+P('x','2')+' + 9x = 3x( 2x + 3 )'))
-  },
+    math:M('6'+P('x','2')+' + 9x =')+'<br>'+M('3x( 2x + 3 )')},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي يساوي المقدار التالي بعد الفك؟',
     math:M('( 5 + a )( x + y )'),
-    opts:[M('5x + 5y + ax + ay'),M('5x + 5a + xy + ay'),M('5xy + 5a + ax + ay'),M('5x + 5y + ax + xy')],
-    ans:0,
-    explain:'نضرب كل حد في القوس الأول بكل حد في الثاني:'+EQ(M('5x + 5y + ax + ay'))
-  },
+    opts:[M('5x + 5y + ax + ay'),M('5x + 5a + xy + ay'),M('5xy + 5a + ax + ay'),M('5x + 5y + ax + xy')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد قيمة المجهول من المعطيين التاليين.',
-    math:M('a + b = 9 , ax + bx = 45')+'<br>'+M('x = ?'),
-    ans:['5'], unit:'',
-    explain:'نأخذ '+M('x')+' عاملًا مشتركًا:'+EQ(M('x( a + b ) = 45'))+'ومنه '+M('9x = 45')+' إذن '+M('x = 5')+'.'
-  },
+    math:M('a + b = 9 , ax + bx = 45')+'<br>'+M('x = ?'), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('2ab + 6a + 5b + 15'),
-    opts:[M('( 2a + 3 )( b + 5 )'),M('( 2a + 5 )( b + 3 )'),M('( 2a + 15 )( b + 1 )'),M('( a + 5 )( 2b + 3 )')],
-    ans:1,
-    explain:'نجمع كل حدين ونأخذ العامل المشترك:'+EQ(M('2a( b + 3 ) + 5( b + 3 )'))+'ثم '+EQ(M('( 2a + 5 )( b + 3 )'))
-  },
+    opts:[M('( 2a + 3 )( b + 5 )'),M('( 2a + 5 )( b + 3 )'),M('( 2a + 15 )( b + 1 )'),M('( a + 5 )( 2b + 3 )')]},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','2')+' + 7x + 12 =')+'<br>'+M('( x + 2 )( x + 6 )'),
-    ans:1,
-    explain:'نفك الطرف الأيمن:'+EQ(M('( x + 2 )( x + 6 ) =')+'<br>'+M(P('x','2')+' + 8x + 12'))+'والحد الأوسط هنا '+M('8x')+' لا '+M('7x')+'.'
-  },
+    math:M(P('x','2')+' + 7x + 12 =')+'<br>'+M('( x + 2 )( x + 6 )')},
   { level:'easy', type:'num', pts:5,
     text:'استخدم العامل المشترك لتوجد قيمة المقدار التالي:',
-    math:M('8 × 37 + 8 × 13'),
-    ans:['400'], unit:'',
-    explain:'العامل المشترك 8:'+EQ(M('8 × ( 37 + 13 ) = 8 × 50'))+'إذن القيمة '+M('400')+'.'
-  },
+    math:M('8 × 37 + 8 × 13'), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'أي المقادير التالية يحلل إلى المقدار التالي؟',
     math:M('( x + 2 )( '+P('x','2')+' + 5 )'),
-    opts:[M(P('x','3')+' + 5'+P('x','2')+' + 2x + 10'),M(P('x','3')+' + 2'+P('x','2')+' + 5x − 10'),M(P('x','3')+' + 2'+P('x','2')+' + 5x + 10'),M(P('x','3')+' − 2'+P('x','2')+' + 5x + 10')],
-    ans:2,
-    explain:'نفك القوسين:'+EQ(M('( x + 2 )( '+P('x','2')+' + 5 )'))+'ثم '+EQ(M(P('x','3')+' + 2'+P('x','2')+' + 5x + 10'))
-  },
+    opts:[M(P('x','3')+' + 5'+P('x','2')+' + 2x + 10'),M(P('x','3')+' + 2'+P('x','2')+' + 5x − 10'),M(P('x','3')+' + 2'+P('x','2')+' + 5x + 10'),M(P('x','3')+' − 2'+P('x','2')+' + 5x + 10')]},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي يساوي المقدار المطلوب؟',
     math:M('x − y = 4')+'<br>'+M('5x − 5y = ?'),
-    opts:[M('5x − y'),M('x − 5y'),M('5( x + y )'),M('5( x − y )')],
-    ans:3,
-    explain:'نأخذ 5 عاملًا مشتركًا:'+EQ(M('5x − 5y = 5( x − y )'))+'وقيمتها 20.'
-  },
+    opts:[M('5x − y'),M('x − 5y'),M('5( x + y )'),M('5( x − y )')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','3')+' − 3'+P('x','2')+' + 2x − 6 =')+'<br>'+M('( x − 3 )( '+P('x','2')+' − 2 )'),
-    ans:1,
-    explain:'التحليل الصحيح:'+EQ(M('( x − 3 )( '+P('x','2')+' + 2 )'))+'لأن الحد '+M('+2x')+' يبقى موجبًا.'
-  },
+    math:M(P('x','3')+' − 3'+P('x','2')+' + 2x − 6 =')+'<br>'+M('( x − 3 )( '+P('x','2')+' − 2 )')},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('6'+P('x','2')+' + 11x + 4'),
-    opts:[M('( 2x + 4 )( 3x + 1 )'),M('( 2x + 1 )( 3x + 4 )'),M('( 6x + 1 )( x + 4 )'),M('( 3x + 2 )( 2x + 2 )')],
-    ans:1,
-    explain:'نبحث عن عددين حاصل ضربهما '+M('6 × 4 = 24')+' ومجموعهما 11، وهما 3 و 8:'+EQ(M('6'+P('x','2')+' + 3x + 8x + 4'))+'ثم '+EQ(M('( 2x + 1 )( 3x + 4 )'))
-  },
+    opts:[M('( 2x + 4 )( 3x + 1 )'),M('( 2x + 1 )( 3x + 4 )'),M('( 6x + 1 )( x + 4 )'),M('( 3x + 2 )( 2x + 2 )')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي من المعطيين.',
-    math:M('x + y = 6 , xy = 8')+'<br>'+M(P('x','2')+'y + x'+P('y','2')),
-    ans:['48'], unit:'',
-    explain:'نأخذ '+M('xy')+' عاملًا مشتركًا:'+EQ(M('xy( x + y ) = 8 × 6 = 48'))
-  },
+    math:M('x + y = 6 , xy = 8')+'<br>'+M(P('x','2')+'y + x'+P('y','2')), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'أي مما يلي يساوي المقدار التالي بعد الفك؟',
     math:M('( x − 2y )( x + 2y − 5 )'),
-    opts:[M(P('x','2')+' − 4'+P('y','2')+' − 5x + 10y'),M(P('x','2')+' − 4'+P('y','2')+' − 5x − 10y'),M(P('x','2')+' + 4'+P('y','2')+' − 5x + 10y'),M(P('x','2')+' − 4'+P('y','2')+' + 5x − 10y')],
-    ans:0,
-    explain:'نضرب كل حد:'+EQ(M(P('x','2')+' − 4'+P('y','2')+' − 5x + 10y'))
-  },
+    opts:[M(P('x','2')+' − 4'+P('y','2')+' − 5x + 10y'),M(P('x','2')+' − 4'+P('y','2')+' − 5x − 10y'),M(P('x','2')+' + 4'+P('y','2')+' − 5x + 10y'),M(P('x','2')+' − 4'+P('y','2')+' + 5x − 10y')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('4'+P('x','2')+' − 9'+P('y','2')+' + 2x − 3y =')+'<br>'+M('( 2x − 3y )( 2x + 3y + 1 )'),
-    ans:0,
-    explain:'نفك فرق المربعين ثم نأخذ العامل المشترك:'+EQ(M('( 2x − 3y )( 2x + 3y )'))+EQ(M('+ ( 2x − 3y )'))
-  },
+    math:M('4'+P('x','2')+' − 9'+P('y','2')+' + 2x − 3y =')+'<br>'+M('( 2x − 3y )( 2x + 3y + 1 )')},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي عند القيم المعطاة.',
-    math:M('a = 4 , b = 3')+'<br>'+M(P('a','3')+' + '+P('a','2')+'b + a'+P('b','2')+' + '+P('b','3')),
-    ans:['175'], unit:'',
-    explain:'نأخذ عاملًا مشتركًا من كل حدين:'+EQ(M(P('a','2')+'( a + b ) + '+P('b','2')+'( a + b )'))+'ثم '+EQ(M('( a + b )( '+P('a','2')+' + '+P('b','2')+' )'))+EQ(M('= 7 × 25 = 175'))
-  },
+    math:M('a = 4 , b = 3')+'<br>'+M(P('a','3')+' + '+P('a','2')+'b + a'+P('b','2')+' + '+P('b','3')), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','3')+' + 2'+P('x','2')+' + 3x + 6'),
-    opts:[M('( x + 3 )( '+P('x','2')+' + 2 )'),M('( x + 6 )( '+P('x','2')+' + 1 )'),M('( x + 2 )( '+P('x','2')+' + 3 )'),M('( x + 1 )( '+P('x','2')+' + 6 )')],
-    ans:2,
-    explain:'نأخذ '+M(P('x','2'))+' من الحدين الأولين و3 من الأخيرين:'+EQ(M(P('x','2')+'( x + 2 ) + 3( x + 2 )'))+'ثم '+EQ(M('( x + 2 )( '+P('x','2')+' + 3 )'))
-  },
+    opts:[M('( x + 3 )( '+P('x','2')+' + 2 )'),M('( x + 6 )( '+P('x','2')+' + 1 )'),M('( x + 2 )( '+P('x','2')+' + 3 )'),M('( x + 1 )( '+P('x','2')+' + 6 )')]},
   { level:'medium', type:'num', pts:5,
     text:'إذا كان المقدار التالي يقبل التحليل على الصورة المجاورة، فأوجد قيمة k.',
-    math:M(P('x','2')+' + kx + 20 =')+'<br>'+M('( x + 4 )( x + 5 )'),
-    ans:['9'], unit:'',
-    explain:'نفك الطرف الأيمن:'+EQ(M('( x + 4 )( x + 5 ) =')+'<br>'+M(P('x','2')+' + 9x + 20'))+'إذن '+M('k = 9')+'.'
-  },
+    math:M(P('x','2')+' + kx + 20 =')+'<br>'+M('( x + 4 )( x + 5 )'), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'بإكمال المربع، التحليل الصحيح للمقدار التالي هو:',
     math:M('4'+P('x','4')+' + '+P('y','4')),
-    opts:[M('( 2'+P('x','2')+' + '+P('y','2')+' )( 2'+P('x','2')+' − '+P('y','2')+' )'),M(P('( 2'+P('x','2')+' + '+P('y','2')+' )','2')),M('( 2'+P('x','2')+' + 2xy − '+P('y','2')+' )( 2'+P('x','2')+' − 2xy − '+P('y','2')+' )'),M('( 2'+P('x','2')+' + 2xy + '+P('y','2')+' )( 2'+P('x','2')+' − 2xy + '+P('y','2')+' )')],
-    ans:3,
-    explain:'نضيف ونطرح الحد الأوسط:'+EQ(M(P('( 2'+P('x','2')+' + '+P('y','2')+' )','2')+' − '+P('( 2xy )','2')))+'وهذا فرق مربعين.'
-  },
+    opts:[M('( 2'+P('x','2')+' + '+P('y','2')+' )( 2'+P('x','2')+' − '+P('y','2')+' )'),M(P('( 2'+P('x','2')+' + '+P('y','2')+' )','2')),M('( 2'+P('x','2')+' + 2xy − '+P('y','2')+' )( 2'+P('x','2')+' − 2xy − '+P('y','2')+' )'),M('( 2'+P('x','2')+' + 2xy + '+P('y','2')+' )( 2'+P('x','2')+' − 2xy + '+P('y','2')+' )')]},
   { level:'hard', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','2')+' − 4'+P('y','2')+' − 6x + 9'),
-    opts:[M('( x + 3 − 2y )( x + 3 + 2y )'),M('( x − 3 − 2y )( x − 3 + 2y )'),M('( x − 3 − 2y )( x + 3 − 2y )'),M('( x − 2y )( x + 3 )')],
-    ans:1,
-    explain:'نرتب الحدود:'+EQ(M('( '+P('x','2')+' − 6x + 9 ) − 4'+P('y','2')))+'ثم '+EQ(M(P('( x − 3 )','2')+' − '+P('( 2y )','2')))+'وهذا فرق مربعين.'
-  },
+    opts:[M('( x + 3 − 2y )( x + 3 + 2y )'),M('( x − 3 − 2y )( x − 3 + 2y )'),M('( x − 3 − 2y )( x + 3 − 2y )'),M('( x − 2y )( x + 3 )')]},
   { level:'hard', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي من المعطيين.',
-    math:M('x − 3y = 5 , x − 3z = 7')+'<br>'+M(P('x','2')+' − 3xz − 3xy + 9yz'),
-    ans:['35'], unit:'',
-    explain:'بالتقسيم:'+EQ(M('x( x − 3z ) − 3y( x − 3z )'))+'ثم '+EQ(M('( x − 3z )( x − 3y )'))+EQ(M('= 7 × 5 = 35'))
-  },
+    math:M('x − 3y = 5 , x − 3z = 7')+'<br>'+M(P('x','2')+' − 3xz − 3xy + 9yz'), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي عند القيم المعطاة.',
-    math:M('x = 12 , y = 2')+'<br>'+M('2'+P('x','3')+' − 2'+P('x','2')+'y − 2x'+P('y','2')+' + 2'+P('y','3')),
-    ans:['2800'], unit:'',
-    explain:'نأخذ 2 عاملًا مشتركًا ثم من كل حدين عاملًا مشتركًا:'+EQ(M(P('x','2')+'( x − y ) − '+P('y','2')+'( x − y )'))+EQ(M('= ( x − y )( '+P('x','2')+' − '+P('y','2')+' )'))+EQ(M('= 2 × 10 × 140 = 2800'))
-  }
+    math:M('x = 12 , y = 2')+'<br>'+M('2'+P('x','3')+' − 2'+P('x','2')+'y − 2x'+P('y','2')+' + 2'+P('y','3')), unit:''}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -930,6 +870,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -951,13 +892,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-2-5';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
