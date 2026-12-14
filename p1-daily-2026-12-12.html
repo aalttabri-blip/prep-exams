@@ -314,121 +314,61 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'في التناسب '+M(F('5','7')+' = '+F('10','14'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'+'</div>',
-    ans:0,
-    explain:'خاصية الضرب التبادلي: '+M('5 × 14 = 10 × 7')+'، والنتيجة واحدة في الطرفين.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'في التناسب '+M(F('5','7')+' = '+F('10','14'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يعبّر عن المجموعة {3, 4, 8, 11} بطريقة السرد (القائمة)؟',
-    opts:[M('{3, 4, 8}'), M('{3, 4, 8, 11, 11}'), M('{3, 4, 8, 11}'), M('{3, 4, 8, 11} (1)')],
-    ans:2,
-    explain:'طريقة السرد تعني كتابة عناصر المجموعة بين قوسين معقوفين، وكل عنصر مرة واحدة فقط، دون تغيير العناصر.'
-  },
+    opts:[M('{3, 4, 8}'), M('{3, 4, 8, 11, 11}'), M('{3, 4, 8, 11}'), M('{3, 4, 8, 11} (1)')]},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يمثل العدد '+M(F('3','4'))+' في صورة كسر عشري؟',
-    opts:[M('1.25'), M('0.75'), M('7.5'), M('1')],
-    ans:1,
-    explain:'نقسم البسط على المقام: '+M(F('3','4')+' = 0.75')+'.'
-  },
+    opts:[M('1.25'), M('0.75'), M('7.5'), M('1')]},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.'+'</div>',
-    ans:0,
-    explain:'هذه خاصية الجمع للمساواة: إضافة العدد نفسه إلى الطرفين تحافظ على صحة المعادلة، وكذلك الطرح والضرب والقسمة (على عدد غير صفر).'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.'+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'الزاوية التي قياسها 89° هي زاوية:',
-    opts:['حادة', 'قائمة', 'منفرجة', 'مستقيمة'],
-    ans:0,
-    explain:'الزاوية الحادة أقل من 90°، والقائمة تساوي 90°، والمنفرجة أكبر من 90° وأقل من 180°، والمستقيمة تساوي 180°.'
-  },
+    opts:['حادة', 'قائمة', 'منفرجة', 'مستقيمة']},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'في التناسب '+M(F('3','4')+' = '+F('6','8'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'+'</div>',
-    ans:0,
-    explain:'خاصية الضرب التبادلي: '+M('3 × 8 = 6 × 4')+'، والنتيجة واحدة في الطرفين.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'في التناسب '+M(F('3','4')+' = '+F('6','8'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'+'</div>'},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'قطرا المعين متساويان في الطول دائمًا.'+'</div>',
-    ans:1,
-    explain:'قطرا المعين متعامدان وينصف كل منهما الآخر، لكنهما لا يكونان متساويين إلا في المربع.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'قطرا المعين متساويان في الطول دائمًا.'+'</div>'},
   { level:"easy", type:"mcq", pts:5,
     text:'النقطة '+M('(6 , −5)')+' تقع في الربع:',
-    opts:['الأول', 'الثاني', 'الثالث', 'الرابع'],
-    ans:3,
-    explain:'الربع الأول: الإحداثيان موجبان، والثاني: x سالب وy موجب، والثالث: الإحداثيان سالبان، والرابع: x موجب وy سالب. وهنا الإحداثيان مختلفان في الإشارة.'
-  },
+    opts:['الأول', 'الثاني', 'الثالث', 'الرابع']},
   { level:"medium", type:"num", pts:5,
     text:'مقياس رسم مخطط '+M('1 : 10000')+' والطول في المخطط 7 سم. فما الطول الحقيقي بالمتر؟',
-    ans:["700"],
-    unit:"متر",
-    explain:'الطول الحقيقي = '+M('7 × 10000 = 70000')+' سم، وبالتحويل إلى المتر: '+M(F('70000','100')+' = 700')+' متر.'
-  },
+    unit:"متر"},
   { level:"medium", type:"num", pts:5,
     text:'إذا كانت '+M('c = 13')+' فما قيمة '+M('|3 − c|')+'؟',
-    ans:["10"],
-    unit:"",
-    explain:'نعوّض أولًا: '+M('3 − (13) = −10')+'، والقيمة المطلقة هي المسافة من الصفر، إذن '+M('|−10| = 10')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'يوضح الجدول المقابل عدد أفراد عينة من الأسر وعدد الأبناء في كل أسرة. فما عدد الأسر في العينة؟',
-    ans:["24"],
     unit:"أسرة",
-    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "7", "4", "7", "6"]]},
-    explain:'عدد الأسر = مجموع التكرارات = '+M('7 + 4 + 7 + 6 = 24')+' أسرة.'
-  },
+    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "7", "4", "7", "6"]]}},
   { level:"medium", type:"num", pts:5,
     text:'يوضح مخطط القطاعات الدائرية المقابل نسب المواد المفضلة لدى مجموعة من الطلاب. فما النسبة المئوية لقطاع الدراسات؟',
-    ans:["10"],
     unit:"%",
-    pie:{"items": [{"n": "الرياضيات", "v": "40%", "a": 144.0}, {"n": "اللغات", "v": "30%", "a": 108.0}, {"n": "العلوم", "v": "20%", "a": 72.0}, {"n": "الدراسات", "v": "؟", "a": 36.0}]},
-    explain:'مجموع النسب المئوية لجميع القطاعات = 100%، إذن النسبة = '+M('100% − (40% + 30% + 20%) = 10%')+'.'
-  },
+    pie:{"items": [{"n": "الرياضيات", "v": "40%", "a": 144.0}, {"n": "اللغات", "v": "30%", "a": 108.0}, {"n": "العلوم", "v": "20%", "a": 72.0}, {"n": "الدراسات", "v": "؟", "a": 36.0}]}},
   { level:"medium", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا قطع مستقيم مستقيمين متوازيين فإن الزوايا المتبادلة غير متساوية.'+'</div>',
-    ans:1,
-    explain:'خطأ: الزوايا المتبادلة متساوية في القياس.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'إذا قطع مستقيم مستقيمين متوازيين فإن الزوايا المتبادلة غير متساوية.'+'</div>'},
   { level:"medium", type:"num", pts:5,
     text:'في مثلث، قياسا زاويتين داخليتين غير مجاورتين لزاوية خارجة هما 50° و65°. فما قياس الزاوية الخارجة؟',
-    ans:["115"],
-    unit:"°",
-    explain:'قياس الزاوية الخارجة يساوي مجموع قياسي الزاويتين الداخليتين غير المجاورتين لها: '+M('50° + 65° = 115°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'كل معين مربع.'+'</div>',
-    ans:1,
-    explain:'خطأ: المربع معين زواياه قائمة، لكن ليس كل معين زواياه قائمة.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'كل معين مربع.'+'</div>'},
   { level:"medium", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'مجموع قياسات الزوايا الداخلية للمضلع الخماسي يساوي 360°.'+'</div>',
-    ans:1,
-    explain:'خطأ: مجموع الزوايا الداخلية = '+M('(5 − 2) × 180° = 540°')+'.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'مجموع قياسات الزوايا الداخلية للمضلع الخماسي يساوي 360°.'+'</div>'},
   { level:"hard", type:"num", pts:5,
     text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 25n + 30')+'، حيث n عدد الطلاب. فما تكلفة رحلة يشترك فيها 12 طالبًا؟',
-    ans:["330"],
-    unit:"جنيهًا",
-    explain:'نعوّض بـ '+M('n = 12')+': '+M('C = 25 × 12 + 30 = 300 + 30 = 330')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'الوسط الحسابي لـ 5 قيم يساوي 10. إذا أضفنا إليها القيمة 22، فما الوسط الحسابي الجديد؟',
-    ans:["12"],
-    unit:"",
-    explain:'مجموع القيم = '+M('10 × 5 = 50')+'، وبعد الإضافة = '+M('50 + 22 = 72')+'، والوسط الجديد = '+M(F('72','6')+' = 12')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'مضلع منتظم قياس كل زاوية داخلة فيه 135°. فكم عدد أضلاعه؟',
-    ans:["8"],
-    unit:"ضلعًا",
-    explain:'نفرض عدد الأضلاع n: '+M(F('(n − 2) × 180','n')+' = 135')+'، وبالحل '+M('n = 8')+'.'
-  },
+    unit:"ضلعًا"},
   { level:"hard", type:"num", pts:5,
     text:'في الشكل المقابل ABCD مستطيل. أوجد مساحته بالوحدات المربعة.',
-    ans:["10"],
     unit:"وحدة مربعة",
-    cp:{"xr": 7, "yr": 5, "pts": [[1, 2, "A"], [6, 2, "B"], [6, 4, "C"], [1, 4, "D"]], "poly": true},
-    explain:'الطول = '+M('|6 − 1| = 5')+'، والعرض = '+M('|4 − 2| = 2')+'، إذن المساحة = '+M('5 × 2 = 10')+' وحدة مربعة.'
-  }
+    cp:{"xr": 7, "yr": 5, "pts": [[1, 2, "A"], [6, 2, "B"], [6, 4, "C"], [1, 4, "D"]], "poly": true}}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -918,6 +858,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -939,13 +880,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-daily-2026-12-12';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
