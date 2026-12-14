@@ -297,133 +297,73 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','2')+' + 12x + 36 = '+P('( x + 6 )','2')),
-    ans:0,
-    explain:'الحد الأول مربع كامل، والحد الثالث '+M('36 = '+P('6','2'))+'، والحد الأوسط '+M('2 × x × 6 = 12x')+'، فهو مربع كامل.'
-  },
+    math:M(P('x','2')+' + 12x + 36 = '+P('( x + 6 )','2'))},
   { level:'easy', type:'mcq', pts:5,
     text:'أي المقادير التالية يمثل مربعًا كاملًا؟',
     math:M('a'+P('x','2')+' + bx + c'),
-    opts:[M(P('x','2')+' + 14x + 49'),M(P('x','2')+' + 14x + 36'),M(P('x','2')+' + 7x + 49'),M(P('x','2')+' + 14x + 64')],
-    ans:0,
-    explain:'الحد الأخير مربع كامل '+M('49 = '+P('7','2'))+'، والحد الأوسط يجب أن يساوي '+M('2 × x × 7 = 14x')+'.'
-  },
+    opts:[M(P('x','2')+' + 14x + 49'),M(P('x','2')+' + 14x + 36'),M(P('x','2')+' + 7x + 49'),M(P('x','2')+' + 14x + 64')]},
   { level:'easy', type:'num', pts:5,
     text:'حلّل المقدار التالي، ثم اكتب العدد الموجود داخل القوس:',
-    math:M(P('x','2')+' + 16x + 64'),
-    ans:['8'], unit:'',
-    explain:'الحدان الأول والأخير مربعان كاملان، والحد الأوسط '+M('2 × x × 8 = 16x')+':'+EQ(M(P('x','2')+' + 16x + 64 = '+P('(x + 8)','2')))
-  },
+    math:M(P('x','2')+' + 16x + 64'), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','2')+' − 18x + 81'),
-    opts:[M(P('( x + 9 )','2')),M(P('( x − 9 )','2')),M('( x − 9 )( x + 9 )'),M('( x − 81 )( x − 1 )')],
-    ans:1,
-    explain:'الحد الثالث '+M('81 = '+P('9','2'))+'، والحد الأوسط '+M('2 × x × 9 = 18x')+' بإشارة سالبة:'+EQ(M(P('( x − 9 )','2')))
-  },
+    opts:[M(P('( x + 9 )','2')),M(P('( x − 9 )','2')),M('( x − 9 )( x + 9 )'),M('( x − 81 )( x − 1 )')]},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','2')+' − 10x + 25 = '+P('( x − 5 )','2')),
-    ans:0,
-    explain:'الحد الثالث '+M('25 = '+P('5','2'))+'، والحد الأوسط '+M('2 × x × 5 = 10x')+' بإشارة سالبة، فالمقدار مربع كامل.'
-  },
+    math:M(P('x','2')+' − 10x + 25 = '+P('( x − 5 )','2'))},
   { level:'easy', type:'mcq', pts:5,
     text:'أي المقادير التالية لا يمثل مربعًا كاملًا؟',
     math:M('a'+P('x','2')+' + bx + c'),
-    opts:[M(P('x','2')+' + 8x + 16'),M(P('x','2')+' + 2x + 1'),M(P('x','2')+' + 8x − 16'),M(P('x','2')+' − 8x + 16')],
-    ans:2,
-    explain:'الحد الثالث في المقدار الأخير سالب '+M('−16')+'، ولا يمكن أن يكون مربع كامل، لأن مربع أي عدد موجب.'
-  },
+    opts:[M(P('x','2')+' + 8x + 16'),M(P('x','2')+' + 2x + 1'),M(P('x','2')+' + 8x − 16'),M(P('x','2')+' − 8x + 16')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد الحد الأوسط (الموجب) الذي يجعل المقدار مربعًا كاملًا:',
-    math:M(P('x','2')+' + ... + 49'),
-    ans:['14'], unit:'',
-    explain:'الحد الأوسط يساوي '+M('2 × x × 7')+':'+EQ(M('2 × x × 7 = 14x'))
-  },
+    math:M(P('x','2')+' + ... + 49'), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('4'+P('x','2')+' + 12x + 9'),
-    opts:[M(P('( 4x + 3 )','2')),M(P('( 2x − 3 )','2')),M('( 2x + 3 )( 2x − 3 )'),M(P('( 2x + 3 )','2'))],
-    ans:3,
-    explain:'الحد الأول '+M('4'+P('x','2')+' = '+P('( 2x )','2'))+'، والثالث '+M('9 = '+P('3','2'))+'، والأوسط '+M('2 × 2x × 3 = 12x')+':'+EQ(M(P('( 2x + 3 )','2')))
-  },
+    opts:[M(P('( 4x + 3 )','2')),M(P('( 2x − 3 )','2')),M('( 2x + 3 )( 2x − 3 )'),M(P('( 2x + 3 )','2'))]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('9'+P('x','2')+' − 30x + 25 = '+P('( 3x − 5 )','2')),
-    ans:0,
-    explain:'المقدار مربع كامل، وبفك القوس نحصل على المقدار نفسه في السؤال، فالعبارة صحيحة:'+EQ(M(P('(3x − 5)','2')))
-  },
+    math:M('9'+P('x','2')+' − 30x + 25 = '+P('( 3x − 5 )','2'))},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('25'+P('m','2')+' − 60mn + 36'+P('n','2')),
-    opts:[M(P('( 5m + 6n )','2')),M(P('( 5m − 6n )','2')),M(P('( 25m − 36n )','2')),M('( 5m − 6n )( 5m + 6n )')],
-    ans:1,
-    explain:'الحد الأول '+M(P('( 5m )','2'))+'، والثالث '+M(P('( 6n )','2'))+'، والأوسط '+M('2 × 5m × 6n = 60mn')+' سالبًا:'+EQ(M(P('( 5m − 6n )','2')))
-  },
+    opts:[M(P('( 5m + 6n )','2')),M(P('( 5m − 6n )','2')),M(P('( 25m − 36n )','2')),M('( 5m − 6n )( 5m + 6n )')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة k الموجبة التي تجعل المقدار مربعًا كاملًا:',
-    math:M('49'+P('x','2')+' + kx + 25'),
-    ans:['70'], unit:'',
-    explain:'الحد الأوسط يساوي '+M('2 × 7x × 5')+':'+EQ(M('2 × 7x × 5 = 70x'))
-  },
+    math:M('49'+P('x','2')+' + kx + 25'), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('16'+P('x','2')+' + 56x + 49'),
-    opts:[M(P('( 4x + 7 )','2')),M(P('( 8x + 7 )','2')),M(P('( 4x − 7 )','2')),M('( 4x + 7 )( 4x − 7 )')],
-    ans:0,
-    explain:'الحد الأول '+M(P('( 4x )','2'))+'، والثالث '+M('49 = '+P('7','2'))+'، والأوسط '+M('2 × 4x × 7 = 56x')+':'+EQ(M(P('( 4x + 7 )','2')))
-  },
+    opts:[M(P('( 4x + 7 )','2')),M(P('( 8x + 7 )','2')),M(P('( 4x − 7 )','2')),M('( 4x + 7 )( 4x − 7 )')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','2')+' + 6x + 9 = ( x + 3 )( x − 3 )'),
-    ans:1,
-    explain:'المقدار مربع كامل وليس فرق مربعين:'+EQ(M(P('x','2')+' + 6x + 9 = '+P('( x + 3 )','2')))
-  },
+    math:M(P('x','2')+' + 6x + 9 = ( x + 3 )( x − 3 )')},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل تحليلًا تامًا للمقدار التالي هو:',
     math:M('18'+P('x','2')+' − 48x + 32'),
-    opts:[M('2'+P('( 3x + 4 )','2')),M(P('( 3x − 4 )','2')),M('2'+P('( 3x − 4 )','2')),M('4'+P('( 3x − 4 )','2'))],
-    ans:2,
-    explain:'نأخذ العامل المشترك 2 أولًا:'+EQ(M('2( 9'+P('x','2')+' − 24x + 16 )'))+'ثم نحلل المربع الكامل:'+EQ(M('= 2'+P('( 3x − 4 )','2')))
-  },
+    opts:[M('2'+P('( 3x + 4 )','2')),M(P('( 3x − 4 )','2')),M('2'+P('( 3x − 4 )','2')),M('4'+P('( 3x − 4 )','2'))]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة k الموجبة التي تجعل المقدار مربعًا كاملًا:',
-    math:M('25'+P('x','2')+' − 60xy + '+P('k','2')+P('y','2')),
-    ans:['6'], unit:'',
-    explain:'الحد الأوسط يساوي '+M('2 × 5x × ky')+':'+EQ(M('2 × 5x × ky = 60xy'))+'ومنه '+M('10k = 60')+' أي '+M('k = 6')+'.'
-  },
+    math:M('25'+P('x','2')+' − 60xy + '+P('k','2')+P('y','2')), unit:''},
   { level:'medium', type:'num', pts:5,
     text:'استخدم التحليل لتحسب قيمة المقدار التالي:',
-    math:M(P('87','2')+' − 2 × 87 × 13 + '+P('13','2')),
-    ans:['5476'], unit:'',
-    explain:'المقدار مربع كامل:'+EQ(M(P('( 87 − 13 )','2')))+EQ(M('= '+P('74','2')+' = 5476'))
-  },
+    math:M(P('87','2')+' − 2 × 87 × 13 + '+P('13','2')), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'مجموعة حل المعادلة التالية هي:',
     math:M(P('x','2')+' + 10x + 25 = 0'),
-    opts:[M('{ 5 }'),M('{ −5 , 5 }'),M('{ 0 }'),M('{ −5 }')],
-    ans:3,
-    explain:'نحلل الطرف الأيسر مربعًا كاملًا:'+EQ(M(P('( x + 5 )','2')+' = 0'))+'ومنه '+M('x = −5')+'، فمجموعة الحل عنصر واحد.'
-  },
+    opts:[M('{ 5 }'),M('{ −5 , 5 }'),M('{ 0 }'),M('{ −5 }')]},
   { level:'hard', type:'mcq', pts:5,
     text:'مجموعة حل المعادلة التالية هي:',
     math:M('9'+P('x','2')+' + 25 = 30x'),
-    opts:[M('{ −'+F(5,3)+' }'),M('{ '+F(5,3)+' }'),M('{ '+F(5,3)+' , −'+F(5,3)+' }'),M('{ '+F(3,5)+' }')],
-    ans:1,
-    explain:'ننقل كل الحدود إلى طرف واحد:'+EQ(M('9'+P('x','2')+' − 30x + 25 = 0'))+'ثم نحلل:'+EQ(M(P('( 3x − 5 )','2')+' = 0'))+'ومنه '+M('x = '+F(5,3))+'.'
-  },
+    opts:[M('{ −'+F(5,3)+' }'),M('{ '+F(5,3)+' }'),M('{ '+F(5,3)+' , −'+F(5,3)+' }'),M('{ '+F(3,5)+' }')]},
   { level:'hard', type:'num', pts:5,
     text:'أوجد قيمة k الموجبة التي تجعل المقدار مربعًا كاملًا:',
-    math:M(P('k','2')+P('x','4')+' + 42'+P('x','2')+' + 9'),
-    ans:['7'], unit:'',
-    explain:'الحد الأوسط يساوي '+M('2 × k'+P('x','2')+' × 3')+':'+EQ(M('6k'+P('x','2')+' = 42'+P('x','2')))+'ومنه '+M('k = 7')+'.'
-  },
+    math:M(P('k','2')+P('x','4')+' + 42'+P('x','2')+' + 9'), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'مساحة مربع تساوي '+M('9'+P('x','2')+' + 24x + 16')+'، أوجد محيطه عندما '+M('x = 3')+'.',
-    math:M('9'+P('x','2')+' + 24x + 16 ,   x = 3'),
-    ans:['52'], unit:'',
-    explain:'المساحة مربع كامل:'+EQ(M(P('(3x + 4)','2')))+'فطول الضلع '+M('3x + 4')+'، والمحيط:'+EQ(M('4(3x + 4) = 12x + 16'))+EQ(M('12 × 3 + 16 = 52'))
-  }
+    math:M('9'+P('x','2')+' + 24x + 16 ,   x = 3'), unit:''}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -930,6 +870,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -951,13 +892,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-2-3';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
