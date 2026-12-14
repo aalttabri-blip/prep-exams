@@ -291,116 +291,56 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'النقطة التي إحداثياها (0 , 5) تقع على محور y.',
-    ans:0,
-    explain:'الإحداثي x يساوي صفرًا، فالنقطة تقع على محور y.'
-  },
+    text:'النقطة التي إحداثياها (0 , 5) تقع على محور y.'},
   { level:'easy', type:'mcq', pts:5,
     text:'النقطة التالية تقع في الربع الثاني:',
-    opts:[M('( 3 , 4 )'), M('( −3 , −4 )'), M('( −3 , 4 )'), M('( 3 , −4 )')],
-    ans:2,
-    explain:'في الربع الثاني يكون x سالبًا و y موجبًا، وهذا ينطبق على النقطة '+M('( −3 , 4 )')+'.'
-  },
+    opts:[M('( 3 , 4 )'), M('( −3 , −4 )'), M('( −3 , 4 )'), M('( 3 , −4 )')]},
   { level:'easy', type:'num', pts:5,
-    text:'ما طول القطعة المستقيمة الواصلة بين النقطتين (2 , 0) و (9 , 0)؟',
-    ans:['7'], unit:'وحدات',
-    explain:'النقطتان على محور x، فالطول هو الفرق بين الإحداثيين:'+EQ(M('9 − 2 = 7'))
-  },
+    text:'ما طول القطعة المستقيمة الواصلة بين النقطتين (2 , 0) و (9 , 0)؟', unit:'وحدات'},
   { level:'easy', type:'mcq', pts:5,
     text:'ما مسقط النقطة (4 , −6) على محور y؟',
-    opts:[M('( 0 , −6 )'), M('( 4 , 0 )'), M('( −4 , 6 )'), M('( 0 , 6 )')],
-    ans:0,
-    explain:'مسقط النقطة على محور y يكون x فيه صفرًا، ويبقى y كما هو: '+M('( 0 , −6 )')+'.'
-  },
+    opts:[M('( 0 , −6 )'), M('( 4 , 0 )'), M('( −4 , 6 )'), M('( 0 , 6 )')]},
   { level:'easy', type:'mcq', pts:5,
     text:'النقطة (−2 , −5) تقع في الربع:',
-    opts:['الأول','الثاني','الرابع','الثالث'],
-    ans:3,
-    explain:'عندما يكون x و y سالبين تقع النقطة في الربع الثالث.'
-  },
+    opts:['الأول','الثاني','الرابع','الثالث']},
   { level:'easy', type:'tf', pts:5,
-    text:'النقطة (3 , −1) تقع في الربع الثاني.',
-    ans:1,
-    explain:'x موجب و y سالب، فالنقطة في الربع الرابع وليس الثاني.'
-  },
+    text:'النقطة (3 , −1) تقع في الربع الثاني.'},
   { level:'easy', type:'num', pts:5,
     text:'من الشكل المقابل، أوجد طول القطعة المستقيمة AB.',
-    cp:{xr:4,yr:3,pts:[[3,2,'A'],[-2,2,'B']],line:true},
-    ans:['5'], unit:'وحدات',
-    explain:'للنقطتين نفس الإحداثي y، فالطول هو الفرق بين الإحداثيين x:'+EQ(M('3 − (−2) = 5'))
-  },
+    cp:{xr:4,yr:3,pts:[[3,2,'A'],[-2,2,'B']],line:true}, unit:'وحدات'},
   { level:'easy', type:'mcq', pts:5,
     text:'من الشكل المقابل، ما إحداثيا النقطة C؟',
     cp:{xr:4,yr:3,pts:[[-3,-2,'C'],[2,1,'D']]},
-    opts:[M('( 3 , 2 )'), M('( −3 , −2 )'), M('( −3 , 2 )'), M('( −2 , −3 )')],
-    ans:1,
-    explain:'النقطة C على يسار محور y بمقدار 3 وتحت محور x بمقدار 2، فهي '+M('( −3 , −2 )')+'.'
-  },
+    opts:[M('( 3 , 2 )'), M('( −3 , −2 )'), M('( −3 , 2 )'), M('( −2 , −3 )')]},
   { level:'medium', type:'num', pts:5,
-    text:'أوجد الإحداثي x لمنتصف القطعة AB حيث A(2 , 3) و B(8 , 11).',
-    ans:['5'], unit:'',
-    explain:'الإحداثي x للمنتصف هو متوسط الإحداثيين:'+EQ(F('2 + 8','2')+M(' = 5'))
-  },
+    text:'أوجد الإحداثي x لمنتصف القطعة AB حيث A(2 , 3) و B(8 , 11).', unit:''},
   { level:'medium', type:'num', pts:5,
-    text:'أوجد الإحداثي y لمنتصف القطعة AB حيث A(4 , −2) و B(10 , 8).',
-    ans:['3'], unit:'',
-    explain:'الإحداثي y للمنتصف:'+EQ(F('−2 + 8','2')+M(' = 3'))
-  },
+    text:'أوجد الإحداثي y لمنتصف القطعة AB حيث A(4 , −2) و B(10 , 8).', unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'منتصف القطعة AB حيث A(−1 , 5) و B(7 , 1) هو:',
-    opts:[M('( 3 , 2 )'), M('( 4 , 3 )'), M('( 3 , 3 )'), M('( 6 , 6 )')],
-    ans:2,
-    explain:'الإحداثي x:'+EQ(F('−1 + 7','2')+M(' = 3'))+'الإحداثي y:'+EQ(F('5 + 1','2')+M(' = 3'))
-  },
+    opts:[M('( 3 , 2 )'), M('( 4 , 3 )'), M('( 3 , 3 )'), M('( 6 , 6 )')]},
   { level:'medium', type:'num', pts:5,
-    text:'أوجد طول مسقط القطعة AB على محور x حيث A(−4 , 1) و B(5 , 7).',
-    ans:['9'], unit:'وحدات',
-    explain:'المسقطان هما (−4 , 0) و (5 , 0)، فالطول:'+EQ(M('5 − (−4) = 9'))
-  },
+    text:'أوجد طول مسقط القطعة AB على محور x حيث A(−4 , 1) و B(5 , 7).', unit:'وحدات'},
   { level:'medium', type:'num', pts:5,
-    text:'إذا كانت النقطة (k − 2 , 3) تقع على محور y، فما قيمة k؟',
-    ans:['2'], unit:'',
-    explain:'على محور y يكون x صفرًا:'+EQ(M('k − 2 = 0'))+EQ(M('k = 2'))
-  },
+    text:'إذا كانت النقطة (k − 2 , 3) تقع على محور y، فما قيمة k؟', unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'إذا كانت النقطة (a , b) تقع في الربع الرابع، فالنقطة (−a , b) تقع في الربع:',
-    opts:['الثالث','الأول','الثاني','الرابع'],
-    ans:0,
-    explain:'في الربع الرابع a موجب و b سالب، إذن −a سالب و b سالب، فالنقطة في الربع الثالث.'
-  },
+    opts:['الثالث','الأول','الثاني','الرابع']},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل ABCD مستطيل. أوجد مساحته بالوحدات المربعة.',
-    cp:{xr:4,yr:3,pts:[[-2,1,'A'],[3,1,'B'],[3,-2,'C'],[-2,-2,'D']],poly:true},
-    ans:['15'], unit:'وحدة مربعة',
-    explain:'الطول AB = 3 − (−2) = 5، والعرض BC = 1 − (−2) = 3:'+EQ(M('5 × 3 = 15'))
-  },
+    cp:{xr:4,yr:3,pts:[[-2,1,'A'],[3,1,'B'],[3,-2,'C'],[-2,-2,'D']],poly:true}, unit:'وحدة مربعة'},
   { level:'medium', type:'mcq', pts:5,
     text:'إذا كان x y > 0 و x + y < 0، فالنقطة (x , y) تقع في الربع:',
-    opts:['الأول','الثاني','الرابع','الثالث'],
-    ans:3,
-    explain:'حاصل الضرب موجب فالعددان لهما نفس الإشارة، والمجموع سالب فهما سالبان، إذن الربع الثالث.'
-  },
+    opts:['الأول','الثاني','الرابع','الثالث']},
   { level:'hard', type:'num', pts:5,
-    text:'نقطة الأصل هي منتصف AB حيث A(−4 , 3) و B(x , y). أوجد قيمة x + y.',
-    ans:['1'], unit:'',
-    explain:'منتصف AB هو (0 , 0):'+EQ(F('−4 + x','2')+M(' = 0 ,  x = 4'))+EQ(F('3 + y','2')+M(' = 0 ,  y = −3'))+EQ(M('x + y = 4 + (−3) = 1'))
-  },
+    text:'نقطة الأصل هي منتصف AB حيث A(−4 , 3) و B(x , y). أوجد قيمة x + y.', unit:''},
   { level:'hard', type:'num', pts:5,
-    text:'النقطة (5 , 1) هي منتصف AB حيث A(2 , y) و B(x , 6). أوجد قيمة x + y.',
-    ans:['4'], unit:'',
-    explain:EQ(F('2 + x','2')+M(' = 5 ,  x = 8'))+EQ(F('y + 6','2')+M(' = 1 ,  y = −4'))+EQ(M('x + y = 8 + (−4) = 4'))
-  },
+    text:'النقطة (5 , 1) هي منتصف AB حيث A(2 , y) و B(x , 6). أوجد قيمة x + y.', unit:''},
   { level:'hard', type:'num', pts:5,
     text:'في الشكل المقابل، أوجد مساحة المثلث ABC بالوحدات المربعة.',
-    cp:{xr:4,yr:5,pts:[[-3,2,'A'],[5,2,'B'],[1,4,'C']],poly:true},
-    ans:['8'], unit:'وحدة مربعة',
-    explain:'القاعدة AB أفقية وطولها 5 − (−3) = 8، والارتفاع هو البعد الرأسي من C إلى AB = 4 − 2 = 2:'+EQ(F('1','2')+M(' × 8 × 2 = 8'))
-  },
+    cp:{xr:4,yr:5,pts:[[-3,2,'A'],[5,2,'B'],[1,4,'C']],poly:true}, unit:'وحدة مربعة'},
   { level:'hard', type:'num', pts:5,
-    text:'ABCD متوازي أضلاع حيث A(1 , 1) و B(6 , 1) و C(8 , 5). أوجد قيمة x + y للرأس D(x , y).',
-    ans:['8'], unit:'',
-    explain:'قطرا متوازي الأضلاع ينصف كل منهما الآخر، فمنتصف AC = منتصف BD:'+EQ(M('x + 6 = 1 + 8 ,  x = 3'))+EQ(M('y + 1 = 1 + 5 ,  y = 5'))+EQ(M('x + y = 8'))
-  }
+    text:'ABCD متوازي أضلاع حيث A(1 , 1) و B(6 , 1) و C(8 , 5). أوجد قيمة x + y للرأس D(x , y).', unit:''}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -887,6 +827,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -908,13 +849,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-4-6';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
