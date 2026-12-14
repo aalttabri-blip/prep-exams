@@ -750,6 +750,7 @@ function saveState(){ lsSet(LS_STATE, JSON.stringify(state)); }
 
 /* ---------------- TIMER ---------------- */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   updateTimerDisplay();
   if(window._timerH) clearInterval(window._timerH);
   window._timerH = state.timerHandle = setInterval(()=>{
@@ -895,8 +896,31 @@ function isCorrect(q, userAnswer){
   if(SERVER_OK && Object.prototype.hasOwnProperty.call(SERVER_OK, String(q.id))) return SERVER_OK[String(q.id)] === true;
   return localIsCorrect(q, userAnswer);
 }
+/* ===== توكن المحاولة ===== */
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
 function submitToServer(){
-  const payload = {exam: EXAM_ID, answers: {}};
+  ensureToken().then(tok => {
+    if(!tok){
+      if(typeof showConfirm === 'function') showConfirm('تعذّر بدء المحاولة على السيرفر. إجاباتك محفوظة، جرّب التسليم تاني.', submitToServer);
+      else alert('تعذّر بدء المحاولة على السيرفر، جرّب تاني.');
+      return;
+    }
+    sendWithToken(tok);
+  });
+}
+function sendWithToken(TOK){
+  const payload = {exam: EXAM_ID, token: TOK, answers: {}};
   QUESTIONS.forEach(q => { const v = state.answers[q.id]; if(v !== undefined && v !== null && v !== '') payload.answers[String(q.id)] = v; });
   fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
     .then(r => r.text())
