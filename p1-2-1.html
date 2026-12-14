@@ -291,120 +291,60 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'المتغير رمز يعبّر عن كمية مجهولة، مثل '+M('x')+' أو '+M('y')+'.',
-    ans:0,
-    explain:'هذا هو تعريف المتغير، فهو رمز (حرف) يقوم مكان عدد مجهول.'
-  },
+    text:'المتغير رمز يعبّر عن كمية مجهولة، مثل '+M('x')+' أو '+M('y')+'.'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي يُعدّ مقدارًا جبريًا؟',
-    opts:[M('5 + 8'), M('y + 1 = 4'), M('2y − 3'), M('y < 6')],
-    ans:2,
-    explain:'المقدار الجبري يحتوي على متغير وعمليات حسابية بدون علامة مساواة أو تباين، لذلك '+M('2y − 3')+' مقدار جبري، أما '+M('y + 1 = 4')+' فمعادلة و'+M('y < 6')+' متباينة.'
-  },
+    opts:[M('5 + 8'), M('y + 1 = 4'), M('2y − 3'), M('y < 6')]},
   { level:'easy', type:'num', pts:5,
-    text:'أوجد قيمة المقدار '+M('3x + 4')+' عندما '+M('x = 2')+'.',
-    ans:['10'],
-    explain:'نعوّض عن '+M('x')+' بالعدد 2:'+EQ(M('3 × 2 + 4 = 6 + 4 = 10'))
-  },
+    text:'أوجد قيمة المقدار '+M('3x + 4')+' عندما '+M('x = 2')+'.'},
   { level:'easy', type:'mcq', pts:5,
     text:'ما معامل الحد الجبري '+M('−6ab')+'؟',
-    opts:[M('−6'), M('6'), M('a'), M('ab')],
-    ans:0,
-    explain:'المعامل هو العدد المضروب في المتغيرات، وفي الحد '+M('−6ab')+' هو '+M('−6')+'.'
-  },
+    opts:[M('−6'), M('6'), M('a'), M('ab')]},
   { level:'easy', type:'tf', pts:5,
-    text:'الحدان '+M('3x')+' و'+M('3y')+' حدان متشابهان.',
-    ans:1,
-    explain:'الحدان المتشابهان لهما نفس المتغيرات بنفس الأسس، والحدان هنا متغيرهما مختلف ('+M('x')+' و'+M('y')+') فهما غير متشابهين.'
-  },
+    text:'الحدان '+M('3x')+' و'+M('3y')+' حدان متشابهان.'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي معادلة تعبّر عن: ثلاثة أمثال العدد '+M('n')+' مطروحًا منه 4 يساوي 11؟',
-    opts:[M('3(n − 4) = 11'), M('3n + 4 = 11'), M('n − 12 = 11'), M('3n − 4 = 11')],
-    ans:3,
-    explain:'ثلاثة أمثال العدد '+M('n')+' هو '+M('3n')+'، ثم نطرح منه 4 ونساويه بـ 11:'+EQ(M('3n − 4 = 11'))
-  },
+    opts:[M('3(n − 4) = 11'), M('3n + 4 = 11'), M('n − 12 = 11'), M('3n − 4 = 11')]},
   { level:'easy', type:'mcq', pts:5,
     text:'أي متباينة تعبّر عن أن وزن الحقيبة '+M('w')+' كيلوجرام لا يزيد عن 50 كيلوجرامًا؟',
-    opts:[M('w < 50'), M('w ≤ 50'), M('w > 50'), M('w ≥ 50')],
-    ans:1,
-    explain:'العبارة "لا يزيد عن 50" تعني أصغر من 50 أو تساويه:'+EQ(M('w ≤ 50'))
-  },
+    opts:[M('w < 50'), M('w ≤ 50'), M('w > 50'), M('w ≥ 50')]},
   { level:'easy', type:'num', pts:5,
-    text:'استخدم الصيغة '+M('A = l w')+' لحساب مساحة مستطيل طوله '+M('l = 9')+' سم وعرضه '+M('w = 4')+' سم.',
-    ans:['36'], unit:'سم مربع',
-    explain:'نعوّض في الصيغة:'+EQ(M('A = 9 × 4 = 36')+' سم مربع')
-  },
+    text:'استخدم الصيغة '+M('A = l w')+' لحساب مساحة مستطيل طوله '+M('l = 9')+' سم وعرضه '+M('w = 4')+' سم.', unit:'سم مربع'},
   { level:'medium', type:'mcq', pts:5,
     text:'ما أبسط صورة للمقدار الجبري:',
     math:M('6y + 3 − 2y'),
-    opts:[M('8y + 3'), M('4y − 3'), M('4y + 3'), M('7y')],
-    ans:2,
-    explain:'نجمع الحدود المتشابهة وهي '+M('6y')+' و'+M('−2y')+':'+EQ(M('(6 − 2)y + 3 = 4y + 3'))
-  },
+    opts:[M('8y + 3'), M('4y − 3'), M('4y + 3'), M('7y')]},
   { level:'medium', type:'mcq', pts:5,
     text:'أي زوج مما يلي حدان جبريان متشابهان؟',
-    opts:[M('3ab , 5ba'), M('4x , 4x²'), M('2m , 2n'), M('7 , 7x')],
-    ans:0,
-    explain:'الحدان '+M('3ab')+' و'+M('5ba')+' لهما نفس المتغيرين بنفس الأسس لأن '+M('ab = ba')+'، فهما متشابهان. أما الأزواج الأخرى فتختلف في المتغير أو في الأس.'
-  },
+    opts:[M('3ab , 5ba'), M('4x , 4x²'), M('2m , 2n'), M('7 , 7x')]},
   { level:'medium', type:'num', pts:5,
-    text:'أوجد قيمة المقدار '+M('2a² − b')+' عندما '+M('a = 3')+' و'+M('b = 5')+'.',
-    ans:['13'],
-    explain:'نعوّض أولًا:'+EQ(M('2 × 3² − 5 = 2 × 9 − 5'))+'ثم:'+EQ(M('18 − 5 = 13'))
-  },
+    text:'أوجد قيمة المقدار '+M('2a² − b')+' عندما '+M('a = 3')+' و'+M('b = 5')+'.'},
   { level:'medium', type:'mcq', pts:5,
     text:'ما أبسط صورة للمقدار:',
     math:M('4(x + 3) − 2x'),
-    opts:[M('6x + 12'), M('2x + 3'), M('2x − 12'), M('2x + 12')],
-    ans:3,
-    explain:'نفك القوس بخاصية التوزيع:'+EQ(M('4x + 12 − 2x'))+'ثم نجمع الحدود المتشابهة:'+EQ(M('2x + 12'))
-  },
+    opts:[M('6x + 12'), M('2x + 3'), M('2x − 12'), M('2x + 12')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي عندما '+M('x = 5')+':',
-    math:M('3(x − 2) + x'),
-    ans:['14'],
-    explain:'نعوّض عن '+M('x')+' بالعدد 5:'+EQ(M('3(5 − 2) + 5'))+EQ(M('= 3 × 3 + 5'))+'ثم:'+EQ(M('9 + 5 = 14'))
-  },
+    math:M('3(x − 2) + x')},
   { level:'medium', type:'mcq', pts:5,
     text:'مستطيل بعداه '+M('2x + 1')+' و'+M('x + 3')+'. أي مقدار يعبّر عن محيطه؟',
-    opts:[M('3x + 4'), M('6x + 8'), M('6x + 4'), M('6x + 7')],
-    ans:1,
-    explain:'مجموع البعدين:'+EQ(M('(2x + 1) + (x + 3) = 3x + 4'))+'والمحيط ضعف هذا المجموع:'+EQ(M('2(3x + 4) = 6x + 8'))
-  },
+    opts:[M('3x + 4'), M('6x + 8'), M('6x + 4'), M('6x + 7')]},
   { level:'medium', type:'num', pts:5,
-    text:'قرأت سلمى في كتاب ثلاثة أيام: '+M('x')+' صفحة في اليوم الأول، و'+M('x + 12')+' صفحة في اليوم الثاني، و'+M('2x')+' صفحة في اليوم الثالث. فكم صفحة قرأت في الأيام الثلاثة إذا كانت '+M('x = 10')+'؟',
-    ans:['52'], unit:'صفحة',
-    explain:'نجمع المقادير الثلاثة ونبسطها:'+EQ(M('x + (x + 12) + 2x = 4x + 12'))+'ثم نعوّض عن '+M('x')+' بالعدد 10:'+EQ(M('4 × 10 + 12 = 52')+' صفحة')
-  },
+    text:'قرأت سلمى في كتاب ثلاثة أيام: '+M('x')+' صفحة في اليوم الأول، و'+M('x + 12')+' صفحة في اليوم الثاني، و'+M('2x')+' صفحة في اليوم الثالث. فكم صفحة قرأت في الأيام الثلاثة إذا كانت '+M('x = 10')+'؟', unit:'صفحة'},
   { level:'medium', type:'num', pts:5,
-    text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 15n + 20')+'، حيث '+M('n')+' عدد الطلاب. فما التكلفة عندما '+M('n = 6')+'؟',
-    ans:['110'], unit:'جنيهًا',
-    explain:'نعوّض عن '+M('n')+' بالعدد 6:'+EQ(M('C = 15 × 6 + 20'))+EQ(M('= 90 + 20 = 110')+' جنيهًا')
-  },
+    text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 15n + 20')+'، حيث '+M('n')+' عدد الطلاب. فما التكلفة عندما '+M('n = 6')+'؟', unit:'جنيهًا'},
   { level:'hard', type:'num', pts:5,
     text:'بسّط المقدار ثم أوجد قيمته عندما '+M('x = 3')+':',
-    math:M('(5x + 3) − (2x − 4)'),
-    ans:['16'],
-    explain:'نفك القوسين، وإشارة الطرح تغيّر إشارات الحدين داخل القوس الثاني:'+EQ(M('5x + 3 − 2x + 4 = 3x + 7'))+'ثم نعوّض:'+EQ(M('3 × 3 + 7 = 16'))
-  },
+    math:M('(5x + 3) − (2x − 4)')},
   { level:'hard', type:'mcq', pts:5,
     text:'ما المقدار الذي يوضع في القوس ليكون التساوي صحيحًا؟',
     math:M('6a + 5b − (   ) = 2a + 9b'),
-    opts:[M('4a + 4b'), M('8a + 14b'), M('4a − 4b'), M('4a − 14b')],
-    ans:2,
-    explain:'المقدار الناقص = المقدار الأول − المقدار الثاني:'+EQ(M('(6a + 5b) − (2a + 9b)'))+EQ(M('= 4a − 4b'))
-  },
+    opts:[M('4a + 4b'), M('8a + 14b'), M('4a − 4b'), M('4a − 14b')]},
   { level:'hard', type:'num', pts:5,
-    text:'أوجد قيمة المقدار '+M('4x − 3y')+' عندما '+M('x = 5')+' و'+M('y = −2')+'.',
-    ans:['26'],
-    explain:'نعوّض بالقيمتين:'+EQ(M('4 × 5 − 3 × (−2)'))+EQ(M('= 20 − (−6)'))+'ثم:'+EQ(M('20 + 6 = 26'))
-  },
+    text:'أوجد قيمة المقدار '+M('4x − 3y')+' عندما '+M('x = 5')+' و'+M('y = −2')+'.'},
   { level:'hard', type:'mcq', pts:5,
     text:'عمر ليلى الآن '+M('x')+' سنة، وأختها أكبر منها بـ 4 سنوات. فأي مقدار يعبّر عن عمر أختها بعد 3 سنوات؟',
-    opts:[M('x + 7'), M('x + 1'), M('x − 7'), M('3x + 4')],
-    ans:0,
-    explain:'عمر الأخت الآن '+M('x + 4')+'، وبعد 3 سنوات:'+EQ(M('(x + 4) + 3 = x + 7'))
-  }
+    opts:[M('x + 7'), M('x + 1'), M('x − 7'), M('3x + 4')]}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -764,6 +704,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -785,13 +726,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-2-1';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
