@@ -296,121 +296,61 @@ const ST = l => '<b class="st">'+l+'</b>';
 const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'الفترة التالية فترة مغلقة: '+M('[3 , 7]'),
-    ans:0,
-    explain:'القوسان '+M('[ ]')+' يعنيان أن الطرفين داخلان في الفترة، فهي مغلقة.'
-  },
+    text:'الفترة التالية فترة مغلقة: '+M('[3 , 7]')},
   { level:"easy", type:"mcq", pts:5,
     text:'ناتج العملية التالية هو: '+M('3'+RT('7')+' + 3'+RT('7')),
-    opts:[M('7'+RT('7')), M('6'+RT('7')), M('5'+RT('7')), M('9'+RT('7'))],
-    ans:1,
-    explain:'الحدان متشابهان فنجمع المعاملين: '+M('3 + 3 = 6')+'، إذن الناتج '+M('6'+RT('7'))+'.'
-  },
+    opts:[M('7'+RT('7')), M('6'+RT('7')), M('5'+RT('7')), M('9'+RT('7'))]},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: '+M('3^3 × 3^3 = 3^6'),
-    ans:0,
-    explain:'عند ضرب قوتين لهما الأساس نفسه نجمع الأسّين: '+M('3^3 × 3^3 = 3^6')+'.'
-  },
+    text:'العبارة التالية صحيحة: '+M('3^3 × 3^3 = 3^6')},
   { level:"easy", type:"tf", pts:5,
-    text:'العامل المشترك الأكبر للعددين '+M('10')+' و'+M('18')+' يساوي '+M('2')+'.',
-    ans:0,
-    explain:'أكبر عامل مشترك بين العددين هو '+M('2')+'.'
-  },
+    text:'العامل المشترك الأكبر للعددين '+M('10')+' و'+M('18')+' يساوي '+M('2')+'.'},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: '+M('x² + 9x + 20 = (x + 4)(x + 5)'),
-    ans:0,
-    explain:'بفك القوسين: '+M('(x + 4)(x + 5) = x² + 9x + 20')+'، وهي نفس الثلاثية.'
-  },
+    text:'العبارة التالية صحيحة: '+M('x² + 9x + 20 = (x + 4)(x + 5)')},
   { level:"easy", type:"mcq", pts:5,
     text:'التحليل الصحيح للمقدار التالي هو: '+M('x² + 12x + 36'),
-    opts:[M('(x − 6)²'), M('(x + 6)(x + 7)'), M('(x + 6)²'), M('(x + 6)(x − 6)')],
-    ans:2,
-    explain:'الحد الأول مربع كامل '+M('x²')+'، والأخير '+M('36 = 6²')+'، والأوسط '+M('2 × 6 × x')+'، إذن '+M('(x + 6)²')+'.'
-  },
+    opts:[M('(x − 6)²'), M('(x + 6)(x + 7)'), M('(x + 6)²'), M('(x + 6)(x − 6)')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد العدد الصحيح n الذي يحقق: '+M('n < '+RT('11')+' < n + 1'),
-    ans:["3"],
-    unit:"",
-    explain:'بما أن '+M('3² = 9')+' و'+M('4² = 16')+'، فإن '+M(RT('11'))+' يقع بين '+M('3')+' و'+M('4')+'، إذن n = '+M('3')+'.'
-  },
+    unit:""},
   { level:"medium", type:"mcq", pts:5,
     text:'اجعل المقام عددًا صحيحًا في الكسر التالي: '+M('30 / '+RT('5')),
-    opts:[M('24'+RT('5')), M('6'+RT('5')), M('18'+RT('5')), M('12'+RT('5'))],
-    ans:1,
-    explain:'نضرب البسط والمقام في '+M(RT('5'))+': '+M('30'+RT('5')+' / 5')+' = '+M('6'+RT('5'))+'.'
-  },
+    opts:[M('24'+RT('5')), M('6'+RT('5')), M('18'+RT('5')), M('12'+RT('5'))]},
   { level:"medium", type:"mcq", pts:5,
     text:'العدد التالي في أبسط صورة هو: '+M(CR('192')),
-    opts:[M(CR('192')), M('4'+CR('3')), M('8'+CR('3')), M('4'+CR('27'))],
-    ans:1,
-    explain:'نكتب '+M('192')+' = '+M('64 × 3')+'، و'+M(CR('64'))+' = '+M('4')+'، إذن الناتج '+M('4'+CR('3'))+'.'
-  },
+    opts:[M(CR('192')), M('4'+CR('3')), M('8'+CR('3')), M('4'+CR('27'))]},
   { level:"medium", type:"mcq", pts:5,
     text:'قيمة المقدار التالي هي: '+M('5^−3'),
-    opts:[M('−125'), M('1 / 5'), M('1 / 125'), M('125')],
-    ans:2,
-    explain:'الأس السالب يعني مقلوب القوة: '+M('5^−3 = 1 / 5^3 = 1 / 125')+'.'
-  },
+    opts:[M('−125'), M('1 / 5'), M('1 / 125'), M('125')]},
   { level:"medium", type:"mcq", pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للمقدار التالي هو: '+M('3 x²y − 9 xy²'),
-    opts:[M('3x(xy − 3y)'), M('3xy(x − 3y)'), M('3y(3x − 3y)'), M('3xy(3x − 3y)')],
-    ans:1,
-    explain:'العامل المشترك الأكبر '+M('3xy')+'، إذن '+M('3xy(x − 3y)')+'.'
-  },
+    opts:[M('3x(xy − 3y)'), M('3xy(x − 3y)'), M('3y(3x − 3y)'), M('3xy(3x − 3y)')]},
   { level:"medium", type:"mcq", pts:5,
     text:'التحليل الصحيح للمقدار التالي هو: '+M('2x² + 7x + 6'),
-    opts:[M('(2x + 3)(x + 3)'), M('(2x + 4)(x + 2)'), M('(2x + 2)(x + 3)'), M('(2x + 3)(x + 2)')],
-    ans:3,
-    explain:'نبحث عن عددين حاصل ضربهما '+M('12')+' ومجموعهما '+M('7')+' هما '+M('6 و 2')+'، إذن التحليل '+M('(2x + 3)(x + 2)')+'.'
-  },
+    opts:[M('(2x + 3)(x + 3)'), M('(2x + 4)(x + 2)'), M('(2x + 2)(x + 3)'), M('(2x + 3)(x + 2)')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد قيمة k الموجبة التي تجعل المقدار مربعًا كاملًا: '+M('x² + kx + 16'),
-    ans:["8"],
-    unit:"",
-    explain:'لكي يكون مربعًا كاملًا: '+M('k = 2 × 4 = 8')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'كم عنصرًا في مجموعة حل المعادلة التالية في Q؟ '+M('x² = 4'),
-    ans:["2"],
-    unit:"",
-    explain:'حلّا المعادلة في R هما '+M('2')+' و'+M('−2')+'، وكلاهما عدد نسبي لأن '+M('x² = 4')+' مربع كامل، إذن مجموعة الحل في Q تحتوي عنصرين.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'أوجد مجموع الأعداد الصحيحة في المجموعة التالية: '+M('[0 , 5]'),
-    ans:["15"],
-    unit:"",
-    explain:'الأعداد الصحيحة من '+M('0')+' إلى '+M('5')+' مجموعها '+M('15')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'أوجد قيمة المقدار التالي: '+M(RT('3')+' × '+RT('12')+' × '+RT('4')),
-    ans:["12"],
-    unit:"",
-    explain:'نضرب ما تحت الجذرين: '+M('3 × 12 × 4 = 144')+'، و'+M(RT('144'))+' = '+M('12')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'أوجد قيمة x التي تحقق المعادلة التالية: '+M('5^x = 25'),
-    ans:["2"],
-    unit:"",
-    explain:'نكتب '+M('25')+' على صورة قوة للأساس '+M('5')+': '+M('5^2')+'، إذن x = '+M('2')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'مستطيل بعداه '+M('2x')+' و'+M('(x + 3)')+'، أوجد محيطه عند x = 2.',
-    ans:["18"],
-    unit:"",
-    explain:'المحيط = '+M('2 × (2x + x + 3)')+'، وعند x = 2: '+M('2 × (4 + 2 + 3) = 18')+'.'
-  },
+    unit:""},
   { level:"hard", type:"mcq", pts:5,
     text:'مجموعة حل المعادلة التالية هي: '+M('x² + 0x − 9 = 0'),
-    opts:[M('{ 3 }'), M('{ 3 , 3 }'), M('{ 3 , -3 }'), M('{ -3 , 3 }')],
-    ans:2,
-    explain:'بالتحليل: '+M('(x − 3)(x + 3) = 0')+'، إذن '+M('x = 3')+' أو '+M('x = -3')+'، ومجموعة الحل '+M('{ 3 , -3 }')+'.'
-  },
+    opts:[M('{ 3 }'), M('{ 3 , 3 }'), M('{ 3 , -3 }'), M('{ -3 , 3 }')]},
   { level:"hard", type:"num", pts:5,
     text:'مساحة مربع تساوي '+M('4x² + 12x + 9')+'، أوجد محيطه عندما x = 3.',
-    ans:["36"],
-    unit:"",
-    explain:'المساحة مربع كامل: '+M('(2x + 3)²')+'، فالضلع '+M('2x + 3')+'، وعند x = 3: '+M('9')+'، والمحيط '+M('4 × 9 = 36')+'.'
-  }
+    unit:""}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -1142,6 +1082,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1163,13 +1104,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-c08';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
