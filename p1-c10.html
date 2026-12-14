@@ -291,125 +291,65 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'في التناسب '+M(F('2','5')+' = '+F('4','10'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.',
-    ans:0,
-    explain:'خاصية الضرب التبادلي: '+M('2 × 10 = 4 × 5')+'، والنتيجة واحدة في الطرفين.'
-  },
+    text:'في التناسب '+M(F('2','5')+' = '+F('4','10'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'},
   { level:"easy", type:"tf", pts:5,
-    text:'المجموعة الخالية مجموعة جزئية من أي مجموعة.',
-    ans:0,
-    explain:'المجموعة الخالية لا تحتوي على أي عنصر، فكل عناصرها (ولا شيء منها) موجودة في أي مجموعة أخرى، إذن هي مجموعة جزئية من أي مجموعة.'
-  },
+    text:'المجموعة الخالية مجموعة جزئية من أي مجموعة.'},
   { level:"easy", type:"num", pts:5,
     text:'أوجد ناتج:',
     math:M('(5) + (10) = ?'),
-    ans:["15"],
-    unit:"",
-    explain:'العددان متشابهان في الإشارة فنجمع ونأخذ الإشارة نفسها:'+EQ(M('(5) + (10) = 15'))
-  },
+    unit:""},
   { level:"easy", type:"mcq", pts:5,
     text:'ما معامل الحد الجبري '+M('−4mn')+'؟',
-    opts:[M('−8'), M('8'), M('−4'), M('4')],
-    ans:2,
-    explain:'المعامل هو العدد المصاحب للمتغير بإشارته، إذن المعامل '+M('−4')+'.'
-  },
+    opts:[M('−8'), M('8'), M('−4'), M('4')]},
   { level:"easy", type:"tf", pts:5,
-    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.',
-    ans:0,
-    explain:'هذه خاصية الجمع للمساواة: إضافة العدد نفسه إلى الطرفين تحافظ على صحة المعادلة، وكذلك الطرح والضرب والقسمة (على عدد غير صفر).'
-  },
+    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.'},
   { level:"easy", type:"tf", pts:5,
-    text:'الوسط الحسابي يتأثر بالقيم المتطرفة أكثر من الوسيط.',
-    ans:0,
-    explain:'الوسط الحسابي يعتمد على مجموع كل القيم، فقيمة متطرفة واحدة تغيّره، أما الوسيط فيعتمد على ترتيب القيم فقط.'
-  },
+    text:'الوسط الحسابي يتأثر بالقيم المتطرفة أكثر من الوسيط.'},
   { level:"easy", type:"tf", pts:5,
-    text:'مجموع النسب المئوية لجميع القطاعات في مخطط القطاعات الدائرية يساوي 100%.',
-    ans:0,
-    explain:'الدائرة كاملة تمثل 100%، ومجموع الزوايا المركزية 360°، إذن مجموع النسب المئوية للقطاعات 100%.'
-  },
+    text:'مجموع النسب المئوية لجميع القطاعات في مخطط القطاعات الدائرية يساوي 100%.'},
   { level:"medium", type:"mcq", pts:5,
     text:'يوضح الجدول المقابل ثمن عدد من الأقلام. أي وصف يصف العلاقة وصفًا صحيحًا؟',
     opts:['علاقة تناسبية وثابت التناسب '+M('5'), 'ليست علاقة تناسبية', 'علاقة تناسبية وثابت التناسب '+M('4'), 'علاقة تناسبية وثابت التناسب '+M('10')],
-    ans:0,
-    table:{"head": ["عدد الأقلام", "4", "8", "12"], "rows": [["الثمن بالجنيه", "20", "40", "60"]]},
-    explain:'نقسم الثمن على العدد: '+M(F('20','4')+' = 5')+' و'+M(F('40','8')+' = 5')+'، فالنسبة ثابتة وتساوي '+M('5')+'، إذن العلاقة تناسبية وثابت التناسب 5.'
-  },
+    table:{"head": ["عدد الأقلام", "4", "8", "12"], "rows": [["الثمن بالجنيه", "20", "40", "60"]]}},
   { level:"medium", type:"num", pts:5,
     text:'مقياس رسم مخطط '+M('1 : 2000')+' والطول في المخطط 5 سم. فما الطول الحقيقي بالمتر؟',
-    ans:["100"],
-    unit:"متر",
-    explain:'الطول الحقيقي = '+M('5 × 2000 = 10000')+' سم، وبالتحويل إلى المتر: '+M(F('10000','100')+' = 100')+' متر.'
-  },
+    unit:"متر"},
   { level:"medium", type:"num", pts:5,
     text:'إذا كانت '+M('c = 13')+' فما قيمة '+M('|6 − c|')+'؟',
-    ans:["7"],
-    unit:"",
-    explain:'نعوّض أولًا: '+M('6 − (13) = −7')+'، والقيمة المطلقة هي المسافة من الصفر، إذن '+M('|−7| = 7')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري: '+M(F('2','5')+' × '+F('1','4')),
-    ans:["0.1"],
-    unit:"",
-    explain:'نضرب البسط في البسط والمقام في المقام: '+M(F('2','5')+' × '+F('1','4')+' = '+F('2','20')+' = 0.1')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'أوجد حل المعادلة: '+M('4x + 5 = 2x + 13'),
-    ans:["4"],
-    unit:"x =",
-    explain:'نجمع حدود x في طرف والثوابت في الطرف الآخر: '+M('4x − 2x = 13 − 5')+'، إذن '+M('2x = 8')+'، ومنها '+M('x = 4')+'.'
-  },
+    unit:"x ="},
   { level:"medium", type:"num", pts:5,
     text:'يوضح الجدول المقابل عدد أفراد عينة من الأسر وعدد الأبناء في كل أسرة. فما عدد الأسر في العينة؟',
-    ans:["22"],
     unit:"أسرة",
-    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "3", "4", "7", "8"]]},
-    explain:'عدد الأسر = مجموع التكرارات = '+M('3 + 4 + 7 + 8 = 22')+' أسرة.'
-  },
+    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "3", "4", "7", "8"]]}},
   { level:"medium", type:"num", pts:5,
     text:'يوضح مخطط القطاعات الدائرية المقابل نسب المواد المفضلة لدى مجموعة من الطلاب. فما النسبة المئوية لقطاع الدراسات؟',
-    ans:["15"],
     unit:"%",
-    pie:{"items": [{"n": "الرياضيات", "v": "45%", "a": 162.0}, {"n": "اللغات", "v": "25%", "a": 90.0}, {"n": "العلوم", "v": "15%", "a": 54.0}, {"n": "الدراسات", "v": "؟", "a": 54.0}]},
-    explain:'مجموع النسب المئوية لجميع القطاعات = 100%، إذن النسبة = '+M('100% − (45% + 25% + 15%) = 15%')+'.'
-  },
+    pie:{"items": [{"n": "الرياضيات", "v": "45%", "a": 162.0}, {"n": "اللغات", "v": "25%", "a": 90.0}, {"n": "العلوم", "v": "15%", "a": 54.0}, {"n": "الدراسات", "v": "؟", "a": 54.0}]}},
   { level:"hard", type:"mcq", pts:5,
     text:'زاد سعر سلعة 20%، ثم انخفض السعر الجديد 20%. فما نسبة التغير الكلي عن السعر الأصلي؟',
-    opts:[M('9%'), M('0%'), M('40%'), M('−4%')],
-    ans:3,
-    explain:'نفرض السعر الأصلي 100 جنيه: بعد الزيادة = '+M('100 + 20 = 120')+'، وبعد الانخفاض = '+M('120 − 20% × 120 = 96')+'، فالتغير الكلي = '+M('96 − 100 = −4')+'، أي −4%.'
-  },
+    opts:[M('9%'), M('0%'), M('40%'), M('−4%')]},
   { level:"hard", type:"num", pts:5,
     text:'في فصل عدد طلابه 22 طالبًا، يشترك 16 طالبًا في النشاط الرياضي و10 في النشاط الفني و4 في النشاطين معًا. فما عدد الطلاب المشتركين في نشاط واحد على الأقل؟',
-    ans:["22"],
-    unit:"طالبًا",
-    explain:'عدد المشتركين في نشاط واحد على الأقل = '+M('16 + 10 − 4 = 22')+'، لأن الطلاب المشتركين في النشاطين حُسبوا مرتين، فنطرح عددهم مرة واحدة.'
-  },
+    unit:"طالبًا"},
   { level:"hard", type:"num", pts:5,
     text:'مع سمر 200 جنيهًا، أنفقت '+M(F('3','10'))+' المبلغ. فكم جنيهًا أنفقت؟',
-    ans:["60"],
-    unit:"جنيهًا",
-    explain:'نقسم المبلغ على المقام ثم نضرب في البسط: '+M(F('200','10')+' = 20')+'، ثم '+M('20 × 3 = 60')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 30n + 30')+'، حيث n عدد الطلاب. فما تكلفة رحلة يشترك فيها 16 طالبًا؟',
-    ans:["510"],
-    unit:"جنيهًا",
-    explain:'نعوّض بـ '+M('n = 16')+': '+M('C = 30 × 16 + 30 = 480 + 30 = 510')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'يوضح الجدول المقابل توزيعًا تكراريًا لبيانات. فما وسيط هذه البيانات؟',
-    ans:["6"],
     unit:"",
-    table:{"head": ["القيمة", "2", "4", "6", "8"], "rows": [["التكرار", "2", "4", "3", "6"]]},
-    explain:'مجموع التكرارات = '+M('15')+'، فموضع الوسيط هو القيمة التي يصل عندها التكرار التراكمي إلى '+M(F('16','2'))+'، وهي القيمة '+M('6')+'.'
-  },
+    table:{"head": ["القيمة", "2", "4", "6", "8"], "rows": [["التكرار", "2", "4", "3", "6"]]}},
   { level:"hard", type:"num", pts:5,
     text:'الوسط الحسابي لـ 5 قيم يساوي 10. إذا أضفنا إليها القيمة 22، فما الوسط الحسابي الجديد؟',
-    ans:["12"],
-    unit:"",
-    explain:'مجموع القيم = '+M('10 × 5 = 50')+'، وبعد الإضافة = '+M('50 + 22 = 72')+'، والوسط الجديد = '+M(F('72','6')+' = 12')+'.'
-  }
+    unit:""}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -896,6 +836,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -917,13 +858,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c10';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
