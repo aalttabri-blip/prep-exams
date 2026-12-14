@@ -298,131 +298,71 @@ const PW = (b,e) => '( '+b+' )<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('5','0')+' = 1'),
-    ans:0,
-    explain:'أي عدد حقيقي لا يساوي الصفر مرفوعًا للأس صفر يساوي ١.'
-  },
+    math:M(P('5','0')+' = 1')},
   { level:'easy', type:'mcq', pts:5,
     text:'قيمة المقدار التالي هي:',
     math:M(PW('−3','4')),
-    opts:[M('−81'),M('12'),M('81'),M('−12')],
-    ans:2,
-    explain:'الأس زوجي فيكون الناتج موجبًا:'+EQ(M(PW('−3','4')+' = 81'))
-  },
+    opts:[M('−81'),M('12'),M('81'),M('−12')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج ما يلي:',
-    math:M(P('2','3')+' × '+P('2','4')),
-    ans:['128'], unit:'',
-    explain:'الأساس واحد فنجمع الأسس:'+EQ(M(P('2','3')+' × '+P('2','4')+' = '+P('2','7')+' = 128'))
-  },
+    math:M(P('2','3')+' × '+P('2','4')), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'قيمة المقدار التالي هي:',
     math:M(P('2','−3')),
-    opts:[M(F('1','8')),M('8'),M('−8'),M(F('1','6'))],
-    ans:0,
-    explain:EQ(M(P('2','−3')+' = '+F('1',P('2','3'))+' = '+F('1','8')))
-  },
+    opts:[M(F('1','8')),M('8'),M('−8'),M(F('1','6'))]},
   { level:'easy', type:'mcq', pts:5,
     text:'ناتج القسمة التالي هو:',
     math:M(F(P('5','7'),P('5','4'))),
-    opts:[M('25'),M('5'),M('625'),M('125')],
-    ans:3,
-    explain:'الأساس واحد فنطرح الأسس:'+EQ(M(F(P('5','7'),P('5','4'))+' = '+P('5','3')+' = 125'))
-  },
+    opts:[M('25'),M('5'),M('625'),M('125')]},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(PW('2 + 3','2')+' = '+P('2','2')+' + '+P('3','2')),
-    ans:1,
-    explain:'الطرف الأيسر '+M(P('5','2')+' = 25')+' أما الطرف الأيمن '+M('4 + 9 = 13')+'، فالعبارة غير صحيحة.'
-  },
+    math:M(PW('2 + 3','2')+' = '+P('2','2')+' + '+P('3','2'))},
   { level:'easy', type:'mcq', pts:5,
     text:'قيمة المقدار التالي هي:',
     math:M(PW(F('3','4'),'2')),
-    opts:[M(F('6','8')),M(F('9','16')),M(F('3','8')),M(F('9','8'))],
-    ans:1,
-    explain:'نرفع البسط والمقام إلى الأس نفسه:'+EQ(M(PW(F('3','4'),'2')+' = '+F(P('3','2'),P('4','2'))+' = '+F('9','16')))
-  },
+    opts:[M(F('6','8')),M(F('9','16')),M(F('3','8')),M(F('9','8'))]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي:',
-    math:M(P('7','0')+' + '+P('4','1')),
-    ans:['5'], unit:'',
-    explain:EQ(M(P('7','0')+' = 1 ,  '+P('4','1')+' = 4'))+EQ(M('1 + 4 = 5'))
-  },
+    math:M(P('7','0')+' + '+P('4','1')), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'ناتج الضرب التالي هو:',
     math:M(P('2','5')+' × '+P('2','−3')),
-    opts:[M('16'),M('2'),M('4'),M(P('2','−15'))],
-    ans:2,
-    explain:'نجمع الأسس:'+EQ(M('5 + (−3) = 2'))+EQ(M(P('2','5')+' × '+P('2','−3')+' = '+P('2','2')+' = 4'))
-  },
+    opts:[M('16'),M('2'),M('4'),M(P('2','−15'))]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج ما يلي:',
-    math:M(F(P('3','4')+' × '+P('3','2'),P('3','3'))),
-    ans:['27'], unit:'',
-    explain:EQ(M(P('3','4')+' × '+P('3','2')+' = '+P('3','6')))+EQ(M(F(P('3','6'),P('3','3'))+' = '+P('3','3')+' = 27'))
-  },
+    math:M(F(P('3','4')+' × '+P('3','2'),P('3','3'))), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'ناتج الضرب التالي هو:',
     math:M(P('4','3')+' × '+P('5','3')),
-    opts:[M('8000'),M('200'),M('512'),M('1000')],
-    ans:0,
-    explain:'الأس واحد فنجمع الأساسات:'+EQ(M(P('4','3')+' × '+P('5','3')+' = '+P('20','3')+' = 8000'))
-  },
+    opts:[M('8000'),M('200'),M('512'),M('1000')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي:',
-    math:M(PW(F('1','2'),'−3')),
-    ans:['8'], unit:'',
-    explain:'نقلب الكسر ونغيّر إشارة الأس:'+EQ(M(PW(F('1','2'),'−3')+' = '+P('2','3')+' = 8'))
-  },
+    math:M(PW(F('1','2'),'−3')), unit:''},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي:',
-    math:M(F(P('5','4'),P('5','4'))+' + '+P('7','0')),
-    ans:['2'], unit:'',
-    explain:EQ(M(F(P('5','4'),P('5','4'))+' = '+P('5','0')+' = 1'))+EQ(M('1 + 1 = 2'))
-  },
+    math:M(F(P('5','4'),P('5','4'))+' + '+P('7','0')), unit:''},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج ما يلي:',
-    math:M(P('10','7')+' × '+P('10','−5')),
-    ans:['100'], unit:'',
-    explain:'نجمع الأسس:'+EQ(M(P('10','7')+' × '+P('10','−5')+' = '+P('10','2')+' = 100'))
-  },
+    math:M(P('10','7')+' × '+P('10','−5')), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'قيمة المقدار التالي هي:',
     math:M(PW('0.2','−1')),
-    opts:[M('0.2'),M('2'),M('0.5'),M('5')],
-    ans:3,
-    explain:'نقلب العدد ونغيّر إشارة الأس:'+EQ(M(PW('0.2','−1')+' = '+PW(F('1','5'),'−1')+' = 5'))
-  },
+    opts:[M('0.2'),M('2'),M('0.5'),M('5')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد قيمة المقدار التالي:',
-    math:M(P('5','2')+' × '+P('5','0')+' × '+P('5','−1')),
-    ans:['5'], unit:'',
-    explain:'نجمع الأسس:'+EQ(M('2 + 0 + (−1) = 1'))+EQ(M(P('5','2')+' × '+P('5','0')+' × '+P('5','−1')+' = '+P('5','1')+' = 5'))
-  },
+    math:M(P('5','2')+' × '+P('5','0')+' × '+P('5','−1')), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'أوجد قيمة x التي تحقق المعادلة التالية:',
-    math:M(P('3','x')+' × '+P('3','2')+' = '+P('3','7')),
-    ans:['5'], unit:'',
-    explain:'نجمع الأسس في الطرف الأيسر:'+EQ(M(P('3','x')+' × '+P('3','2')+' = '+P('3','x + 2')))+EQ(M('x + 2 = 7'))+EQ(M('x = 5'))
-  },
+    math:M(P('3','x')+' × '+P('3','2')+' = '+P('3','7')), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'إذا كان n = 3 فأوجد قيمة المقدار التالي:',
-    math:M(P('2','n + 1')+' × '+P('2','n − 1')),
-    ans:['64'], unit:'',
-    explain:'نجمع الأسس:'+EQ(M('(n + 1) + (n − 1) = 2n'))+EQ(M(P('2','n + 1')+' × '+P('2','n − 1')+' = '+P('2','2n')))+EQ(M('2 × 3 = 6 ,  '+P('2','6')+' = 64'))
-  },
+    math:M(P('2','n + 1')+' × '+P('2','n − 1')), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'أوجد ناتج ما يلي في أبسط صورة:',
-    math:M(F(P('2','4')+' × '+P('3','4'),P('6','2'))),
-    ans:['36'], unit:'',
-    explain:'الأس واحد فنجمع الأساسات في البسط:'+EQ(M(P('2','4')+' × '+P('3','4')+' = '+P('6','4')))+EQ(M(F(P('6','4'),P('6','2'))+' = '+P('6','2')+' = 36'))
-  },
+    math:M(F(P('2','4')+' × '+P('3','4'),P('6','2'))), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'أوجد قيمة x التي تحقق المعادلة التالية:',
-    math:M(F(P('7','x')+' × '+P('7','3'),P('7','5'))+' = 49'),
-    ans:['4'], unit:'',
-    explain:'نجمع الأسس في البسط:'+EQ(M(F(P('7','x')+' × '+P('7','3'),P('7','5'))+' = '+P('7','x + 3 − 5')))+EQ(M(P('7','x − 2')+' = '+P('7','2')))+EQ(M('x − 2 = 2 ,  x = 4'))
-  }
+    math:M(F(P('7','x')+' × '+P('7','3'),P('7','5'))+' = 49'), unit:''}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -929,6 +869,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -950,13 +891,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-1-5';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
