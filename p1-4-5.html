@@ -291,113 +291,53 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'المضلع شكل مستوٍ مغلق يتكون من ثلاث قطع مستقيمة أو أكثر.',
-    ans:0,
-    explain:'هذا هو تعريف المضلع: شكل مغلق من اتحاد ثلاث قطع مستقيمة أو أكثر تتقاطع عند أطرافها فقط.'
-  },
+    text:'المضلع شكل مستوٍ مغلق يتكون من ثلاث قطع مستقيمة أو أكثر.'},
   { level:'easy', type:'mcq', pts:5,
     text:'المضلع الذي له 6 أضلاع يسمى:',
-    opts:['مخمس','مسبع','مسدس','مثمن'],
-    ans:2,
-    explain:'المضلع ذو الأضلاع الستة يسمى مسدسًا (سداسيًا).'
-  },
+    opts:['مخمس','مسبع','مسدس','مثمن']},
   { level:'easy', type:'num', pts:5,
-    text:'ما مجموع قياسات الزوايا الداخلة لمضلع خماسي؟',
-    ans:['540'], unit:'درجة',
-    explain:'الشكل الخماسي ينقسم إلى 3 مثلثات:'+EQ(M('3 × 180° = 540°'))
-  },
+    text:'ما مجموع قياسات الزوايا الداخلة لمضلع خماسي؟', unit:'درجة'},
   { level:'easy', type:'num', pts:5,
-    text:'مضلع عدد أضلاعه 7. كم مثلثًا ينتج عند رسم جميع الأقطار من أحد رؤوسه؟',
-    ans:['5'], unit:'مثلثات',
-    explain:'عدد المثلثات = عدد الأضلاع − 2:'+EQ(M('7 − 2 = 5'))
-  },
+    text:'مضلع عدد أضلاعه 7. كم مثلثًا ينتج عند رسم جميع الأقطار من أحد رؤوسه؟', unit:'مثلثات'},
   { level:'easy', type:'mcq', pts:5,
     text:'المضلع المنتظم هو مضلع:',
-    opts:['جميع أضلاعه متساوية وجميع زواياه متساوية','جميع أضلاعه متساوية فقط','جميع زواياه متساوية فقط','عدد أضلاعه زوجي'],
-    ans:0,
-    explain:'يتحقق في المضلع المنتظم شرطان معًا: تساوي جميع الأضلاع في الطول، وتساوي جميع الزوايا الداخلة في القياس.'
-  },
+    opts:['جميع أضلاعه متساوية وجميع زواياه متساوية','جميع أضلاعه متساوية فقط','جميع زواياه متساوية فقط','عدد أضلاعه زوجي']},
   { level:'easy', type:'tf', pts:5,
-    text:'المضلع المحدب يحتوي على زاوية داخلة منعكسة.',
-    ans:1,
-    explain:'المضلع المحدب لا يحتوي على أي زاوية داخلة منعكسة، أما المضلع المقعر فيحتوي على زاوية منعكسة واحدة على الأقل.'
-  },
+    text:'المضلع المحدب يحتوي على زاوية داخلة منعكسة.'},
   { level:'easy', type:'num', pts:5,
-    text:'مضلع مجموع قياسات زواياه الداخلة 900°. فكم عدد أضلاعه؟',
-    ans:['7'], unit:'أضلاع',
-    explain:'عدد المثلثات:'+EQ(M(F(900,180)+' = 5'))+'وعدد الأضلاع = عدد المثلثات + 2:'+EQ(M('5 + 2 = 7'))
-  },
+    text:'مضلع مجموع قياسات زواياه الداخلة 900°. فكم عدد أضلاعه؟', unit:'أضلاع'},
   { level:'easy', type:'mcq', pts:5,
     text:'المضلع الذي يحتوي على زاوية داخلة منعكسة يسمى مضلعًا:',
-    opts:['محدبًا','منتظمًا','متساوي الأضلاع','مقعرًا'],
-    ans:3,
-    explain:'المضلع الذي يحتوي على زاوية منعكسة واحدة على الأقل من زواياه الداخلة هو مضلع مقعر.'
-  },
+    opts:['محدبًا','منتظمًا','متساوي الأضلاع','مقعرًا']},
   { level:'medium', type:'num', pts:5,
-    text:'ما مجموع قياسات الزوايا الداخلة لمضلع سداسي؟',
-    ans:['720'], unit:'درجة',
-    explain:'المضلع السداسي ينقسم إلى 4 مثلثات:'+EQ(M('4 × 180° = 720°'))
-  },
+    text:'ما مجموع قياسات الزوايا الداخلة لمضلع سداسي؟', unit:'درجة'},
   { level:'medium', type:'num', pts:5,
-    text:'ما قياس الزاوية الداخلة الواحدة في الخماسي المنتظم؟',
-    ans:['108'], unit:'درجة',
-    explain:'مجموع الزوايا 540°، وزواياه متساوية:'+EQ(M(F(540,5)+' = 108°'))
-  },
+    text:'ما قياس الزاوية الداخلة الواحدة في الخماسي المنتظم؟', unit:'درجة'},
   { level:'medium', type:'num', pts:5,
-    text:'ما قياس الزاوية الداخلة الواحدة في المضلع الثماني المنتظم؟',
-    ans:['135'], unit:'درجة',
-    explain:'مجموع الزوايا:'+EQ(M('6 × 180° = 1080°'))+'وقياس الزاوية الواحدة:'+EQ(M(F(1080,8)+' = 135°'))
-  },
+    text:'ما قياس الزاوية الداخلة الواحدة في المضلع الثماني المنتظم؟', unit:'درجة'},
   { level:'medium', type:'num', pts:5,
-    text:'كم قطرًا يمكن رسمه من أحد رؤوس مضلع عدد أضلاعه 12؟',
-    ans:['9'], unit:'أقطار',
-    explain:'من كل رأس نرسم أقطارًا إلى جميع الرؤوس عدا الرأس نفسه والرأسين المجاورين:'+EQ(M('12 − 3 = 9'))
-  },
+    text:'كم قطرًا يمكن رسمه من أحد رؤوس مضلع عدد أضلاعه 12؟', unit:'أقطار'},
   { level:'medium', type:'num', pts:5,
     text:'قياسات زوايا مضلع خماسي (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('x , x + 20 , 2x , 100 , 120'),
-    ans:['75'],
-    explain:'مجموع الزوايا الداخلة للخماسي 540°:'+EQ(M('x + x + 20 + 2x + 100 + 120 = 540'))+EQ(M('4x + 240 = 540'))+EQ(M('4x = 300 ,  x = 75'))
-  },
+    math:M('x , x + 20 , 2x , 100 , 120')},
   { level:'medium', type:'mcq', pts:5,
     text:'أي الأشكال التالية يمكن أن يكون مضلعًا منتظمًا؟',
-    opts:['مستطيل غير مربع','مربع','معين غير مربع','متوازي أضلاع'],
-    ans:1,
-    explain:'المربع جميع أضلاعه متساوية وجميع زواياه متساوية (قوائم)، فهو مضلع منتظم.'
-  },
+    opts:['مستطيل غير مربع','مربع','معين غير مربع','متوازي أضلاع']},
   { level:'medium', type:'num', pts:5,
-    text:'مضلع منتظم قياس كل زاوية داخلة فيه 120°. فكم عدد أضلاعه؟',
-    ans:['6'], unit:'أضلاع',
-    explain:'نجرب المسدس المنتظم:'+EQ(M(F('4 × 180°',6)+' = 120°'))+'فعدد أضلاعه 6.'
-  },
+    text:'مضلع منتظم قياس كل زاوية داخلة فيه 120°. فكم عدد أضلاعه؟', unit:'أضلاع'},
   { level:'medium', type:'mcq', pts:5,
     text:'كم محور تماثل للمسدس المنتظم؟',
-    opts:['3','4','6','8'],
-    ans:2,
-    explain:'للمضلع المنتظم عدد محاور تماثل يساوي عدد أضلاعه، وللمسدس 6 محاور.'
-  },
+    opts:['3','4','6','8']},
   { level:'hard', type:'num', pts:5,
-    text:'مضلع منتظم قياس كل زاوية داخلة فيه 150°. فكم عدد أضلاعه؟',
-    ans:['12'], unit:'ضلعًا',
-    explain:'نفرض عدد الأضلاع n:'+EQ(M('(n − 2) × 180° = 150° × n'))+EQ(M('180n − 360 = 150n'))+EQ(M('30n = 360 ,  n = 12'))
-  },
+    text:'مضلع منتظم قياس كل زاوية داخلة فيه 150°. فكم عدد أضلاعه؟', unit:'ضلعًا'},
   { level:'hard', type:'num', pts:5,
     text:'ABCD شكل رباعي، قياسات زواياه A و B و C و D (بالدرجات) كما يلي. فما قياس الزاوية D؟',
-    math:M('3x , 4x , 5x , 18x'),
-    ans:['216'], unit:'درجة',
-    explain:'مجموع زوايا الشكل الرباعي 360°:'+EQ(M('3x + 4x + 5x + 18x = 360'))+EQ(M('30x = 360 ,  x = 12'))+'والزاوية D:'+EQ(M('18 × 12° = 216°'))+'وهي زاوية منعكسة، فالشكل مقعر.'
-  },
+    math:M('3x , 4x , 5x , 18x'), unit:'درجة'},
   { level:'hard', type:'num', pts:5,
-    text:'في مضلع سداسي، ثلاث من زواياه الداخلة قياس كل منها 130°، واثنتان قياس كل منهما 110°. فما قياس الزاوية السادسة؟',
-    ans:['110'], unit:'درجة',
-    explain:'مجموع زوايا السداسي 720°:'+EQ(M('3 × 130° + 2 × 110° = 610°'))+'والزاوية السادسة:'+EQ(M('720° − 610° = 110°'))
-  },
+    text:'في مضلع سداسي، ثلاث من زواياه الداخلة قياس كل منها 130°، واثنتان قياس كل منهما 110°. فما قياس الزاوية السادسة؟', unit:'درجة'},
   { level:'hard', type:'mcq', pts:5,
     text:'مضلع منتظم مجموع قياسات زواياه الداخلة 1260°. فما قياس كل زاوية داخلة فيه؟',
-    opts:['140°','135°','144°','150°'],
-    ans:0,
-    explain:'عدد المثلثات:'+EQ(M(F(1260,180)+' = 7'))+'فعدد الأضلاع 9، وقياس كل زاوية:'+EQ(M(F(1260,9)+' = 140°'))
-  }
+    opts:['140°','135°','144°','150°']}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -859,6 +799,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -880,13 +821,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-4-5';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
