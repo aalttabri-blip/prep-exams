@@ -291,116 +291,56 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'مجموع قياسات الزوايا الداخلة لأي مثلث يساوي 180°.',
-    ans:0,
-    explain:'هذه هي القاعدة الأساسية لزوايا المثلث الداخلة.'
-  },
+    text:'مجموع قياسات الزوايا الداخلة لأي مثلث يساوي 180°.'},
   { level:'easy', type:'mcq', pts:5,
     text:'المثلث الذي إحدى زواياه قائمة يسمى مثلثًا:',
-    opts:['حاد الزوايا','منفرج الزاوية','قائم الزاوية','متساوي الأضلاع'],
-    ans:2,
-    explain:'المثلث الذي به زاوية قائمة (90°) يسمى قائم الزاوية.'
-  },
+    opts:['حاد الزوايا','منفرج الزاوية','قائم الزاوية','متساوي الأضلاع']},
   { level:'easy', type:'num', pts:5,
-    text:'في مثلث، قياسا زاويتين فيه 50° و60°. فما قياس الزاوية الثالثة؟',
-    ans:['70'], unit:'درجة',
-    explain:'مجموع الزوايا الداخلة 180°:'+EQ(M('180° − (50° + 60°) = 70°'))
-  },
+    text:'في مثلث، قياسا زاويتين فيه 50° و60°. فما قياس الزاوية الثالثة؟', unit:'درجة'},
   { level:'easy', type:'num', pts:5,
-    text:'ما قياس كل زاوية داخلة في مثلث متساوي الأضلاع؟',
-    ans:['60'], unit:'درجة',
-    explain:'زوايا المثلث متساوي الأضلاع متساوية ومجموعها 180°:'+EQ(M(F(180,3)+' = 60°'))
-  },
+    text:'ما قياس كل زاوية داخلة في مثلث متساوي الأضلاع؟', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'قياس الزاوية الخارجة عن المثلث يساوي:',
-    opts:['مجموع قياسي الزاويتين الداخلتين البعيدتين عنها','قياس الزاوية الداخلة المجاورة لها','180°','90°'],
-    ans:0,
-    explain:'قياس الزاوية الخارجة عن المثلث يساوي مجموع قياسي الزاويتين الداخلتين اللتين ليستا مجاورتين لها.'
-  },
+    opts:['مجموع قياسي الزاويتين الداخلتين البعيدتين عنها','قياس الزاوية الداخلة المجاورة لها','180°','90°']},
   { level:'easy', type:'tf', pts:5,
-    text:'يمكن رسم مثلث أطوال أضلاعه 2 سم و3 سم و6 سم.',
-    ans:1,
-    explain:'مجموع أصغر طولين:'+EQ(M('2 + 3 = 5'))+'وهو أصغر من الضلع الثالث 6، فلا يمكن رسم المثلث.'
-  },
+    text:'يمكن رسم مثلث أطوال أضلاعه 2 سم و3 سم و6 سم.'},
   { level:'easy', type:'num', pts:5,
-    text:'مثلث قائم الزاوية، قياس إحدى زاويتيه الحادتين 35°. فما قياس الزاوية الحادة الأخرى؟',
-    ans:['55'], unit:'درجة',
-    explain:'مجموع الزاويتين الحادتين 90°:'+EQ(M('90° − 35° = 55°'))
-  },
+    text:'مثلث قائم الزاوية، قياس إحدى زاويتيه الحادتين 35°. فما قياس الزاوية الحادة الأخرى؟', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مجموعة من الأطوال التالية (بالسنتيمتر) يمكن أن تكون أطوال أضلاع مثلث؟',
-    opts:['2 , 3 , 6', '3 , 4 , 8', '1 , 2 , 4', '5 , 6 , 10'],
-    ans:3,
-    explain:'مجموع أصغر طولين يجب أن يكون أكبر من الطول الثالث:'+EQ(M('5 + 6 = 11 > 10'))+'وفي بقية الاختيارات المجموع أصغر من الطول الثالث أو يساويه.'
-  },
+    opts:['2 , 3 , 6', '3 , 4 , 8', '1 , 2 , 4', '5 , 6 , 10']},
   { level:'medium', type:'num', pts:5,
     text:'في المثلث المقابل قياسات الزوايا الداخلة 2x و3x و4x. أوجد قيمة x.',
-    tri:{B:40,C:60,A:80, lb:'2x', lc:'3x', la:'4x'},
-    ans:['20'],
-    explain:'مجموع الزوايا الداخلة 180°:'+EQ(M('2x + 3x + 4x = 180'))+EQ(M('9x = 180 ,  x = 20'))
-  },
+    tri:{B:40,C:60,A:80, lb:'2x', lc:'3x', la:'4x'}},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل ضلع المثلث ممتد من C. أوجد قياس الزاوية الخارجة x.',
-    tri:{B:50,C:60,A:70, lb:'50°', la:'70°', ext:{at:'C', label:'x'}},
-    ans:['120'], unit:'درجة',
-    explain:'الزاوية الخارجة تساوي مجموع الزاويتين الداخلتين البعيدتين:'+EQ(M('x = 50° + 70° = 120°'))
-  },
+    tri:{B:50,C:60,A:70, lb:'50°', la:'70°', ext:{at:'C', label:'x'}}, unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل ضلع المثلث ممتد من C. أوجد قيمة x.',
-    tri:{B:50,C:60,A:70, lb:'(x+20)°', la:'(2x+10)°', ext:{at:'C', label:'(5x−30)°'}},
-    ans:['30'],
-    explain:'الزاوية الخارجة تساوي مجموع الداخلتين البعيدتين:'+EQ(M('5x − 30 = x + 20 + 2x + 10'))+EQ(M('5x − 30 = 3x + 30'))+EQ(M('2x = 60 ,  x = 30'))
-  },
+    tri:{B:50,C:60,A:70, lb:'(x+20)°', la:'(2x+10)°', ext:{at:'C', label:'(5x−30)°'}}},
   { level:'medium', type:'num', pts:5,
-    text:'نسبة قياسات زوايا مثلث 2 : 3 : 4. فما قياس أكبر زاوية فيه؟',
-    ans:['80'], unit:'درجة',
-    explain:'مجموع أجزاء النسبة 9 يمثل 180°، والجزء الواحد:'+EQ(M(F(180,9)+' = 20°'))+'الزاوية الأكبر:'+EQ(M('4 × 20° = 80°'))
-  },
+    text:'نسبة قياسات زوايا مثلث 2 : 3 : 4. فما قياس أكبر زاوية فيه؟', unit:'درجة'},
   { level:'medium', type:'mcq', pts:5,
     text:'مثلث طولا ضلعين فيه 5 سم و8 سم. أي الأطوال التالية يمكن أن يكون طول الضلع الثالث؟',
-    opts:['2 سم','8 سم','3 سم','13 سم'],
-    ans:1,
-    explain:'الضلع الثالث أكبر من الفرق 3 وأقل من المجموع 13، فالقيمة 8 فقط تحقق ذلك.'
-  },
+    opts:['2 سم','8 سم','3 سم','13 سم']},
   { level:'medium', type:'num', pts:5,
-    text:'مثلث طولا ضلعين فيه 6 سم و9 سم. ما أكبر عدد صحيح يمكن أن يكون طول الضلع الثالث؟',
-    ans:['14'], unit:'سم',
-    explain:'الضلع الثالث أكبر من 3 وأقل من 15:'+EQ(M('3 < c < 15'))+'وأكبر عدد صحيح هو 14.'
-  },
+    text:'مثلث طولا ضلعين فيه 6 سم و9 سم. ما أكبر عدد صحيح يمكن أن يكون طول الضلع الثالث؟', unit:'سم'},
   { level:'medium', type:'num', pts:5,
-    text:'مثلث متساوي الساقين قياس زاوية الرأس فيه 40°. فما قياس كل من زاويتي القاعدة؟',
-    ans:['70'], unit:'درجة',
-    explain:'زاويتا القاعدة متساويتان ومجموعهما:'+EQ(M('180° − 40° = 140°'))+'وقياس كل منهما:'+EQ(M(F(140,2)+' = 70°'))
-  },
+    text:'مثلث متساوي الساقين قياس زاوية الرأس فيه 40°. فما قياس كل من زاويتي القاعدة؟', unit:'درجة'},
   { level:'medium', type:'mcq', pts:5,
     text:'المثلث الذي قياسات زواياه 110° و40° و30° هو مثلث:',
-    opts:['حاد الزوايا','قائم الزاوية','منفرج الزاوية','متساوي الأضلاع'],
-    ans:2,
-    explain:'المثلث الذي به زاوية منفرجة (110°) يسمى منفرج الزاوية.'
-  },
+    opts:['حاد الزوايا','قائم الزاوية','منفرج الزاوية','متساوي الأضلاع']},
   { level:'hard', type:'num', pts:5,
     text:'في الشكل المقابل ضلع المثلث ممتد من C. أوجد قيمة x.',
-    tri:{B:45,C:70,A:65, lb:'x', la:'(x+20)°', ext:{at:'C', label:'110°'}},
-    ans:['45'],
-    explain:'الزاوية الخارجة تساوي مجموع الداخلتين البعيدتين:'+EQ(M('x + (x + 20) = 110'))+EQ(M('2x = 90 ,  x = 45'))
-  },
+    tri:{B:45,C:70,A:65, lb:'x', la:'(x+20)°', ext:{at:'C', label:'110°'}}},
   { level:'hard', type:'num', pts:5,
     text:'مثلث متساوي الساقين، قياسا زاويتي القاعدة فيه (بالدرجات) وقياس زاوية الرأس كما يلي. أوجد قيمة x:',
-    math:M('2x + 5 , 2x + 5 , x + 30'),
-    ans:['28'],
-    explain:'مجموع الزوايا 180°:'+EQ(M('(2x + 5) + (2x + 5) + (x + 30)'))+EQ(M('= 180'))+EQ(M('5x + 40 = 180'))+EQ(M('5x = 140 ,  x = 28'))
-  },
+    math:M('2x + 5 , 2x + 5 , x + 30')},
   { level:'hard', type:'num', pts:5,
-    text:'مثلث أطوال أضلاعه 7 سم و11 سم وx سم، حيث x عدد صحيح. فكم قيمة صحيحة ممكنة لـ x؟',
-    ans:['13'],
-    explain:'طول الضلع الثالث أكبر من الفرق 4 وأقل من المجموع 18:'+EQ(M('4 < x < 18'))+'والقيم الصحيحة هي من 5 إلى 17:'+EQ(M('17 − 5 + 1 = 13'))
-  },
+    text:'مثلث أطوال أضلاعه 7 سم و11 سم وx سم، حيث x عدد صحيح. فكم قيمة صحيحة ممكنة لـ x؟'},
   { level:'hard', type:'mcq', pts:5,
     text:'الزاوية الخارجة عند إحدى زاويتي القاعدة في مثلث متساوي الساقين قياسها 130°. فما قياس زاوية رأس المثلث؟',
-    opts:['80°','50°','100°','130°'],
-    ans:0,
-    explain:'زاوية القاعدة الداخلة:'+EQ(M('180° − 130° = 50°'))+'وزاويتا القاعدة متساويتان، فزاوية الرأس:'+EQ(M('180° − (50° + 50°) = 80°'))
-  }
+    opts:['80°','50°','100°','130°']}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -862,6 +802,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -883,13 +824,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-4-3';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
