@@ -297,137 +297,77 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: إذا قطع مستقيمان متوازيان قاطعين فإن الأجزاء المقطوعة على القاطعين تكون متساوية دائمًا.',
-    fig3:{k:'par4'},
-    ans:1,
-    explain:'العبارة خاطئة: التساوي مشروط بأن تكون الأجزاء المقطوعة على أحد القاطعين متساوية في الطول.'
-  },
+    fig3:{k:'par4'}},
   { level:'easy', type:'mcq', pts:5,
     text:'القطعة المتوسطة في المثلث هي القطعة المستقيمة الواصلة بين:',
-    opts:['منتصفي ضلعين','رأس ومنتصف الضلع المقابل','رأسين من رؤوس المثلث','منتصف ضلع ونقطة على ضلع آخر'],
-    ans:0,
-    explain:'القطعة المتوسطة توصل بين منتصفي ضلعين، ويوجد في كل مثلث ثلاث قطع متوسطة.'
-  },
+    opts:['منتصفي ضلعين','رأس ومنتصف الضلع المقابل','رأسين من رؤوس المثلث','منتصف ضلع ونقطة على ضلع آخر']},
   { level:'easy', type:'num', pts:5,
     text:'أوجد طول DE في الشكل المقابل.',
     math:M('D منتصف AB')+'<br>'+M('E منتصف AC'),
-    fig3:{k:'mid', de:'س', bc:'14 سم'},
-    ans:['7'], unit:'سم',
-    explain:'DE قطعة متوسطة:'+EQ(M('DE = ½ × BC = ½ × 14 = 7'))
-  },
+    fig3:{k:'mid', de:'س', bc:'14 سم'}, unit:'سم'},
   { level:'easy', type:'mcq', pts:5,
     text:'عدد القطع المتوسطة في أي مثلث يساوي:',
-    opts:['واحدة','اثنتين','ثلاثة','ستة'],
-    ans:2,
-    explain:'لكل ضلع قطعة متوسطة موازية له، فالمجموع ثلاث قطع.'
-  },
+    opts:['واحدة','اثنتين','ثلاثة','ستة']},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: القطعة المتوسطة في المثلث توازي الضلع الثالث وطولها نصف طوله.',
-    fig3:{k:'mid3'},
-    ans:0,
-    explain:'هذا نص نظرية القطعة المتوسطة في المثلث.'
-  },
+    fig3:{k:'mid3'}},
   { level:'easy', type:'num', pts:5,
     text:'DF قطعة متوسطة في المثلث ABC طولها 5 سم. أوجد طول الضلع الذي توازيه.',
-    fig3:{k:'mid3', d2:'5 سم'},
-    ans:['10'], unit:'سم',
-    explain:'القطعة المتوسطة نصف الضلع الثالث:'+EQ(M('AC = 2 × 5 = 10'))
-  },
+    fig3:{k:'mid3', d2:'5 سم'}, unit:'سم'},
   { level:'easy', type:'mcq', pts:5,
     text:'الشعاع المرسوم من منتصف ضلع في المثلث موازيًا لأحد الضلعين الآخرين:',
-    opts:['يوازي الضلع الثالث','ينصف الضلع الثالث','يساوي الضلع الثالث','ينصف الزاوية المقابلة'],
-    ans:1,
-    explain:'هذا نص نظرية (3-2): الشعاع ينصف الضلع الثالث.'
-  },
+    opts:['يوازي الضلع الثالث','ينصف الضلع الثالث','يساوي الضلع الثالث','ينصف الزاوية المقابلة']},
   { level:'easy', type:'mcq', pts:5,
     text:'قُسمت القطعة AB طولها 12 سم إلى ثلاثة أجزاء متساوية بمستقيمات متوازية. ما طول الجزء الواحد؟',
     fig3:{k:'par4'},
-    opts:['3 سم','4 سم','6 سم','9 سم'],
-    ans:1,
-    explain:'الأجزاء الثلاثة متساوية، فطول الجزء الواحد 4 سم.'
-  },
+    opts:['3 سم','4 سم','6 سم','9 سم']},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: في الشكل، إذا كان AD = DX = XB فإن AH = HY = YC.',
-    fig3:{k:'par4'},
-    ans:0,
-    explain:'نظرية (3-1): الأجزاء المتساوية على أحد القاطعين تُنتج أجزاءً متساوية على القاطع الآخر.'
-  },
+    fig3:{k:'par4'}},
   { level:'medium', type:'mcq', pts:5,
     text:'في المثلث ABC، أطوال القطع المتوسطة الثلاث 5 سم و 6 سم و 7 سم كما في الشكل. ما محيط المثلث؟',
     fig3:{k:'mid3', d1:'5 سم', d2:'6 سم', d3:'7 سم'},
-    opts:['18 سم','24 سم','12 سم','36 سم'],
-    ans:3,
-    explain:'كل ضلع ضعف القطعة المتوسطة المقابلة له:'+EQ(M('10 + 12 + 14 = 36'))
-  },
+    opts:['18 سم','24 سم','12 سم','36 سم']},
   { level:'medium', type:'num', pts:5,
     text:'محيط مثلث يساوي 28 سم. أوجد محيط المثلث الذي رؤوسه منتصفات أضلاعه.',
-    fig3:{k:'mid3'},
-    ans:['14'], unit:'سم',
-    explain:'أضلاع المثلث الداخلي أنصاف أضلاع المثلث الأصلي، فمحيطه نصف المحيط = 14 سم.'
-  },
+    fig3:{k:'mid3'}, unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'أوجد طول EC في الشكل المقابل.',
     math:M('D منتصف AB , DE // BC')+'<br>'+M('AE = 7 سم'),
     fig3:{k:'mid', ec:'7 سم'},
-    opts:['7 سم','6 سم','14 سم','3.5 سم'],
-    ans:0,
-    explain:'بنظرية (3-2) النقطة E منتصف AC، فيتساوى الجزآن:'+EQ(M('EC = AE = 7'))
-  },
+    opts:['7 سم','6 سم','14 سم','3.5 سم']},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: طول القطعة المتوسطة في المثلث يساوي ضعف طول الضلع الثالث.',
-    fig3:{k:'mid', de:'س', bc:'12 سم'},
-    ans:1,
-    explain:'العبارة خاطئة: طولها نصف طول الضلع الثالث، لا ضعفه.'
-  },
+    fig3:{k:'mid', de:'س', bc:'12 سم'}},
   { level:'medium', type:'num', pts:5,
     text:'أوجد محيط المثلث ABC في الشكل المقابل.',
     math:M('D منتصف AB , E منتصف AC')+'<br>'+M('F منتصف BC')+'<br>'+M('DE = 6 سم , DF = 3 سم')+'<br>'+M('EF = 5 سم'),
-    fig3:{k:'mid3', d1:'6 سم', d2:'3 سم', d3:'5 سم'},
-    ans:['28'], unit:'سم',
-    explain:'نضاعف كل قطعة متوسطة:'+EQ(M('BC = 12 , AC = 6 , AB = 10'))+EQ(M('6 + 10 + 12 = 28'))
-  },
+    fig3:{k:'mid3', d1:'6 سم', d2:'3 سم', d3:'5 سم'}, unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'EF قطعة متوسطة في المثلث ABC طولها 4.5 سم. ما طول الضلع الذي توازيه؟',
     fig3:{k:'mid3', d3:'4.5 سم'},
-    opts:['4.5 سم','2.25 سم','9 سم','18 سم'],
-    ans:2,
-    explain:'الضلع ضعف القطعة المتوسطة:'+EQ(M('2 × 4.5 = 9'))
-  },
+    opts:['4.5 سم','2.25 سم','9 سم','18 سم']},
   { level:'medium', type:'num', pts:5,
     text:'أوجد طول AC في الشكل المقابل.',
     math:M('D منتصف AB , E منتصف AC')+'<br>'+M('AE = 8 سم'),
-    fig3:{k:'mid', ec:'8 سم'},
-    ans:['16'], unit:'سم',
-    explain:'E منتصف AC:'+EQ(M('AC = 2 × 8 = 16'))
-  },
+    fig3:{k:'mid', ec:'8 سم'}, unit:'سم'},
   { level:'hard', type:'mcq', pts:5,
     text:'أوجد طول CE في الشكل المقابل.',
     math:M('m (∠ A ) = 90° , D منتصف AB')+'<br>'+M('DE // AC')+'<br>'+M('ED = 5 سم , DB = 12 سم'),
     fig3:{k:'ray', de:'5 سم', db:'12 سم'},
-    opts:['17 سم','7 سم','12 سم','13 سم'],
-    ans:3,
-    explain:'DE // AC و D منتصف AB ⟹ E منتصف BC فيكون CE = EB. وفي المثلث القائم EDB:'+EQ(M('EB² = 5² + 12² = 25 + 144 = 169'))+EQ(M('EB = 13'))
-  },
+    opts:['17 سم','7 سم','12 سم','13 سم']},
   { level:'hard', type:'mcq', pts:5,
     text:'في متوازي الأضلاع ABCD تقاطع القطران في M، ورُسم MH // AB فقطع BC في H. أي العبارات التالية صحيحة؟',
     fig3:{k:'plg'},
-    opts:['H منتصف BC','H منتصف CD','MH = AB','MH = 2 AB'],
-    ans:0,
-    explain:'M منتصف القطر AC، وفي المثلث ABC يكون MH // AB و M منتصف AC، فينصف الشعاع BC أي H منتصف BC.'
-  },
+    opts:['H منتصف BC','H منتصف CD','MH = AB','MH = 2 AB']},
   { level:'hard', type:'num', pts:5,
     text:'DE قطعة متوسطة في المثلث ABC توازي BC كما في الشكل. أوجد قيمة X.',
     math:M('DE = X + 2 سم')+'<br>'+M('BC = 3X − 2 سم'),
-    fig3:{k:'mid', de:'X + 2', bc:'3X − 2'},
-    ans:['6'], unit:'',
-    explain:'القطعة المتوسطة نصف الضلع الثالث:'+EQ(M('2 (X + 2) = 3X − 2'))+EQ(M('2X + 4 = 3X − 2'))+EQ(M('X = 6'))
-  },
+    fig3:{k:'mid', de:'X + 2', bc:'3X − 2'}, unit:''},
   { level:'hard', type:'num', pts:5,
     text:'أوجد طول DE في الشكل المقابل.',
     math:M('m (∠ B ) = 90° , AB = 6 سم')+'<br>'+M('BC = 8 سم')+'<br>'+M('D منتصف AB , E منتصف BC'),
-    fig3:{k:'rtmid', db:'6 سم', bc:'8 سم', de:'س'},
-    ans:['5'], unit:'سم',
-    explain:'أولًا الوتر:'+EQ(M('AC² = 6² + 8² = 36 + 64 = 100'))+EQ(M('AC = 10'))+'و DE قطعة متوسطة:'+EQ(M('DE = ½ × 10 = 5'))
-  }
+    fig3:{k:'rtmid', db:'6 سم', bc:'8 سم', de:'س'}, unit:'سم'}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -1079,6 +1019,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1100,13 +1041,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-3-3';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
