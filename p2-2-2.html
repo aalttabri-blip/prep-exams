@@ -297,131 +297,71 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','2')+' + 8x + 12 = ( x + 2 )( x + 6 )'),
-    ans:0,
-    explain:'نبحث عن عددين حاصل ضربهما 12 ومجموعهما 8، وهما 2 و 6:'+EQ(M(P('x','2')+' + 8x + 12'))+EQ(M('= ( x + 2 )( x + 6 )'))
-  },
+    math:M(P('x','2')+' + 8x + 12 = ( x + 2 )( x + 6 )')},
   { level:'easy', type:'mcq', pts:5,
     text:'أي زوج من الأعداد حاصل ضربه 15 ومجموعه 8؟',
     math:M('a × b = 15 ,   a + b = 8'),
-    opts:[M('3 , 5'),M('1 , 15'),M('−3 , −5'),M('−1 , −15')],
-    ans:0,
-    explain:'نبحث عن عددين موجبين، وحاصل ضربهما 15 ومجموعهما 8:'+EQ(M('3 × 5 = 15'))+EQ(M('3 + 5 = 8'))
-  },
+    opts:[M('3 , 5'),M('1 , 15'),M('−3 , −5'),M('−1 , −15')]},
   { level:'easy', type:'num', pts:5,
-    text:'إذا كان '+M(P('x','2')+' + 9x + 20 = ( x + a )( x + b )')+' وكان a أكبر من b، فما قيمة a؟',
-    ans:['5'], unit:'',
-    explain:'العددان حاصل ضربهما 20 ومجموعهما 9 هما 5 و 4، والأكبر هو 5:'+EQ(M('( x + 5 )( x + 4 )'))
-  },
+    text:'إذا كان '+M(P('x','2')+' + 9x + 20 = ( x + a )( x + b )')+' وكان a أكبر من b، فما قيمة a؟', unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','2')+' − 7x + 12'),
-    opts:[M('( x + 3 )( x + 4 )'),M('( x − 2 )( x − 6 )'),M('( x − 3 )( x − 4 )'),M('( x − 1 )( x − 12 )')],
-    ans:2,
-    explain:'حاصل الضرب موجب والمجموع سالب، فالعددان سالبان: −3 و −4:'+EQ(M('( x − 3 )( x − 4 )'))
-  },
+    opts:[M('( x + 3 )( x + 4 )'),M('( x − 2 )( x − 6 )'),M('( x − 3 )( x − 4 )'),M('( x − 1 )( x − 12 )')]},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','2')+' − 5x − 14 = ( x + 7 )( x − 2 )'),
-    ans:1,
-    explain:'بفك القوسين نحصل على '+M(P('x','2')+' + 5x − 14')+' وليس '+M(P('x','2')+' − 5x − 14')+'. والتحليل الصحيح هو:'+EQ(M('( x − 7 )( x + 2 )'))
-  },
+    math:M(P('x','2')+' − 5x − 14 = ( x + 7 )( x − 2 )')},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','2')+' + 3x − 10'),
-    opts:[M('( x − 5 )( x + 2 )'),M('( x + 5 )( x − 2 )'),M('( x + 10 )( x − 1 )'),M('( x − 10 )( x + 1 )')],
-    ans:1,
-    explain:'حاصل الضرب −10 والمجموع 3، والعددان 5 و −2:'+EQ(M('( x + 5 )( x − 2 )'))
-  },
+    opts:[M('( x − 5 )( x + 2 )'),M('( x + 5 )( x − 2 )'),M('( x + 10 )( x − 1 )'),M('( x − 10 )( x + 1 )')]},
   { level:'easy', type:'num', pts:5,
-    text:'إذا كان '+M(P('x','2')+' − 2x − 24 = ( x + a )( x + b )')+' وكان a أصغر من b، فما قيمة b؟',
-    ans:['4'], unit:'',
-    explain:'العددان حاصل ضربهما −24 ومجموعهما −2 هما −6 و 4، والأكبر هو 4:'+EQ(M('( x − 6 )( x + 4 )'))
-  },
+    text:'إذا كان '+M(P('x','2')+' − 2x − 24 = ( x + a )( x + b )')+' وكان a أصغر من b، فما قيمة b؟', unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','2')+' − 11x + 30'),
-    opts:[M('( x + 5 )( x + 6 )'),M('( x − 3 )( x − 10 )'),M('( x − 2 )( x − 15 )'),M('( x − 5 )( x − 6 )')],
-    ans:3,
-    explain:'عددان سالبان حاصل ضربهما 30 ومجموعهما −11 هما −5 و −6:'+EQ(M('( x − 5 )( x − 6 )'))
-  },
+    opts:[M('( x + 5 )( x + 6 )'),M('( x − 3 )( x − 10 )'),M('( x − 2 )( x − 15 )'),M('( x − 5 )( x − 6 )')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('2'+P('x','2')+' + 11x + 12 = ( 2x + 3 )( x + 4 )'),
-    ans:0,
-    explain:'بفك القوسين وجمع الحدين المتشابهين:'+EQ(M('2'+P('x','2')+' + 8x + 3x + 12'))+EQ(M('= 2'+P('x','2')+' + 11x + 12'))
-  },
+    math:M('2'+P('x','2')+' + 11x + 12 = ( 2x + 3 )( x + 4 )')},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('3'+P('x','2')+' + 10x + 8'),
-    opts:[M('( 3x + 2 )( x + 4 )'),M('( 3x + 8 )( x + 1 )'),M('( 3x + 4 )( x + 2 )'),M('( 3x + 1 )( x + 8 )')],
-    ans:2,
-    explain:'نبحث عن عددين حاصل ضربهما '+M('3 × 8 = 24')+' ومجموعهما 10، وهما 6 و 4:'+EQ(M('3'+P('x','2')+' + 6x + 4x + 8'))+EQ(M('= ( 3x + 4 )( x + 2 )'))
-  },
+    opts:[M('( 3x + 2 )( x + 4 )'),M('( 3x + 8 )( x + 1 )'),M('( 3x + 4 )( x + 2 )'),M('( 3x + 1 )( x + 8 )')]},
   { level:'medium', type:'num', pts:5,
-    text:'إذا كان '+M('2'+P('x','2')+' + bx + 9 = ( 2x + 3 )( x + 3 )')+' فما قيمة b؟',
-    ans:['9'], unit:'',
-    explain:'نفك القوسين ثم نجمع الحدين المتشابهين:'+EQ(M('( 2x + 3 )( x + 3 )'))+EQ(M('= 2'+P('x','2')+' + 6x + 3x + 9'))+EQ(M('= 2'+P('x','2')+' + 9x + 9'))
-  },
+    text:'إذا كان '+M('2'+P('x','2')+' + bx + 9 = ( 2x + 3 )( x + 3 )')+' فما قيمة b؟', unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('6'+P('x','2')+' − 11x + 3'),
-    opts:[M('( 3x + 1 )( 2x + 3 )'),M('( 3x − 1 )( 2x − 3 )'),M('( 6x − 1 )( x − 3 )'),M('( 2x − 1 )( 3x − 3 )')],
-    ans:1,
-    explain:'نبحث عن عددين حاصل ضربهما '+M('6 × 3 = 18')+' ومجموعهما −11، وهما −9 و −2:'+EQ(M('6'+P('x','2')+' − 9x − 2x + 3'))+EQ(M('= ( 3x − 1 )( 2x − 3 )'))
-  },
+    opts:[M('( 3x + 1 )( 2x + 3 )'),M('( 3x − 1 )( 2x − 3 )'),M('( 6x − 1 )( x − 3 )'),M('( 2x − 1 )( 3x − 3 )')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('5'+P('x','2')+' + 13x − 6 = ( 5x + 2 )( x − 3 )'),
-    ans:1,
-    explain:'بفك القوسين نحصل على:'+EQ(M('( 5x + 2 )( x − 3 )'))+EQ(M('= 5'+P('x','2')+' − 13x − 6'))+'وهو ليس المقدار المطلوب. والتحليل الصحيح هو:'+EQ(M('( 5x − 2 )( x + 3 )'))
-  },
+    math:M('5'+P('x','2')+' + 13x − 6 = ( 5x + 2 )( x − 3 )')},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('4'+P('x','2')+' + 4x − 15'),
-    opts:[M('( 2x + 5 )( 2x − 3 )'),M('( 2x − 5 )( 2x + 3 )'),M('( 4x + 5 )( x − 3 )'),M('( 4x − 5 )( x + 3 )')],
-    ans:0,
-    explain:'حاصل الضرب '+M('4 × ( −15 ) = −60')+' والمجموع 4، والعددان 10 و −6:'+EQ(M('4'+P('x','2')+' + 10x − 6x − 15'))+EQ(M('= ( 2x + 5 )( 2x − 3 )'))
-  },
+    opts:[M('( 2x + 5 )( 2x − 3 )'),M('( 2x − 5 )( 2x + 3 )'),M('( 4x + 5 )( x − 3 )'),M('( 4x − 5 )( x + 3 )')]},
   { level:'medium', type:'num', pts:5,
     text:'حلّل المقدار التالي، ثم أوجد مجموع العددين المكتوبين في القوسين:',
-    math:M('3'+P('x','2')+' − 14x + 8'),
-    ans:['−6','-6'], unit:'',
-    explain:'عددان حاصل ضربهما '+M('3 × 8 = 24')+' ومجموعهما −14 هما −12 و −2:'+EQ(M('3'+P('x','2')+' − 12x − 2x + 8'))+EQ(M('= ( 3x − 2 )( x − 4 )'))+'ومجموع العددين هو '+M('−2 + ( −4 ) = −6')+'.'
-  },
+    math:M('3'+P('x','2')+' − 14x + 8'), unit:''},
   { level:'medium', type:'num', pts:5,
     text:'إذا كان المقدار التالي قابلًا للتحليل، فأوجد أكبر قيمة موجبة ممكنة لـ b:',
-    math:M(P('x','2')+' + bx − 24'),
-    ans:['23'], unit:'',
-    explain:'حاصل ضرب العددين −24، ومجموعهما هو b. وأكبر مجموع موجب يأتي من الزوج '+M('−1 , 24')+':'+EQ(M('−1 + 24 = 23'))
-  },
+    math:M(P('x','2')+' + bx − 24'), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'مجموعة حل المعادلة التالية هي:',
     math:M(P('x','2')+' + 2x − 15 = 0'),
-    opts:[M('{ −3 , 5 }'),M('{ 3 , 5 }'),M('{ −15 , 1 }'),M('{ −5 , 3 }')],
-    ans:3,
-    explain:'نحلل الطرف الأيسر:'+EQ(M('( x + 5 )( x − 3 ) = 0'))+'فإما '+M('x = −5')+' وإما '+M('x = 3')+'.'
-  },
+    opts:[M('{ −3 , 5 }'),M('{ 3 , 5 }'),M('{ −15 , 1 }'),M('{ −5 , 3 }')]},
   { level:'hard', type:'mcq', pts:5,
     text:'مجموعة حل المعادلة التالية هي:',
     math:M('2'+P('x','2')+' − 5x − 3 = 0'),
-    opts:[M('{ '+F(1,2)+' , 3 }'),M('{ −'+F(1,2)+' , 3 }'),M('{ −3 , '+F(1,2)+' }'),M('{ −3 , 3 }')],
-    ans:1,
-    explain:'نحلل الطرف الأيسر:'+EQ(M('( 2x + 1 )( x − 3 ) = 0'))+'فإما '+M('2x + 1 = 0')+' ومنه '+M('x = −'+F(1,2))+'، وإما '+M('x = 3')+'.'
-  },
+    opts:[M('{ '+F(1,2)+' , 3 }'),M('{ −'+F(1,2)+' , 3 }'),M('{ −3 , '+F(1,2)+' }'),M('{ −3 , 3 }')]},
   { level:'hard', type:'num', pts:5,
     text:'مساحة مستطيل تساوي '+M('6'+P('x','2')+' + 11x + 3')+' وطوله '+M('3x + 1')+'، أوجد محيطه عندما '+M('x = 2')+'.',
-    math:M('6'+P('x','2')+' + 11x + 3 ,   3x + 1'),
-    ans:['28'], unit:'',
-    explain:'نقسم المساحة على الطول لنحصل على العرض:'+EQ(M('6'+P('x','2')+' + 11x + 3'))+EQ(M('= ( 3x + 1 )( 2x + 3 )'))+'فالعرض '+M('2x + 3')+'، والمحيط:'+EQ(M('2( 5x + 4 ) = 10x + 8'))+EQ(M('10 × 2 + 8 = 28'))
-  },
+    math:M('6'+P('x','2')+' + 11x + 3 ,   3x + 1'), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'التحليل تحليلًا تامًا للمقدار التالي هو:',
     math:M('2'+P('x','3')+' + 4'+P('x','2')+' − 30x'),
-    opts:[M('2x( x − 5 )( x − 3 )'),M('2x( x + 5 )( x + 3 )'),M('2x( x + 5 )( x − 3 )'),M('2x( '+P('x','2')+' + 2x − 15 )')],
-    ans:2,
-    explain:'نأخذ العامل المشترك 2x أولًا:'+EQ(M('2x( '+P('x','2')+' + 2x − 15 )'))+'ثم نحلل الثلاثية:'+EQ(M('= 2x( x + 5 )( x − 3 )'))
-  }
+    opts:[M('2x( x − 5 )( x − 3 )'),M('2x( x + 5 )( x + 3 )'),M('2x( x + 5 )( x − 3 )'),M('2x( '+P('x','2')+' + 2x − 15 )')]}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -928,6 +868,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -949,13 +890,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-2-2';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
