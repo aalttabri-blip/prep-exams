@@ -291,120 +291,60 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'المستقيمان المتوازيان لا يتقاطعان أبدًا.',
-    ans:0,
-    explain:'هذا هو تعريف المستقيمين المتوازيين.'
-  },
+    text:'المستقيمان المتوازيان لا يتقاطعان أبدًا.'},
   { level:'easy', type:'mcq', pts:5,
     text:'ما الرمز الذي يدل على أن المستقيم p يوازي المستقيم q؟',
-    opts:[M('p ⊥ q'), M('p ∠ q'), M('p // q'), M('p = q')],
-    ans:2,
-    explain:'نرمز للتوازي بالرمز //، أما التعامد فنرمز له بالرمز ⊥.'
-  },
+    opts:[M('p ⊥ q'), M('p ∠ q'), M('p // q'), M('p = q')]},
   { level:'easy', type:'num', pts:5,
-    text:'قطع مستقيم مستقيمين متوازيين. إذا كان قياس إحدى زاويتين متناظرتين 75°، فما قياس الزاوية الأخرى؟',
-    ans:['75'], unit:'درجة',
-    explain:'الزاويتان المتناظرتان الناتجتان من قطع مستقيم لمستقيمين متوازيين متساويتان في القياس، إذن قياس الأخرى 75°.'
-  },
+    text:'قطع مستقيم مستقيمين متوازيين. إذا كان قياس إحدى زاويتين متناظرتين 75°، فما قياس الزاوية الأخرى؟', unit:'درجة'},
   { level:'easy', type:'num', pts:5,
-    text:'قطع مستقيم مستقيمين متوازيين. إذا كان قياس إحدى زاويتين متبادلتين 110°، فما قياس الزاوية الأخرى؟',
-    ans:['110'], unit:'درجة',
-    explain:'الزاويتان المتبادلتان الناتجتان من قطع مستقيم لمستقيمين متوازيين متساويتان في القياس، إذن قياس الأخرى 110°.'
-  },
+    text:'قطع مستقيم مستقيمين متوازيين. إذا كان قياس إحدى زاويتين متبادلتين 110°، فما قياس الزاوية الأخرى؟', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'إذا قطع مستقيم مستقيمين متوازيين، فإن كل زاويتين داخليتين في جهة واحدة من القاطع تكونان:',
-    opts:['متكاملتين','متساويتين','متتامتين','منعكستين'],
-    ans:0,
-    explain:'مجموع قياسي الزاويتين الداخليتين في جهة واحدة من القاطع يساوي 180°، فهما متكاملتان.'
-  },
+    opts:['متكاملتين','متساويتين','متتامتين','منعكستين']},
   { level:'easy', type:'tf', pts:5,
-    text:'إذا قطع مستقيم مستقيمين متوازيين فإن كل زاويتين متناظرتين تكونان متكاملتين.',
-    ans:1,
-    explain:'الزاويتان المتناظرتان متساويتان في القياس وليستا متكاملتين (إلا إذا كانت كل منهما 90°).'
-  },
+    text:'إذا قطع مستقيم مستقيمين متوازيين فإن كل زاويتين متناظرتين تكونان متكاملتين.'},
   { level:'easy', type:'num', pts:5,
-    text:'قطع مستقيم مستقيمين متوازيين. إذا كان قياس إحدى زاويتين داخليتين في جهة واحدة من القاطع 65°، فما قياس الزاوية الأخرى؟',
-    ans:['115'], unit:'درجة',
-    explain:'الزاويتان متكاملتان:'+EQ(M('180° − 65° = 115°'))
-  },
+    text:'قطع مستقيم مستقيمين متوازيين. إذا كان قياس إحدى زاويتين داخليتين في جهة واحدة من القاطع 65°، فما قياس الزاوية الأخرى؟', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'كم زاوية تنتج من قطع مستقيم لمستقيمين؟',
-    opts:['4','6','12','8'],
-    ans:3,
-    explain:'ينتج من ذلك ثماني زوايا: أربع داخلية وأربع خارجية.'
-  },
+    opts:['4','6','12','8']},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:110, labels:{a:'x', e:'70°'}},
-    ans:['70'], unit:'درجة',
-    explain:'الزاويتان المرسومتان في الموضع نفسه من القاطع متناظرتان، إذن:'+EQ(M('x = 70°'))
-  },
+    par:{th:110, labels:{a:'x', e:'70°'}}, unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:65, labels:{d:'x', e:'115°'}},
-    ans:['115'], unit:'درجة',
-    explain:'الزاويتان داخليتان في جهتين مختلفتين من القاطع، أي متبادلتان، إذن:'+EQ(M('x = 115°'))
-  },
+    par:{th:65, labels:{d:'x', e:'115°'}}, unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:80, labels:{d:'x', f:'80°'}},
-    ans:['100'], unit:'درجة',
-    explain:'الزاويتان داخليتان في جهة واحدة من القاطع، أي متكاملتان:'+EQ(M('x = 180° − 80° = 100°'))
-  },
+    par:{th:80, labels:{d:'x', f:'80°'}}, unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:110, labels:{a:'(2x+10)°', e:'70°'}},
-    ans:['30'],
-    explain:'الزاويتان متناظرتان:'+EQ(M('2x + 10 = 70'))+EQ(M('2x = 60 ,  x = 30'))
-  },
+    par:{th:110, labels:{a:'(2x+10)°', e:'70°'}}},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:110, labels:{d:'(3x−5)°', e:'(x+45)°'}},
-    ans:['25'],
-    explain:'الزاويتان متبادلتان داخليًا فهما متساويتان:'+EQ(M('3x − 5 = x + 45'))+EQ(M('2x = 50 ,  x = 25'))
-  },
+    par:{th:110, labels:{d:'(3x−5)°', e:'(x+45)°'}}},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:60, labels:{d:'(2x+20)°', f:'(x+10)°'}},
-    ans:['50'],
-    explain:'الزاويتان داخليتان في جهة واحدة فهما متكاملتان:'+EQ(M('2x + 20 + x + 10 = 180'))+EQ(M('3x = 150 ,  x = 50'))
-  },
+    par:{th:60, labels:{d:'(2x+20)°', f:'(x+10)°'}}},
   { level:'medium', type:'mcq', pts:5,
     text:'قطع مستقيم مستقيمين، فنتجت زاويتان متناظرتان قياساهما 70° و75°. هل المستقيمان متوازيان؟',
-    opts:['نعم، لأن الزاويتين متناظرتان','لا، لأن الزاويتين المتناظرتين غير متساويتين','نعم، لأن مجموعهما أكبر من 90°','لا يمكن الحكم أبدًا'],
-    ans:1,
-    explain:'يتوازى المستقيمان إذا تساوت الزاويتان المتناظرتان، وهنا 70° لا تساوي 75° فالمستقيمان غير متوازيين.'
-  },
+    opts:['نعم، لأن الزاويتين متناظرتان','لا، لأن الزاويتين المتناظرتين غير متساويتين','نعم، لأن مجموعهما أكبر من 90°','لا يمكن الحكم أبدًا']},
   { level:'medium', type:'num', pts:5,
     text:'قياسا زاويتين متبادلتين داخليًا ناتجتين من قطع مستقيم لمستقيمين متوازيين هما (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('5x + 10 , 3x + 30'),
-    ans:['10'],
-    explain:'المتبادلتان متساويتان:'+EQ(M('5x + 10 = 3x + 30'))+EQ(M('2x = 20 ,  x = 10'))
-  },
+    math:M('5x + 10 , 3x + 30')},
   { level:'hard', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:130, labels:{a:'x', h:'(2x−50)°'}},
-    ans:['50'],
-    explain:'الزاويتان خارجيتان في جهتين مختلفتين من القاطع، أي متبادلتان خارجيًا فهما متساويتان:'+EQ(M('x = 2x − 50'))+EQ(M('x = 50'))
-  },
+    par:{th:130, labels:{a:'x', h:'(2x−50)°'}}},
   { level:'hard', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قياس الزاوية التي تساوي (4x−10)° بالدرجات.',
-    par:{th:70, labels:{d:'(4x−10)°', f:'(2x+10)°'}},
-    ans:['110'], unit:'درجة',
-    explain:'الزاويتان داخليتان في جهة واحدة فهما متكاملتان:'+EQ(M('4x − 10 + 2x + 10 = 180'))+EQ(M('6x = 180 ,  x = 30'))+'قياس الزاوية:'+EQ(M('4 × 30 − 10 = 110°'))
-  },
+    par:{th:70, labels:{d:'(4x−10)°', f:'(2x+10)°'}}, unit:'درجة'},
   { level:'hard', type:'num', pts:5,
     text:'في الشكل المقابل المستقيمان الأفقيان متوازيان. أوجد قيمة x.',
-    par:{th:50, labels:{b:'50°', e:'x'}},
-    ans:['130'], unit:'درجة',
-    explain:'الزاوية 50° تناظر الزاوية f عند المستقيم السفلي، فقياسها 50°. والزاوية x مكملة لها لأنهما متجاورتان على مستقيم:'+EQ(M('x = 180° − 50° = 130°'))
-  },
+    par:{th:50, labels:{b:'50°', e:'x'}}, unit:'درجة'},
   { level:'hard', type:'mcq', pts:5,
     text:'قطع مستقيم مستقيمين متوازيين، وكانت نسبة قياسي زاويتين داخليتين في جهة واحدة من القاطع 2 : 3. فما قياس الزاوية الأصغر؟',
-    opts:['108°','60°','72°','90°'],
-    ans:2,
-    explain:'الزاويتان متكاملتان، فمجموع أجزاء النسبة 5 يمثل 180°:'+EQ(M(F(180,5)+' = 36°'))+'الزاوية الأصغر:'+EQ(M('2 × 36° = 72°'))
-  }
+    opts:['108°','60°','72°','90°']}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -831,6 +771,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -852,13 +793,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-4-2';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
