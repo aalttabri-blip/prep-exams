@@ -291,118 +291,58 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'الوسط الحسابي لمجموعة من القيم يساوي مجموع القيم مقسومًا على عددها.',
-    ans:0,
-    explain:'هذا هو تعريف الوسط الحسابي (المتوسط): مجموع القيم على عددها.'
-  },
+    text:'الوسط الحسابي لمجموعة من القيم يساوي مجموع القيم مقسومًا على عددها.'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مقاييس النزعة المركزية يمثل القيمة الأكثر تكرارًا في البيانات؟',
-    opts:['الوسيط','الوسط الحسابي','المنوال','المدى'],
-    ans:2,
-    explain:'المنوال هو القيمة الأكثر تكرارًا أو شيوعًا.'
-  },
+    opts:['الوسيط','الوسط الحسابي','المنوال','المدى']},
   { level:'easy', type:'num', pts:5,
     text:'أوجد الوسط الحسابي للقيم التالية:',
-    math:M('4 , 8 , 6 , 10 , 7'),
-    ans:['7'],
-    explain:'مجموع القيم وعددها 5:'+EQ(M(F('4 + 8 + 6 + 10 + 7',5)))+EQ(M('= '+F(35,5)+' = 7'))
-  },
+    math:M('4 , 8 , 6 , 10 , 7')},
   { level:'easy', type:'num', pts:5,
     text:'أوجد الوسط الحسابي للقيم التالية:',
-    math:M('12 , 15 , 9 , 20'),
-    ans:['14'],
-    explain:'مجموع القيم وعددها 4:'+EQ(M(F('12 + 15 + 9 + 20',4)))+EQ(M('= '+F(56,4)+' = 14'))
-  },
+    math:M('12 , 15 , 9 , 20')},
   { level:'easy', type:'mcq', pts:5,
     text:'مجموع 6 قيم يساوي 90، فما وسطها الحسابي؟',
-    opts:['15','12','18','540'],
-    ans:0,
-    explain:'الوسط الحسابي = مجموع القيم على عددها:'+EQ(M(F(90,6)+' = 15'))
-  },
+    opts:['15','12','18','540']},
   { level:'easy', type:'num', pts:5,
-    text:'الوسط الحسابي لخمس قيم يساوي 8. فما مجموع هذه القيم؟',
-    ans:['40'],
-    explain:'مجموع القيم = الوسط الحسابي × عدد القيم:'+EQ(M('8 × 5 = 40'))
-  },
+    text:'الوسط الحسابي لخمس قيم يساوي 8. فما مجموع هذه القيم؟'},
   { level:'easy', type:'tf', pts:5,
-    text:'الوسيط يتأثر بالقيم المتطرفة أكثر من الوسط الحسابي.',
-    ans:1,
-    explain:'العكس هو الصحيح: الوسط الحسابي هو الذي يتأثر بالقيم المتطرفة (الكبيرة جدًا أو الصغيرة جدًا)، أما الوسيط فلا يتأثر بها كثيرًا.'
-  },
+    text:'الوسيط يتأثر بالقيم المتطرفة أكثر من الوسط الحسابي.'},
   { level:'easy', type:'mcq', pts:5,
     text:'في توزيع تكراري، كان مجموع حواصل ضرب كل قيمة في تكرارها يساوي 120، ومجموع التكرارات يساوي 8. فما الوسط الحسابي؟',
-    opts:['112','128','960','15'],
-    ans:3,
-    explain:'الوسط الحسابي = مجموع (التكرار × القيمة) على مجموع التكرارات:'+EQ(M(F(120,8)+' = 15'))
-  },
+    opts:['112','128','960','15']},
   { level:'medium', type:'num', pts:5,
     text:'يبيّن الجدول المقابل التوزيع التكراري لعدد الكتب التي أنهاها 20 طالبًا. فما الوسط الحسابي لعدد الكتب؟',
-    table:{head:['القيمة',"3","4","5","6","7"], rows:[['التكرار','4','3','5','5','3']]},
-    ans:['5'],
-    explain:'مجموع (التكرار × القيمة):'+EQ(M('12 + 12 + 25 + 30 + 21 = 100'))+'ومجموع التكرارات 20، فالوسط الحسابي:'+EQ(M(F(100,20)+' = 5'))
-  },
+    table:{head:['القيمة',"3","4","5","6","7"], rows:[['التكرار','4','3','5','5','3']]}},
   { level:'medium', type:'num', pts:5,
     text:'يبيّن الجدول المقابل توزيعًا تكراريًا. فما قيمة مجموع حواصل ضرب القيمة في تكرارها؟',
-    table:{head:['القيمة','2','3','4'], rows:[['التكرار','5','3','2']]},
-    ans:['27'],
-    explain:'نحسب كل حاصل ضرب ثم نجمع:'+EQ(M('2 × 5 + 3 × 3 + 4 × 2'))+EQ(M('= 10 + 9 + 8 = 27'))
-  },
+    table:{head:['القيمة','2','3','4'], rows:[['التكرار','5','3','2']]}},
   { level:'medium', type:'mcq', pts:5,
     text:'الوسط الحسابي لأربع قيم يساوي 10. إذا أضفنا إليها القيمة 20 فما الوسط الحسابي للقيم الخمس؟',
-    opts:['10','12','15','16'],
-    ans:1,
-    explain:'مجموع القيم الأربع = 40، وبعد الإضافة يصبح 60 وعدد القيم 5:'+EQ(M(F('40 + 20',5)+' = '+F(60,5)+' = 12'))
-  },
+    opts:['10','12','15','16']},
   { level:'medium', type:'num', pts:5,
     text:'إذا كان الوسط الحسابي للقيم التالية يساوي 7، فأوجد قيمة x:',
-    math:M('3 , x , 9 , 12'),
-    ans:['4'],
-    explain:'مجموع القيم = 7 × 4 = 28:'+EQ(M('3 + x + 9 + 12 = 28'))+EQ(M('24 + x = 28 ,  x = 4'))
-  },
+    math:M('3 , x , 9 , 12')},
   { level:'medium', type:'num', pts:5,
-    text:'حصلت سلمى على 70 و85 و90 في ثلاثة اختبارات. ما الدرجة التي يجب أن تحصل عليها في الاختبار الرابع ليصبح متوسط درجاتها 80؟',
-    ans:['75'], unit:'درجة',
-    explain:'المجموع المطلوب للاختبارات الأربعة = 80 × 4 = 320، ومجموع الثلاثة الأولى:'+EQ(M('70 + 85 + 90 = 245'))+'إذن الدرجة المطلوبة:'+EQ(M('320 − 245 = 75'))
-  },
+    text:'حصلت سلمى على 70 و85 و90 في ثلاثة اختبارات. ما الدرجة التي يجب أن تحصل عليها في الاختبار الرابع ليصبح متوسط درجاتها 80؟', unit:'درجة'},
   { level:'medium', type:'mcq', pts:5,
     text:'أسعار خمس وجبات بالجنيه هي: 30 و35 و40 و32 و300. أي المقاييس التالية يعبّر عن السعر المعتاد للوجبة بصورة أصدق؟',
-    opts:['الوسط الحسابي','المجموع','الوسيط','المدى'],
-    ans:2,
-    explain:'القيمة 300 قيمة متطرفة ترفع الوسط الحسابي كثيرًا، أما الوسيط (35) فلا يتأثر بها فهو أصدق تعبيرًا.'
-  },
+    opts:['الوسط الحسابي','المجموع','الوسيط','المدى']},
   { level:'medium', type:'num', pts:5,
-    text:'متوسط عددين يساوي 10، ومتوسط ثلاثة أعداد أخرى يساوي 20. فما متوسط الأعداد الخمسة جميعًا؟',
-    ans:['16'],
-    explain:'مجموع العددين = 20، ومجموع الأعداد الثلاثة = 60:'+EQ(M(F('20 + 60',5)+' = '+F(80,5)+' = 16'))
-  },
+    text:'متوسط عددين يساوي 10، ومتوسط ثلاثة أعداد أخرى يساوي 20. فما متوسط الأعداد الخمسة جميعًا؟'},
   { level:'medium', type:'num', pts:5,
-    text:'في توزيع تكراري كان الوسط الحسابي 6 ومجموع حواصل ضرب القيمة في تكرارها 90. فما مجموع التكرارات؟',
-    ans:['15'],
-    explain:'من القانون:'+EQ(M('6 = '+F(90,'Σf')))+'إذن:'+EQ(M('Σf = '+F(90,6)+' = 15'))
-  },
+    text:'في توزيع تكراري كان الوسط الحسابي 6 ومجموع حواصل ضرب القيمة في تكرارها 90. فما مجموع التكرارات؟'},
   { level:'hard', type:'num', pts:5,
     text:'في الجدول المقابل، الوسط الحسابي يساوي 8. أوجد قيمة التكرار المجهول n:',
-    table:{head:['القيمة','5','7','10'], rows:[['التكرار','2','n','4']]},
-    ans:['2'],
-    explain:'مجموع (التكرار × القيمة):'+EQ(M('10 + 7n + 40 = 50 + 7n'))+'ومجموع التكرارات 6 + n:'+EQ(M('50 + 7n = 8(6 + n) = 48 + 8n'))+EQ(M('50 − 48 = 8n − 7n ,  n = 2'))
-  },
+    table:{head:['القيمة','5','7','10'], rows:[['التكرار','2','n','4']]}},
   { level:'hard', type:'num', pts:5,
-    text:'الوسط الحسابي لست قيم يساوي 15. إذا تغيّرت إحدى القيم من 9 إلى 27 وبقيت بقية القيم كما هي، فما الوسط الحسابي الجديد؟',
-    ans:['18'],
-    explain:'المجموع الأصلي = 15 × 6 = 90، والمجموع الجديد:'+EQ(M('90 + (27 − 9) = 108'))+'والوسط الجديد:'+EQ(M(F(108,6)+' = 18'))
-  },
+    text:'الوسط الحسابي لست قيم يساوي 15. إذا تغيّرت إحدى القيم من 9 إلى 27 وبقيت بقية القيم كما هي، فما الوسط الحسابي الجديد؟'},
   { level:'hard', type:'num', pts:5,
     text:'إذا كان الوسط الحسابي للقيم التالية يساوي 9، فأوجد قيمة x:',
-    math:M('2x , x + 3 , 10 , x − 1'),
-    ans:['6'],
-    explain:'المجموع = 9 × 4 = 36:'+EQ(M('2x + (x + 3) + 10 + (x − 1)'))+EQ(M('= 36'))+EQ(M('4x + 12 = 36'))+EQ(M('4x = 24 ,  x = 6'))
-  },
+    math:M('2x , x + 3 , 10 , x − 1')},
   { level:'hard', type:'mcq', pts:5,
     text:'الوسط الحسابي لثماني قيم يساوي 15. إذا حذفنا قيمتين مجموعهما 36، فما الوسط الحسابي للقيم الست المتبقية؟',
-    opts:['14','13','15','16'],
-    ans:0,
-    explain:'المجموع الأصلي = 15 × 8 = 120، وبعد الحذف:'+EQ(M('120 − 36 = 84'))+'والوسط الجديد:'+EQ(M(F(84,6)+' = 14'))
-  }
+    opts:['14','13','15','16']}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -762,6 +702,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -783,13 +724,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-3-2';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
