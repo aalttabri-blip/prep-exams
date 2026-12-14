@@ -296,120 +296,60 @@ const ST = l => '<b class="st">'+l+'</b>';
 const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'الفترة التالية فترة مغلقة: '+M('[1 , 3]'),
-    ans:0,
-    explain:'القوسان '+M('[ ]')+' يعنيان أن الطرفين داخلان في الفترة، فهي مغلقة.'
-  },
+    text:'الفترة التالية فترة مغلقة: '+M('[1 , 3]')},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: '+M('2^2 × 2^3 = 2^5'),
-    ans:0,
-    explain:'عند ضرب قوتين لهما الأساس نفسه نجمع الأسّين: '+M('2^2 × 2^3 = 2^5')+'.'
-  },
+    text:'العبارة التالية صحيحة: '+M('2^2 × 2^3 = 2^5')},
   { level:"easy", type:"num", pts:5,
     text:'أوجد الحد الأوسط (الموجب) الذي يجعل المقدار مربعًا كاملًا: '+M('x² + ? x + 64'),
-    ans:["16"],
-    unit:"",
-    explain:'الحد الأخير '+M('64 = 8²')+'، فالحد الأوسط '+M('2 × 8 = 16')+'.'
-  },
+    unit:""},
   { level:"easy", type:"mcq", pts:5,
     text:'الرمز ≅ في الهندسة يُقرأ:',
-    opts:[M('يطابق'), M('يشابه'), M('يعامد'), M('يوازي')],
-    ans:0,
-    explain:'الرمز '+M('≅')+' يدل على التطابق: تساوي الأضلاع المتناظرة والزوايا المتناظرة.'
-  },
+    opts:[M('يطابق'), M('يشابه'), M('يعامد'), M('يوازي')]},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: إذا قطع قاطع مستقيمين متوازيين فإن كل زاويتين متناظرتين متساويتان في القياس.',
-    ans:0,
-    explain:'هذه من خواص التوازي: الزوايا المتناظرة متساوية، والمتبادلة متساوية، والداخلية في جهة واحدة متكاملة.'
-  },
+    text:'العبارة التالية صحيحة: إذا قطع قاطع مستقيمين متوازيين فإن كل زاويتين متناظرتين متساويتان في القياس.'},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: متوسط المثلث هو القطعة المستقيمة الواصلة بين رأس المثلث ومنتصف الضلع المقابل له.',
-    ans:0,
-    explain:'هذا هو تعريف متوسط المثلث، ولكل مثلث ثلاثة متوسطات تتقاطع في نقطة واحدة.'
-  },
+    text:'العبارة التالية صحيحة: متوسط المثلث هو القطعة المستقيمة الواصلة بين رأس المثلث ومنتصف الضلع المقابل له.'},
   { level:"medium", type:"mcq", pts:5,
     text:'اجعل المقام عددًا صحيحًا في الكسر التالي: '+M('30 / '+RT('6')),
-    opts:[M('5'+RT('6')), M('20'+RT('6')), M('15'+RT('6')), M('10'+RT('6'))],
-    ans:0,
-    explain:'نضرب البسط والمقام في '+M(RT('6'))+': '+M('30'+RT('6')+' / 6')+' = '+M('5'+RT('6'))+'.'
-  },
+    opts:[M('5'+RT('6')), M('20'+RT('6')), M('15'+RT('6')), M('10'+RT('6'))]},
   { level:"medium", type:"mcq", pts:5,
     text:'التحليل بإخراج العامل المشترك الأكبر للمقدار التالي هو: '+M('3 x²y − 9 xy²'),
-    opts:[M('3xy(x − 3y)'), M('3x(xy − 3y)'), M('3xy(3x − 3y)'), M('3y(3x − 3y)')],
-    ans:0,
-    explain:'العامل المشترك الأكبر '+M('3xy')+'، إذن '+M('3xy(x − 3y)')+'.'
-  },
+    opts:[M('3xy(x − 3y)'), M('3x(xy − 3y)'), M('3xy(3x − 3y)'), M('3y(3x − 3y)')]},
   { level:"medium", type:"mcq", pts:5,
     text:'التحليل الصحيح للمقدار التالي هو: '+M('x³ + 125'),
-    opts:[M('(x − 5)(x² + 5x + 25)'), M('(x + 5)(x² − 5x + 25)'), M('(x + 5)(x² + 5x + 25)'), M('(x + 5)³')],
-    ans:1,
-    explain:'مجموع مكعبين: '+M('a³ + b³ = (a + b)(a² − ab + b²)')+'، وهنا '+M('x³ + 5³')+'، إذن '+M('(x + 5)(x² − 5x + 25)')+'.'
-  },
+    opts:[M('(x − 5)(x² + 5x + 25)'), M('(x + 5)(x² − 5x + 25)'), M('(x + 5)(x² + 5x + 25)'), M('(x + 5)³')]},
   { level:"medium", type:"tf", pts:5,
-    text:'إذا كان في مثلثين: ضلعان متناظران متساويان والزاوية المحصورة بينهما متساوية، فإن المثلثين متطابقان.',
-    ans:0,
-    explain:'هذه حالة التطابق (ض.ز.ض): ضلعان والزاوية المحصورة بينهما.'
-  },
+    text:'إذا كان في مثلثين: ضلعان متناظران متساويان والزاوية المحصورة بينهما متساوية، فإن المثلثين متطابقان.'},
   { level:"medium", type:"num", pts:5,
     text:'في مثلث طولا ضلعيه '+M('12')+' و'+M('20')+' والزاوية بينهما قائمة. أوجد مربع طول الوتر.',
-    ans:["544"],
-    unit:"",
-    explain:'مربع الوتر = '+M('12² + 20² = 544')+'.'
-  },
+    unit:""},
   { level:"medium", type:"mcq", pts:5,
     text:'تقسم نقطة تقاطع المتوسطات كل متوسط إلى جزأين بنسبة (من جهة الرأس : من جهة الضلع):',
-    opts:[M('1 : 2'), M('3 : 1'), M('1 : 1'), M('2 : 1')],
-    ans:3,
-    explain:'الجزء من جهة الرأس ضعف الجزء من جهة الضلع، أي 2 : 1.'
-  },
+    opts:[M('1 : 2'), M('3 : 1'), M('1 : 1'), M('2 : 1')]},
   { level:"medium", type:"mcq", pts:5,
     text:'في المثلث المتساوي الساقين، الضلع الذي لا يشترك في التساوي يُسمّى:',
-    opts:[M('أطول ضلع دائمًا'), M('الضلع الثالث'), M('الوتر'), M('أحد الضلعين المتساويين')],
-    ans:1,
-    explain:'الضلعان المتساويان هما الساقان، والثالث هو القاعدة.'
-  },
+    opts:[M('أطول ضلع دائمًا'), M('الضلع الثالث'), M('الوتر'), M('أحد الضلعين المتساويين')]},
   { level:"hard", type:"num", pts:5,
     text:'كم عنصرًا في مجموعة حل المعادلة التالية في Q؟ '+M('x² = 4'),
-    ans:["2"],
-    unit:"",
-    explain:'حلّا المعادلة في R هما '+M('2')+' و'+M('−2')+'، وكلاهما عدد نسبي لأن '+M('x² = 4')+' مربع كامل، إذن مجموعة الحل في Q تحتوي عنصرين.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'أوجد قيمة المقدار التالي: '+M(RT('3')+' × '+RT('27')+' × '+RT('9')),
-    ans:["27"],
-    unit:"",
-    explain:'نضرب ما تحت الجذرين: '+M('3 × 27 × 9 = 729')+'، و'+M(RT('729'))+' = '+M('27')+'.'
-  },
+    unit:""},
   { level:"hard", type:"mcq", pts:5,
     text:'مجموعة حل المعادلة التالية هي: '+M('x² + 8x + 15 = 0'),
-    opts:[M('{ -3 }'), M('{ 3 , 5 }'), M('{ -3 , 5 }'), M('{ -3 , -5 }')],
-    ans:3,
-    explain:'بالتحليل: '+M('(x + 3)(x + 5) = 0')+'، إذن '+M('x = -3')+' أو '+M('x = -5')+'، ومجموعة الحل '+M('{ -3 , -5 }')+'.'
-  },
+    opts:[M('{ -3 }'), M('{ 3 , 5 }'), M('{ -3 , 5 }'), M('{ -3 , -5 }')]},
   { level:"hard", type:"num", pts:5,
     text:'أوجد قيمة المقدار التالي عند القيم المعطاة: '+M('3x² + 15x + x + 5')+' عند x = 2.',
-    ans:["49"],
-    unit:"",
-    explain:'بالتجميع: '+M('(x + 5)(3x + 1)')+'، وعند x = 2: '+M('(7) × (7) = 49')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'مثلث قائم الزاوية النسبة بين طولي ضلعيه القائمين '+M('3 : 4')+' ومحيطه '+M('48')+' سم. أوجد طول الوتر.',
-    ans:["20"],
-    unit:"",
-    explain:'نفرض الأضلاع '+M('3k')+'، '+M('4k')+'، '+M('5k')+'، فالمحيط '+M('12k = 48')+'، إذن '+M('k = 4')+' والوتر '+M('20')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'مستقيمان متوازيان وقاطعهما. زاويتان متبادلتان قياساهما '+M('(2x + 10)°')+' و'+M('34°')+'. أوجد قيمة x.',
-    ans:["12"],
-    unit:"",
-    explain:'المتبادلتان متساويتان: '+M('2x + 10 = 34')+'، إذن '+M('x = 12')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه '+M('70°')+'. أوجد قياس الزاوية الخارجة عند أحد رأسي القاعدة.',
-    ans:["125"],
-    unit:"°",
-    explain:'زاوية القاعدة '+M('55°')+'، والزاوية الخارجة المجاورة لها '+M('180 − 55 = 125°')+'.'
-  }
+    unit:"°"}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -1141,6 +1081,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1162,13 +1103,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-daily-2026-12-09';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
