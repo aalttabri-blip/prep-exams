@@ -296,36 +296,18 @@ const ST = l => '<b class="st">'+l+'</b>';
 const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: '+M(RT('2')+' × '+RT('7')+' = '+RT('14')),
-    ans:0,
-    explain:'من قوانين الجذور: '+M(RT('a')+' × '+RT('b')+' = '+RT('ab'))+' للأعداد الموجبة، وهنا '+M('2 × 7 = 14')+'.'
-  },
+    text:'العبارة التالية صحيحة: '+M(RT('2')+' × '+RT('7')+' = '+RT('14'))},
   { level:"easy", type:"num", pts:5,
     text:'إذا كان '+M('x² + 7x + 12 = (x + a)(x + b)')+' وكان a أكبر من b، فما قيمة a؟',
-    ans:["4"],
-    unit:"",
-    explain:'نبحث عن عددين حاصل ضربهما '+M('12')+' ومجموعهما '+M('7')+': '+M('4 و 3')+'، إذن a = '+M('4')+'.'
-  },
+    unit:""},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: '+M('x² − 3² = (x − 3)(x + 3)'),
-    ans:0,
-    explain:'فرق بين مربعين يتحلل إلى (الأول − الثاني)(الأول + الثاني).'
-  },
+    text:'العبارة التالية صحيحة: '+M('x² − 3² = (x − 3)(x + 3)')},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: '+M('4x² + 8x + x + 2 = (x + 2)(4x + 1)'),
-    ans:0,
-    explain:'بالتجميع: '+M('4x(x + 2) + (x + 2) = (x + 2)(4x + 1)')+'.'
-  },
+    text:'العبارة التالية صحيحة: '+M('4x² + 8x + x + 2 = (x + 2)(4x + 1)')},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: في المثلث القائم الزاوية مربع طول الوتر يساوي مجموع مربعي طولي الضلعين القائمين.',
-    ans:0,
-    explain:'هذه هي نظرية فيثاغورس: '+M('c² = a² + b²')+'.'
-  },
+    text:'العبارة التالية صحيحة: في المثلث القائم الزاوية مربع طول الوتر يساوي مجموع مربعي طولي الضلعين القائمين.'},
   { level:"easy", type:"tf", pts:5,
-    text:'العبارة التالية صحيحة: إذا قطع قاطع مستقيمين متوازيين فإن كل زاويتين متناظرتين متساويتان في القياس.',
-    ans:0,
-    explain:'هذه من خواص التوازي: الزوايا المتناظرة متساوية، والمتبادلة متساوية، والداخلية في جهة واحدة متكاملة.'
-  },
+    text:'العبارة التالية صحيحة: إذا قطع قاطع مستقيمين متوازيين فإن كل زاويتين متناظرتين متساويتان في القياس.'},
   { level:"medium", type:"mcq", pts:5,
     text:'ناتج العملية التالية هو: '+M('[2 , 8] ∩ ]3 , 9]'),
     opts:[M(']3 , 8]'), M('[3 , 8]'), M(']2 , 8['), M('[2 , 9]')],
@@ -1140,6 +1122,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1161,13 +1144,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-c13';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
