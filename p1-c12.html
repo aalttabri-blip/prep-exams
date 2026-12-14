@@ -291,124 +291,64 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.',
-    ans:0,
-    explain:'مقياس الرسم يُكتب على صورة نسبة:'+M(F('الطول في الرسم','الطول الحقيقي'))+'، وهو ما يعني أن كل وحدة في الرسم تقابل عددًا من الوحدات في الحقيقة.'
-  },
+    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يمثل العدد '+M(F('9','20'))+' في صورة كسر عشري؟',
-    opts:[M('0.7'), M('0.45'), M('0.95'), M('4.5')],
-    ans:1,
-    explain:'نقسم البسط على المقام: '+M(F('9','20')+' = 0.45')+'.'
-  },
+    opts:[M('0.7'), M('0.45'), M('0.95'), M('4.5')]},
   { level:"easy", type:"tf", pts:5,
-    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.',
-    ans:0,
-    explain:'هذه خاصية الجمع للمساواة: إضافة العدد نفسه إلى الطرفين تحافظ على صحة المعادلة، وكذلك الطرح والضرب والقسمة (على عدد غير صفر).'
-  },
+    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.'},
   { level:"easy", type:"tf", pts:5,
-    text:'المدى يتأثر بالقيم المتطرفة في البيانات.',
-    ans:0,
-    explain:'المدى يعتمد على أكبر قيمة وأصغر قيمة فقط، فأي قيمة متطرفة تزيده أو تنقصه، بخلاف الوسيط الذي لا يتأثر بها.'
-  },
+    text:'المدى يتأثر بالقيم المتطرفة في البيانات.'},
   { level:"easy", type:"tf", pts:5,
-    text:'مجموع النسب المئوية لجميع القطاعات في مخطط القطاعات الدائرية يساوي 100%.',
-    ans:0,
-    explain:'الدائرة كاملة تمثل 100%، ومجموع الزوايا المركزية 360°، إذن مجموع النسب المئوية للقطاعات 100%.'
-  },
+    text:'مجموع النسب المئوية لجميع القطاعات في مخطط القطاعات الدائرية يساوي 100%.'},
   { level:"easy", type:"mcq", pts:5,
     text:'الزاوية التي قياسها 89° هي زاوية:',
-    opts:['حادة', 'قائمة', 'منفرجة', 'مستقيمة'],
-    ans:0,
-    explain:'الزاوية الحادة أقل من 90°، والقائمة تساوي 90°، والمنفرجة أكبر من 90° وأقل من 180°، والمستقيمة تساوي 180°.'
-  },
+    opts:['حادة', 'قائمة', 'منفرجة', 'مستقيمة']},
   { level:"medium", type:"mcq", pts:5,
     text:'إذا كانت '+M('A = {3, 4, 9, 11}')+' و'+M('B = {1, 9, 11, 15}')+' فما المجموعة التي تعبّر عن '+M('A ∩ B')+'؟',
-    opts:[M('{9, 3, 4}'), M('{1, 3, 4, 9, 11, 15}'), M('{9, 11}'), M('{3, 4}')],
-    ans:2,
-    explain:'التقاطع '+M('A ∩ B')+' يضم العناصر المشتركة بين المجموعتين فقط، وهي '+M('{9, 11}')+'.'
-  },
+    opts:[M('{9, 3, 4}'), M('{1, 3, 4, 9, 11, 15}'), M('{9, 11}'), M('{3, 4}')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري: '+M(F('1','2')+' × '+F('3','10')),
-    ans:["0.15"],
-    unit:"",
-    explain:'نضرب البسط في البسط والمقام في المقام: '+M(F('1','2')+' × '+F('3','10')+' = '+F('3','20')+' = 0.15')+'.'
-  },
+    unit:""},
   { level:"medium", type:"mcq", pts:5,
     text:'ما أبسط صورة للمقدار: '+M('4x + 2x − 7x'),
-    opts:[M('13x'), M('x'), M('−x²'), M('−x')],
-    ans:3,
-    explain:'الحدود متشابهة فنجمع معاملاتها: '+M('4 + 2 − 7 = −1')+'، إذن أبسط صورة '+M('−x')+'.'
-  },
+    opts:[M('13x'), M('x'), M('−x²'), M('−x')]},
   { level:"medium", type:"num", pts:5,
     text:'يوضح الجدول المقابل عدد أفراد عينة من الأسر وعدد الأبناء في كل أسرة. فما عدد الأسر في العينة؟',
-    ans:["23"],
     unit:"أسرة",
-    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "4", "5", "8", "6"]]},
-    explain:'عدد الأسر = مجموع التكرارات = '+M('4 + 5 + 8 + 6 = 23')+' أسرة.'
-  },
+    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "4", "5", "8", "6"]]}},
   { level:"medium", type:"num", pts:5,
     text:'يبين الجدول المقابل عدد الكتب التي قرأها طلاب فصل في شهر. فما الوسط الحسابي لعدد الكتب؟',
-    ans:["2"],
     unit:"كتاب",
-    table:{"head": ["عدد الكتب", "1", "2", "3", "4"], "rows": [["عدد الطلاب", "13", "6", "3", "5"]]},
-    explain:'مجموع حواصل الضرب = '+M('1 × 13 + 2 × 6 + 3 × 3 + 4 × 5 = 54')+'، وعدد الطلاب = '+M('27')+'، إذن الوسط = '+M(F('54','27')+' = 2')+' كتابًا.'
-  },
+    table:{"head": ["عدد الكتب", "1", "2", "3", "4"], "rows": [["عدد الطلاب", "13", "6", "3", "5"]]}},
   { level:"medium", type:"num", pts:5,
     text:'زاويتان متجاورتان تقعان على مستقيم واحد، قياس إحداهما 55° والأخرى 85°. فما قياس الزاوية الثالثة المجاورة لهما على المستقيم نفسه؟',
-    ans:["40"],
-    unit:"°",
-    explain:'مجموع الزوايا المتجاورة على مستقيم واحد 180°، إذن القياس = '+M('180° − 55° − 85° = 40°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"num", pts:5,
     text:'قطع مستقيم مستقيمين متوازيين، وكان قياس إحدى الزاويتين المتبادلتين داخليًا 64°. فما قياس الزاوية المتبادلة الأخرى؟',
-    ans:["64"],
-    unit:"°",
-    explain:'الزاويتان المتبادلتان داخليًا متساويتان عند توازي المستقيمين، إذن القياس 64°.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'قسّم شخص 440 جنيهًا بين أحمد وسارة بنسبة '+M('4 : 7')+'. فكم جنيهًا نصيب صاحب النصيب الأكبر؟',
-    ans:["280"],
-    unit:"جنيهًا",
-    explain:'مجموع الأجزاء = '+M('4 + 7 = 11')+'، وقيمة الجزء = '+M(F('440','11')+' = 40')+' جنيهًا، والنصيب الأكبر = '+M('7 × 40 = 280')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'كانت درجة الحرارة في أحد الأيام 8°، ثم انخفضت 13 درجات. فما درجة الحرارة الجديدة؟',
-    ans:["-5"],
-    unit:"°",
-    explain:'الانخفاض يعني الطرح: '+M('8 − 13 = −5')+'، فدرجة الحرارة الجديدة '+M('−5°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 15n + 20')+'، حيث n عدد الطلاب. فما تكلفة رحلة يشترك فيها 24 طالبًا؟',
-    ans:["380"],
-    unit:"جنيهًا",
-    explain:'نعوّض بـ '+M('n = 24')+': '+M('C = 15 × 24 + 20 = 360 + 20 = 380')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'أوجد حل المعادلة في '+M('Q')+': '+M(F('x','3')+' + 3 = 5'),
-    ans:["6"],
-    unit:"x =",
-    explain:'نطرح 3 من الطرفين: '+M(F('x','3')+' = 2')+'، ثم نضرب الطرفين في 3: '+M('x = 2 × 3 = 6')+'.'
-  },
+    unit:"x ="},
   { level:"hard", type:"num", pts:5,
     text:'الوسط الحسابي لـ 5 قيم يساوي 8. إذا أضفنا إليها القيمة 20، فما الوسط الحسابي الجديد؟',
-    ans:["10"],
-    unit:"",
-    explain:'مجموع القيم = '+M('8 × 5 = 40')+'، وبعد الإضافة = '+M('40 + 20 = 60')+'، والوسط الجديد = '+M(F('60','6')+' = 10')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'يمثل مخطط القطاعات الدائرية المقابل مصروفات أسرة. فما قياس الزاوية المركزية لقطاع (أخرى)؟',
-    ans:["150"],
     unit:"°",
-    pie:{"items": [{"n": "الطعام", "v": "150°", "a": 150}, {"n": "الإيجار", "v": "60°", "a": 60}, {"n": "أخرى", "v": "؟", "a": 150}]},
-    explain:'مجموع الزوايا المركزية = 360°، إذن الزاوية = '+M('360° − (150° + 60°) = 150°')+'.'
-  },
+    pie:{"items": [{"n": "الطعام", "v": "150°", "a": 150}, {"n": "الإيجار", "v": "60°", "a": 60}, {"n": "أخرى", "v": "؟", "a": 150}]}},
   { level:"hard", type:"num", pts:5,
     text:'قطع مستقيم مستقيمين متوازيين، فكان قياسا زاويتين متناظرتين '+M('(4x + 15)°')+' و'+M('(135)°')+'. فما قيمة x؟',
-    ans:["30"],
-    unit:"x =",
-    explain:'الزاويتان المتناظرتان متساويتان: '+M('4x + 15 = 135')+'، ومنها '+M('4x = 120')+'، إذن '+M('x = '+F('120','4')+' = 30')+'.'
-  }
+    unit:"x ="}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -895,6 +835,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -916,13 +857,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c12';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
