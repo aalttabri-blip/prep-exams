@@ -297,133 +297,73 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','3')+' + 27 =')+'<br>'+M('( x + 3 )( '+P('x','2')+' − 3x + 9 )'),
-    ans:0,
-    explain:'مجموع مكعبين:'+EQ(M(P('a','3')+' + '+P('b','3')+' =')+'<br>'+M('(a + b)( '+P('a','2')+' − ab + '+P('b','2')+')'))+'وهنا '+M('a = x')+' و '+M('b = 3')+'.'
-  },
+    math:M(P('x','3')+' + 27 =')+'<br>'+M('( x + 3 )( '+P('x','2')+' − 3x + 9 )')},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','3')+' − 64'),
-    opts:[M('( x − 4 )( '+P('x','2')+' + 4x + 16 )'),M('( x − 4 )( '+P('x','2')+' − 4x + 16 )'),M(P('( x − 4 )','3')),M('( x + 4 )( '+P('x','2')+' − 4x + 16 )')],
-    ans:0,
-    explain:'فرق مكعبين، والحد الأوسط داخل القوس موجب:'+EQ(M(P('x','3')+' − 64 =')+'<br>'+M('(x − 4)( '+P('x','2')+' + 4x + 16 )'))
-  },
+    opts:[M('( x − 4 )( '+P('x','2')+' + 4x + 16 )'),M('( x − 4 )( '+P('x','2')+' − 4x + 16 )'),M(P('( x − 4 )','3')),M('( x + 4 )( '+P('x','2')+' − 4x + 16 )')]},
   { level:'easy', type:'num', pts:5,
     text:'إذا كان المقدار التالي فرق مكعبين، فأوجد قيمة a في التحليل:',
-    math:M(P('x','3')+' − 125 =')+'<br>'+M('(x − 5)( '+P('x','2')+' + ax + 25 )'),
-    ans:['5'], unit:'',
-    explain:'قاعدة فرق مكعبين:'+EQ(M(P('x','3')+' − 125 =')+'<br>'+M('(x − 5)( '+P('x','2')+' + 5x + 25 )'))+'إذن '+M('a = 5')+'.'
-  },
+    math:M(P('x','3')+' − 125 =')+'<br>'+M('(x − 5)( '+P('x','2')+' + ax + 25 )'), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'أي المقادير التالية يمكن تحليله كفرق مكعبين مباشرة؟',
     math:M('a'+P('x','3')+' − '+P('b','3')),
-    opts:[M('9'+P('x','3')+' − 27'),M('8'+P('x','3')+' − 27'),M(P('x','2')+' − 27'),M('8'+P('x','2')+' − 27')],
-    ans:1,
-    explain:'يلزم أن يكون الحدان مكعبين كاملين: '+M('8'+P('x','3')+' = '+P('( 2x )','3'))+' و '+M('27 = '+P('3','3'))+'.'
-  },
+    opts:[M('9'+P('x','3')+' − 27'),M('8'+P('x','3')+' − 27'),M(P('x','2')+' − 27'),M('8'+P('x','2')+' − 27')]},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('a','3')+' + '+P('b','3')+' =')+'<br>'+M('(a + b)( '+P('a','2')+' + ab + '+P('b','2')+' )'),
-    ans:1,
-    explain:'الحد الأوسط داخل القوس سالب في مجموع المكعبين:'+EQ(M(P('a','3')+' + '+P('b','3')+' =')+'<br>'+M('(a + b)( '+P('a','2')+' − ab + '+P('b','2')+')'))
-  },
+    math:M(P('a','3')+' + '+P('b','3')+' =')+'<br>'+M('(a + b)( '+P('a','2')+' + ab + '+P('b','2')+' )')},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M('8'+P('x','3')+' + 125'),
-    opts:[M('( 2x + 5 )( 4'+P('x','2')+' + 10x + 25 )'),M(P('( 2x + 5 )','3')),M('( 2x + 5 )( 4'+P('x','2')+' − 10x + 25 )'),M('( 2x − 5 )( 4'+P('x','2')+' + 10x + 25 )')],
-    ans:2,
-    explain:'مجموع مكعبين: '+M('8'+P('x','3')+' = '+P('( 2x )','3'))+' و '+M('125 = '+P('5','3'))+':'+EQ(M('(2x + 5)(4'+P('x','2')+' − 10x + 25)'))
-  },
+    opts:[M('( 2x + 5 )( 4'+P('x','2')+' + 10x + 25 )'),M(P('( 2x + 5 )','3')),M('( 2x + 5 )( 4'+P('x','2')+' − 10x + 25 )'),M('( 2x − 5 )( 4'+P('x','2')+' + 10x + 25 )')]},
   { level:'easy', type:'num', pts:5,
     text:'عند تحليل المقدار التالي على صورة فرق مكعبين، يكون الحد الأوسط في القوس الثاني على صورة bxy. أوجد قيمة b.',
-    math:M('27'+P('x','3')+' − 64'+P('y','3')),
-    ans:['12'], unit:'',
-    explain:'الحد الأوسط يساوي حاصل ضرب الحدين الأولين:'+EQ(M('3x × 4y = 12xy'))+'إذن '+M('b = 12')+'.'
-  },
+    math:M('27'+P('x','3')+' − 64'+P('y','3')), unit:''},
   { level:'easy', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('x','3')+' + '+F(1,8)),
-    opts:[M('( x + '+F(1,2)+' )( '+P('x','2')+' + '+F(1,2)+'x + '+F(1,4)+' )'),M('( x − '+F(1,2)+' )( '+P('x','2')+' + '+F(1,2)+'x + '+F(1,4)+' )'),M('( x + '+F(1,2)+' )( '+P('x','2')+' − '+F(1,2)+'x + '+F(1,8)+' )'),M('( x + '+F(1,2)+' )( '+P('x','2')+' − '+F(1,2)+'x + '+F(1,4)+' )')],
-    ans:3,
-    explain:'مجموع مكعبين، والحد الأوسط داخل القوس سالب:'+EQ(M('(x + '+F(1,2)+')')+'<br>'+M('( '+P('x','2')+' − '+F(1,2)+'x + '+F(1,4)+')'))
-  },
+    opts:[M('( x + '+F(1,2)+' )( '+P('x','2')+' + '+F(1,2)+'x + '+F(1,4)+' )'),M('( x − '+F(1,2)+' )( '+P('x','2')+' + '+F(1,2)+'x + '+F(1,4)+' )'),M('( x + '+F(1,2)+' )( '+P('x','2')+' − '+F(1,2)+'x + '+F(1,8)+' )'),M('( x + '+F(1,2)+' )( '+P('x','2')+' − '+F(1,2)+'x + '+F(1,4)+' )')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M(P('x','6')+' − 64'+P('y','6')+' =')+'<br>'+M('('+P('x','3')+' − 8'+P('y','3')+' )('+P('x','3')+' + 8'+P('y','3')+')'),
-    ans:0,
-    explain:'نحلل المقدار أولًا كفرق بين مربعين، ثم نحلل كل قوس على حدة.'
-  },
+    math:M(P('x','6')+' − 64'+P('y','6')+' =')+'<br>'+M('('+P('x','3')+' − 8'+P('y','3')+' )('+P('x','3')+' + 8'+P('y','3')+')')},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الكامل للمقدار التالي هو:',
     math:M('3'+P('x','4')+' − 24x'),
-    opts:[M('3x( '+P('x','2')+' − 2 )( x + 2 )'),M('3x( x − 2 )( '+P('x','2')+' + 2x + 4 )'),M('3x( x − 2 )( '+P('x','2')+' − 2x + 4 )'),M('3( '+P('x','3')+' − 8 )')],
-    ans:1,
-    explain:'نأخذ العامل المشترك أولًا:'+EQ(M('3x( '+P('x','3')+' − 8 )'))+'ثم فرق مكعبين:'+EQ(M('3x( x − 2 )( '+P('x','2')+' + 2x + 4 )'))
-  },
+    opts:[M('3x( '+P('x','2')+' − 2 )( x + 2 )'),M('3x( x − 2 )( '+P('x','2')+' + 2x + 4 )'),M('3x( x − 2 )( '+P('x','2')+' − 2x + 4 )'),M('3( '+P('x','3')+' − 8 )')]},
   { level:'medium', type:'num', pts:5,
     text:'استخدم التحليل لتحسب قيمة المقدار التالي:',
-    math:M(P('25','2')+' − '+P('15','2')),
-    ans:['400'], unit:'',
-    explain:'فرق بين مربعين:'+EQ(M('( 25 − 15 )( 25 + 15 )'))+EQ(M('= 10 × 40 = 400'))
-  },
+    math:M(P('25','2')+' − '+P('15','2')), unit:''},
   { level:'medium', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('a','6')+' − 343'+P('b','3')),
-    opts:[M('('+P('a','2')+' + 7b)('+P('a','4')+' − 7'+P('a','2')+'b + 49'+P('b','2')+')'),M('('+P('a','2')+' − 7b)('+P('a','4')+' − 7'+P('a','2')+'b + 49'+P('b','2')+')'),M('('+P('a','2')+' − 7b)('+P('a','4')+' + 7'+P('a','2')+'b + 49'+P('b','2')+')'),M('('+P('a','2')+' − 7b)('+P('a','4')+' + 49'+P('b','2')+')')],
-    ans:2,
-    explain:'الحد الأول مكعب '+M(P('a','6')+' = '+P('( '+P('a','2')+' )','3'))+' والثاني '+M('343'+P('b','3')+' = '+P('( 7b )','3'))+'.'
-  },
+    opts:[M('('+P('a','2')+' + 7b)('+P('a','4')+' − 7'+P('a','2')+'b + 49'+P('b','2')+')'),M('('+P('a','2')+' − 7b)('+P('a','4')+' − 7'+P('a','2')+'b + 49'+P('b','2')+')'),M('('+P('a','2')+' − 7b)('+P('a','4')+' + 7'+P('a','2')+'b + 49'+P('b','2')+')'),M('('+P('a','2')+' − 7b)('+P('a','4')+' + 49'+P('b','2')+')')]},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة:',
-    math:M('8'+P('x','3')+' − 27 =')+'<br>'+M('(2x − 3)( 2'+P('x','2')+' + 6x + 9 )'),
-    ans:1,
-    explain:'القوس الثاني في فرق المكعبين: مربع الحد الأول '+M('4'+P('x','2'))+'، ثم حاصل ضربهما '+M('6x')+'، ثم مربع الحد الثاني '+M('9')+'، والإشارة بينها موجبة، فالعبارة خطأ.'
-  },
+    math:M('8'+P('x','3')+' − 27 =')+'<br>'+M('(2x − 3)( 2'+P('x','2')+' + 6x + 9 )')},
   { level:'medium', type:'mcq', pts:5,
     text:'بعد تحليل '+M(P('x','6')+' − 64'+P('y','6'))+' كفرق بين مربعين، يتحلل القوس '+M('( '+P('x','3')+' − 8'+P('y','3')+' )')+' إلى:',
     math:M(P('x','6')+' − 64'+P('y','6')),
-    opts:[M('( x − 2y )( '+P('x','2')+' − 2xy + 4'+P('y','2')+' )'),M('( x + 2y )( '+P('x','2')+' − 2xy + 4'+P('y','2')+' )'),M(P('( x − 2y )','3')),M('( x − 2y )( '+P('x','2')+' + 2xy + 4'+P('y','2')+' )')],
-    ans:3,
-    explain:'فرق مكعبين: '+EQ(M('(x − 2y)('+P('x','2')+' + 2xy + 4'+P('y','2')+')'))
-  },
+    opts:[M('( x − 2y )( '+P('x','2')+' − 2xy + 4'+P('y','2')+' )'),M('( x + 2y )( '+P('x','2')+' − 2xy + 4'+P('y','2')+' )'),M(P('( x − 2y )','3')),M('( x − 2y )( '+P('x','2')+' + 2xy + 4'+P('y','2')+' )')]},
   { level:'medium', type:'num', pts:5,
     text:'إذا كان '+M('x − y = 3')+' و '+M(P('x','2')+' + xy + '+P('y','2')+' = 28')+'، فأوجد قيمة '+M(P('x','3')+' − '+P('y','3'))+'.',
-    math:M('x − y = 3')+'<br>'+M(P('x','2')+' + xy + '+P('y','2')+' = 28'),
-    ans:['84'], unit:'',
-    explain:'قاعدة فرق مكعبين:'+EQ(M(P('x','3')+' − '+P('y','3')+' =')+'<br>'+M('(x − y)( '+P('x','2')+' + xy + '+P('y','2')+' )'))+EQ(M('= 3 × 28 = 84'))
-  },
+    math:M('x − y = 3')+'<br>'+M(P('x','2')+' + xy + '+P('y','2')+' = 28'), unit:''},
   { level:'medium', type:'num', pts:5,
     text:'إذا كان '+M('x + y = 5')+' و '+M(P('x','2')+' − xy + '+P('y','2')+' = 21')+'، فأوجد قيمة '+M(P('x','3')+' + '+P('y','3'))+'.',
-    math:M('x + y = 5')+'<br>'+M(P('x','2')+' − xy + '+P('y','2')+' = 21'),
-    ans:['105'], unit:'',
-    explain:'قاعدة مجموع مكعبين:'+EQ(M(P('x','3')+' + '+P('y','3')+' =')+'<br>'+M('(x + y)( '+P('x','2')+' − xy + '+P('y','2')+' )'))+EQ(M('= 5 × 21 = 105'))
-  },
+    math:M('x + y = 5')+'<br>'+M(P('x','2')+' − xy + '+P('y','2')+' = 21'), unit:''},
   { level:'hard', type:'mcq', pts:5,
     text:'إذا كان '+M(P('x','2')+' − '+P('y','2')+' = 12')+' و '+M('x + y = 6')+'، فأوجد قيمة '+M('x − y')+'.',
     math:M(P('x','2')+' − '+P('y','2')+' = 12')+'<br>'+M('x + y = 6'),
-    opts:[M('x − y = 2'),M('x − y = 4'),M('x − y = 6'),M('x − y = 12')],
-    ans:0,
-    explain:'نحلل فرق المربعين:'+EQ(M('( x − y )( x + y ) = 12'))+'ومنه '+M('6( x − y ) = 12')+' أي '+M('x − y = 2')+'.'
-  },
+    opts:[M('x − y = 2'),M('x − y = 4'),M('x − y = 6'),M('x − y = 12')]},
   { level:'hard', type:'mcq', pts:5,
     text:'التحليل الصحيح للمقدار التالي هو:',
     math:M(P('( x + y )','3')+' + '+P('x','3')),
-    opts:[M('( 2x + y )( '+P('x','2')+' + 2xy + '+P('y','2')+' )'),M('( 2x + y )( '+P('x','2')+' + xy + '+P('y','2')+' )'),M('( x + y )( '+P('x','2')+' + xy + '+P('y','2')+' )'),M('( 2x + y )( '+P('x','2')+' − xy + '+P('y','2')+' )')],
-    ans:1,
-    explain:'مجموع مكعبين، الحد الأول '+M('( x + y )')+' والثاني '+M('x')+'، فالقوس الأول مجموعهما:'+EQ(M('2x + y'))+'والقوس الثاني بعد التبسيط:'+EQ(M(P('x','2')+' + xy + '+P('y','2')))
-  },
+    opts:[M('( 2x + y )( '+P('x','2')+' + 2xy + '+P('y','2')+' )'),M('( 2x + y )( '+P('x','2')+' + xy + '+P('y','2')+' )'),M('( x + y )( '+P('x','2')+' + xy + '+P('y','2')+' )'),M('( 2x + y )( '+P('x','2')+' − xy + '+P('y','2')+' )')]},
   { level:'hard', type:'num', pts:5,
     text:'إذا كان '+M('x + y = 5')+' و '+M(P('x','3')+' + '+P('y','3')+' = 95')+'، فأوجد قيمة '+M(P('x','2')+' − xy + '+P('y','2'))+'.',
-    math:M('x + y = 5')+'<br>'+M(P('x','3')+' + '+P('y','3')+' = 95'),
-    ans:['19'], unit:'',
-    explain:'من قاعدة مجموع المكعبين:'+EQ(M('95 = 5 × ( '+P('x','2')+' − xy + '+P('y','2')+' )'))+'ومنه القوس يساوي '+EQ(M(F(95,5)+' = 19'))
-  },
+    math:M('x + y = 5')+'<br>'+M(P('x','3')+' + '+P('y','3')+' = 95'), unit:''},
   { level:'hard', type:'num', pts:5,
     text:'استخدم التحليل لتحسب قيمة المقدار التالي:',
-    math:M(P('12','3')+' + '+P('8','3')),
-    ans:['2240'], unit:'',
-    explain:'مجموع مكعبين:'+EQ(M('(12 + 8)(144 − 96 + 64)'))+EQ(M('= 20 × 112 = 2240'))
-  }
+    math:M(P('12','3')+' + '+P('8','3')), unit:''}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -930,6 +870,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -951,13 +892,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-2-4';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
