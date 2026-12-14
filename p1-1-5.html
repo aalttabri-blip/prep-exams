@@ -291,120 +291,60 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'كل عدد صحيح هو عدد نسبي.',
-    ans:0,
-    explain:'أي عدد صحيح يمكن كتابته على صورة كسر مقامه 1، مثل:'+EQ(M('5 = '+F(5,1)))+'لذلك فكل الأعداد الصحيحة أعداد نسبية.'
-  },
+    text:'كل عدد صحيح هو عدد نسبي.'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي ليس عددًا نسبيًا؟',
-    opts:[M(F(3,5)), M('0.25'), M(F(5,0)), M('−4')],
-    ans:2,
-    explain:'العدد النسبي يُكتب على صورة '+M(F('a','b'))+' بشرط أن '+M('b ≠ 0')+'، والقسمة على الصفر غير معرفة، لذلك '+M(F(5,0))+' ليس عددًا نسبيًا.'
-  },
+    opts:[M(F(3,5)), M('0.25'), M(F(5,0)), M('−4')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج الجمع:',
-    math:M(F(3,8)+' + '+F(5,8)+' = ?'),
-    ans:['1'],
-    explain:'المقامان متساويان فنجمع البسطين ونبقي المقام:'+EQ(M(F('3 + 5',8)+' = '+F(8,8)+' = 1'))
-  },
+    math:M(F(3,8)+' + '+F(5,8)+' = ?')},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي يمثل العدد '+M(F(3,4))+' في صورة كسر عشري؟',
-    opts:[M('0.75'), M('0.34'), M('0.43'), M('1.33')],
-    ans:0,
-    explain:'نقسم البسط على المقام:'+EQ(M(F(3,4)+' = 0.75'))
-  },
+    opts:[M('0.75'), M('0.34'), M('0.43'), M('1.33')]},
   { level:'easy', type:'tf', pts:5,
-    text:'العدد صفر له معكوس ضربي.',
-    ans:1,
-    explain:'المعكوس الضربي للعدد هو العدد الذي حاصل ضربه في العدد يساوي 1، ولا يوجد عدد يضرب في الصفر فيعطي 1، فالصفر لا معكوس ضربي له.'
-  },
+    text:'العدد صفر له معكوس ضربي.'},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج الطرح:',
-    math:M(F(5,6)+' − '+F(1,3)+' = ?'),
-    ans:['0.5'],
-    explain:'نوحّد المقامين:'+EQ(M(F(5,6)+' − '+F(2,6)+' = '+F(3,6)+' = '+F(1,2)+' = 0.5'))
-  },
+    math:M(F(5,6)+' − '+F(1,3)+' = ?')},
   { level:'easy', type:'mcq', pts:5,
     text:'أي مما يلي يساوي النسبة المئوية 25% في صورة كسر في أبسط صورة؟',
-    opts:[M(F(1,5)), M(F(2,5)), M(F(1,2)), M(F(1,4))],
-    ans:3,
-    explain:'النسبة المئوية كسر مقامه 100:'+EQ(M('25% = '+F(25,100)+' = '+F(1,4)))
-  },
+    opts:[M(F(1,5)), M(F(2,5)), M(F(1,2)), M(F(1,4))]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج الجمع في صورة كسر عشري:',
-    math:M('0.6 + '+F(1,4)+' = ?'),
-    ans:['0.85'],
-    explain:'نكتب الكسر في صورة عشرية أولًا:'+EQ(M(F(1,4)+' = 0.25'))+'ثم نجمع:'+EQ(M('0.6 + 0.25 = 0.85'))
-  },
+    math:M('0.6 + '+F(1,4)+' = ?')},
   { level:'medium', type:'mcq', pts:5,
     text:'أي مما يلي يساوي ناتج جمع العددين النسبيين:',
     math:M(F('−3',5)+' + '+F(1,2)),
-    opts:[M(F(1,10)), M(F('−1',10)), M(F('−11',10)), M(F('−4',7))],
-    ans:1,
-    explain:'نوحّد المقامين إلى 10:'+EQ(M(F('−6',10)+' + '+F(5,10)+' = '+F('−1',10)))
-  },
+    opts:[M(F(1,10)), M(F('−1',10)), M(F('−11',10)), M(F('−4',7))]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري:',
-    math:M(F(2,3)+' × '+F(9,10)+' = ?'),
-    ans:['0.6'],
-    explain:'نضرب البسطين ونضرب المقامين ثم نختصر:'+EQ(M(F(18,30)+' = '+F(3,5)+' = 0.6'))
-  },
+    math:M(F(2,3)+' × '+F(9,10)+' = ?')},
   { level:'medium', type:'mcq', pts:5,
     text:'ما المعكوس الضربي للعدد '+M(F('−5',7))+'؟',
-    opts:[M(F(7,5)), M(F(5,7)), M(F('−7',5)), M(F('−5',7))],
-    ans:2,
-    explain:'المعكوس الضربي هو مقلوب العدد بنفس الإشارة، لأن حاصل ضربهما يساوي 1:'+EQ(M(F('−5',7)+' × '+F('−7',5)+' = 1'))
-  },
+    opts:[M(F(7,5)), M(F(5,7)), M(F('−7',5)), M(F('−5',7))]},
   { level:'medium', type:'num', pts:5,
-    text:'أوجد ناتج قسمة العدد '+M(F(3,5))+' على العدد '+M(F(3,10))+'.',
-    ans:['2'],
-    explain:'قسمة عدد على عدد نسبي تعني الضرب في المعكوس الضربي للقاسم:'+EQ(M(F(3,5)+' × '+F(10,3)+' = '+F(30,15)+' = 2'))
-  },
+    text:'أوجد ناتج قسمة العدد '+M(F(3,5))+' على العدد '+M(F(3,10))+'.'},
   { level:'medium', type:'mcq', pts:5,
     text:'أي مما يلي يساوي العدد العشري 0.45 في صورة كسر في أبسط صورة؟',
-    opts:[M(F(9,20)), M(F(45,10)), M(F(4,5)), M(F(9,2))],
-    ans:0,
-    explain:'نكتب العدد على صورة كسر مقامه 100 ثم نختصر:'+EQ(M('0.45 = '+F(45,100)+' = '+F(9,20)))
-  },
+    opts:[M(F(9,20)), M(F(45,10)), M(F(4,5)), M(F(9,2))]},
   { level:'medium', type:'num', pts:5,
-    text:'وعاء به '+M(F(7,2))+' لترات من الماء، سُكب منه '+M(F(5,4))+' لتر. فما كمية الماء المتبقية في الوعاء باللتر؟',
-    ans:['2.25'], unit:'لترًا',
-    explain:'نكتب الكميتين بمقام واحد:'+EQ(M(F(14,4)+' − '+F(5,4)+' = '+F(9,4)+' = 2.25')+' لترًا')
-  },
+    text:'وعاء به '+M(F(7,2))+' لترات من الماء، سُكب منه '+M(F(5,4))+' لتر. فما كمية الماء المتبقية في الوعاء باللتر؟', unit:'لترًا'},
   { level:'medium', type:'num', pts:5,
-    text:'مع سمر 90 جنيهًا، أنفقت '+M(F(2,5))+' المبلغ. فكم جنيهًا بقي معها؟',
-    ans:['54'], unit:'جنيهًا',
-    explain:'الجزء الباقي من المبلغ:'+EQ(M('1 − '+F(2,5)+' = '+F(3,5)))+'والمبلغ المتبقي:'+EQ(M(F(3,5)+' × 90 = 54')+' جنيهًا')
-  },
+    text:'مع سمر 90 جنيهًا، أنفقت '+M(F(2,5))+' المبلغ. فكم جنيهًا بقي معها؟', unit:'جنيهًا'},
   { level:'medium', type:'mcq', pts:5,
     text:'باستخدام خاصيتي الإبدال والدمج، ما ناتج:',
     math:M(F(2,7)+' + '+F(3,5)+' + '+F(5,7)),
-    opts:[M(F(10,12)), M(F(8,7)), M(F(13,12)), M(F(8,5))],
-    ans:3,
-    explain:'نجمع الكسرين اللذين مقاماهما متساويان أولًا:'+EQ(M(F(2,7)+' + '+F(5,7)+' = 1'))+'ثم:'+EQ(M('1 + '+F(3,5)+' = '+F(8,5)))
-  },
+    opts:[M(F(10,12)), M(F(8,7)), M(F(13,12)), M(F(8,5))]},
   { level:'hard', type:'num', pts:5,
     text:'أوجد ناتج الضرب:',
-    math:M(F('−5',6)+' × '+F(12,5)+' = ?'),
-    ans:['-2'],
-    explain:'نختصر قبل الضرب، والإشارتان مختلفتان فالناتج سالب:'+EQ(M(F('−5 × 12','6 × 5')+' = '+F('−60',30)+' = −2'))
-  },
+    math:M(F('−5',6)+' × '+F(12,5)+' = ?')},
   { level:'hard', type:'num', pts:5,
-    text:'كان في خزان ماء يمثل '+M(F(5,8))+' سعته، سُحب منه '+M(F(1,4))+' السعة ثم أُضيف إليه '+M(F(1,8))+' السعة. فما الجزء من سعة الخزان الذي يحتوي الماء الآن في صورة كسر عشري؟',
-    ans:['0.5'],
-    explain:'نوحّد المقامات إلى 8:'+EQ(M(F(5,8)+' − '+F(2,8)+' + '+F(1,8)+' = '+F(4,8)+' = 0.5'))
-  },
+    text:'كان في خزان ماء يمثل '+M(F(5,8))+' سعته، سُحب منه '+M(F(1,4))+' السعة ثم أُضيف إليه '+M(F(1,8))+' السعة. فما الجزء من سعة الخزان الذي يحتوي الماء الآن في صورة كسر عشري؟'},
   { level:'hard', type:'mcq', pts:5,
     text:'أي الأعداد التالية هو الأكبر؟',
-    opts:[M('0.7'), M(F(3,4)), M('72%'), M(F(5,8))],
-    ans:1,
-    explain:'نكتب الأعداد كلها في صورة عشرية:'+EQ(M('0.75 , 0.7 , 0.72 , 0.625'))+'فأكبرها 0.75 وهو '+M(F(3,4))+'.'
-  },
+    opts:[M('0.7'), M(F(3,4)), M('72%'), M(F(5,8))]},
   { level:'hard', type:'num', pts:5,
-    text:'مجموع عددين نسبيين يساوي '+M(F(9,10))+'، وأحدهما '+M(F(1,4))+'. فما العدد الآخر في صورة كسر عشري؟',
-    ans:['0.65'],
-    explain:'العدد الآخر = المجموع − العدد المعلوم:'+EQ(M('0.9 − 0.25 = 0.65'))
-  }
+    text:'مجموع عددين نسبيين يساوي '+M(F(9,10))+'، وأحدهما '+M(F(1,4))+'. فما العدد الآخر في صورة كسر عشري؟'}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -764,6 +704,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -785,13 +726,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-1-5';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
