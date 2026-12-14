@@ -297,132 +297,72 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: المثلث المتساوي الساقين هو المثلث الذي فيه ضلعان متطابقان.',
-    fig5:{k:'iso'},
-    ans:0,
-    explain:'هذا هو تعريف المثلث المتساوي الساقين، والضلع الثالث يسمّى القاعدة.'
-  },
+    fig5:{k:'iso'}},
   { level:'easy', type:'mcq', pts:5,
     text:'الضلعان المتطابقان في المثلث المتساوي الساقين يسمّيان:',
-    opts:['ساقي المثلث','قاعدة المثلث','ارتفاع المثلث','متوسط المثلث'],
-    ans:0,
-    explain:'يسمّى الضلعان المتطابقان ساقين، ويسمّى الضلع الثالث القاعدة.'
-  },
+    opts:['ساقي المثلث','قاعدة المثلث','ارتفاع المثلث','متوسط المثلث']},
   { level:'easy', type:'num', pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه 40°. أوجد قياس إحدى زاويتي القاعدة.',
-    fig5:{k:'iso', aA:'40°'},
-    ans:['70'], unit:'°',
-    explain:'زاويتا القاعدة متطابقتان:'+EQ(M('180 − 40 = 140'))+EQ(M('140 × ½ = 70'))
-  },
+    fig5:{k:'iso', aA:'40°'}, unit:'°'},
   { level:'easy', type:'mcq', pts:5,
     text:'مثلث متساوي الساقين قياس إحدى زاويتي قاعدته 55°. ما قياس زاوية الرأس؟',
     fig5:{k:'iso', aB:'55°'},
-    opts:['80°','70°','90°','110°'],
-    ans:1,
-    explain:'زاويتا القاعدة متطابقتان:'+EQ(M('180 − (55 + 55) = 70'))
-  },
+    opts:['80°','70°','90°','110°']},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: زاويتا القاعدة في المثلث المتساوي الساقين متطابقتان.',
-    fig5:{k:'iso', aB:'ص', aC:'ص'},
-    ans:0,
-    explain:'هذا نص نظرية المثلث المتساوي الساقين: زاويتا القاعدة متطابقتان دائمًا.'
-  },
+    fig5:{k:'iso', aB:'ص', aC:'ص'}},
   { level:'easy', type:'num', pts:5,
     text:'مثلث متساوي الساقين قياس كل من زاويتي قاعدته 65°. أوجد قياس زاوية الرأس.',
-    fig5:{k:'iso', aB:'65°', aC:'65°'},
-    ans:['50'], unit:'°',
-    explain:'مجموع زوايا المثلث 180°:'+EQ(M('180 − (65 + 65) = 50'))
-  },
+    fig5:{k:'iso', aB:'65°', aC:'65°'}, unit:'°'},
   { level:'easy', type:'mcq', pts:5,
     text:'في المثلث المتساوي الأضلاع، قياس كل زاوية يساوي:',
     fig5:{k:'eqt'},
-    opts:['45°','60°','90°','120°'],
-    ans:1,
-    explain:'زواياه الثلاث متطابقة:'+EQ(M('180 × ⅓ = 60'))
-  },
+    opts:['45°','60°','90°','120°']},
   { level:'easy', type:'num', pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه 100°. أوجد قياس إحدى زاويتي القاعدة.',
-    fig5:{k:'iso', aA:'100°'},
-    ans:['40'], unit:'°',
-    explain:'زاويتا القاعدة متطابقتان:'+EQ(M('180 − 100 = 80'))+EQ(M('80 × ½ = 40'))
-  },
+    fig5:{k:'iso', aA:'100°'}, unit:'°'},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: يمكن أن تكون إحدى زاويتي القاعدة في المثلث المتساوي الساقين قائمة.',
-    fig5:{k:'iso'},
-    ans:1,
-    explain:'العبارة خاطئة: زاويتا القاعدة حادتان دائمًا، لأن مجموعهما أقل من 180°.'
-  },
+    fig5:{k:'iso'}},
   { level:'medium', type:'num', pts:5,
     text:'في مثلث متساوي الساقين، قياس زاوية الرأس ضعف قياس زاوية القاعدة. أوجد قياس زاوية القاعدة.',
-    fig5:{k:'iso', aA:'2X', aB:'X'},
-    ans:['45'], unit:'°',
-    explain:'نجمع الزوايا الثلاث:'+EQ(M('X + X + 2X = 180'))+EQ(M('4X = 180'))+EQ(M('X = 45'))
-  },
+    fig5:{k:'iso', aA:'2X', aB:'X'}, unit:'°'},
   { level:'medium', type:'mcq', pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه 30°. ما قياس الزاوية الخارجية عند أحد طرفي القاعدة؟',
     fig5:{k:'iso', ext:'C', aA:'30°', aD:'س'},
-    opts:['150°','165°','120°','105°'],
-    ans:3,
-    explain:'نوجد زاوية القاعدة أولًا:'+EQ(M('180 − 30 = 150'))+EQ(M('150 × ½ = 75'))+'ثم الزاوية الخارجية:'+EQ(M('180 − 75 = 105'))
-  },
+    opts:['150°','165°','120°','105°']},
   { level:'medium', type:'mcq', pts:5,
     text:'مثلث متساوي الساقين قياس الزاوية الخارجية عند أحد طرفي قاعدته 120°. ما قياس زاوية الرأس؟',
     fig5:{k:'iso', ext:'C', aD:'120°'},
-    opts:['60°','30°','120°','90°'],
-    ans:0,
-    explain:'زاوية القاعدة المجاورة:'+EQ(M('180 − 120 = 60'))+'وزاوية الرأس:'+EQ(M('180 − (60 + 60) = 60'))
-  },
+    opts:['60°','30°','120°','90°']},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: زاوية الرأس في المثلث المتساوي الساقين تكون حادة دائمًا.',
-    fig5:{k:'iso', aA:'س'},
-    ans:1,
-    explain:'العبارة خاطئة: زاوية الرأس قد تكون حادة أو قائمة أو منفرجة.'
-  },
+    fig5:{k:'iso', aA:'س'}},
   { level:'medium', type:'mcq', pts:5,
     text:'في المثلث ABC كان m∠B = m∠C. أي العلاقات التالية صحيحة؟',
     fig5:{k:'iso', tick:'none', aB:'ص', aC:'ص'},
-    opts:['AB = AC','AB = BC','AC = BC','AB + AC = BC'],
-    ans:0,
-    explain:'عكس النظرية: الضلعان المقابلان للزاويتين المتطابقتين متطابقان، والمقابلان هما AB و AC.'
-  },
+    opts:['AB = AC','AB = BC','AC = BC','AB + AC = BC']},
   { level:'medium', type:'num', pts:5,
     text:'مثلث متساوي الساقين محيطه 20 سم وطول قاعدته 6 سم. أوجد طول ساقه.',
-    fig5:{k:'iso', bc:'6 سم'},
-    ans:['7'], unit:'سم',
-    explain:'مجموع الساقين:'+EQ(M('20 − 6 = 14'))+'ثم:'+EQ(M('14 × ½ = 7'))
-  },
+    fig5:{k:'iso', bc:'6 سم'}, unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'في الشكل AB = AC و DE ∥ BC و m∠ABC = 65°. ما قياس الزاوية DAB؟',
     fig5:{k:'par', aB:'65°', aA:'س'},
-    opts:['115°','130°','65°','25°'],
-    ans:2,
-    explain:'الزاويتان DAB و ABC متبادلتان، والزوايا المتبادلة متطابقة:'+EQ(M('m∠DAB = 65°'))
-  },
+    opts:['115°','130°','65°','25°']},
   { level:'hard', type:'num', pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه أقل من قياس زاوية قاعدته بـ 24°. أوجد قياس زاوية الرأس.',
-    fig5:{k:'iso', aA:'X − 24', aB:'X'},
-    ans:['44'], unit:'°',
-    explain:'نجمع الزوايا الثلاث:'+EQ(M('X − 24 + X + X = 180'))+EQ(M('3X = 204'))+EQ(M('X = 68'))+'ثم زاوية الرأس:'+EQ(M('68 − 24 = 44'))
-  },
+    fig5:{k:'iso', aA:'X − 24', aB:'X'}, unit:'°'},
   { level:'hard', type:'mcq', pts:5,
     text:'مثلث متساوي الساقين قياسا زاويتي قاعدته (2X + 10)° و (3X − 20)°. ما قياس زاوية القاعدة؟',
     fig5:{k:'iso', aB:'2X + 10', aC:'3X − 20'},
-    opts:['60°','80°','70°','50°'],
-    ans:2,
-    explain:'زاويتا القاعدة متطابقتان:'+EQ(M('2X + 10 = 3X − 20'))+EQ(M('X = 30'))+EQ(M('2 × 30 + 10 = 70'))
-  },
+    opts:['60°','80°','70°','50°']},
   { level:'hard', type:'num', pts:5,
     text:'في مثلث متساوي الساقين، مجموع قياس زاوية رأسه والزاوية الخارجية عند أحد طرفي قاعدته يساوي 210°. أوجد قياس زاوية الرأس.',
-    fig5:{k:'iso', ext:'C', aD:'خارجية'},
-    ans:['80'], unit:'°',
-    explain:'الزاوية الخارجية تساوي 180° ناقص زاوية القاعدة، ومنها زاوية الرأس تزيد على زاوية القاعدة بـ 30°:'+EQ(M('X + 30 + X + X = 180'))+EQ(M('3X = 150'))+EQ(M('X = 50'))+'ثم زاوية الرأس:'+EQ(M('50 + 30 = 80'))
-  },
+    fig5:{k:'iso', ext:'C', aD:'خارجية'}, unit:'°'},
   { level:'hard', type:'mcq', pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه نصف قياس زاوية قاعدته. ما قياس زاوية القاعدة؟',
     fig5:{k:'iso', aA:'X', aB:'2X'},
-    opts:['108°','54°','36°','72°'],
-    ans:3,
-    explain:'نجمع الزوايا الثلاث:'+EQ(M('X + 2X + 2X = 180'))+EQ(M('5X = 180'))+EQ(M('X = 36'))+'وزاوية القاعدة:'+EQ(M('2 × 36 = 72'))
-  }
+    opts:['108°','54°','36°','72°']}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -1154,6 +1094,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1175,13 +1116,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-3-5';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
