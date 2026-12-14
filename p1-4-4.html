@@ -291,114 +291,54 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'مجموع قياسات الزوايا الداخلة لأي شكل رباعي يساوي 360°.',
-    ans:0,
-    explain:'الشكل الرباعي ينقسم بقطره إلى مثلثين، ومجموع زوايا كل مثلث 180°، فمجموع زوايا الشكل 360°.'
-  },
+    text:'مجموع قياسات الزوايا الداخلة لأي شكل رباعي يساوي 360°.'},
   { level:'easy', type:'mcq', pts:5,
     text:'الشكل الرباعي الذي فيه ضلعان فقط متوازيان يسمى:',
-    opts:['متوازي أضلاع','مستطيل','شبه منحرف','معين'],
-    ans:2,
-    explain:'شبه المنحرف هو شكل رباعي فيه ضلعان فقط متوازيان.'
-  },
+    opts:['متوازي أضلاع','مستطيل','شبه منحرف','معين']},
   { level:'easy', type:'num', pts:5,
-    text:'في شكل رباعي، قياسات ثلاث زوايا فيه 90° و100° و70°. فما قياس الزاوية الرابعة؟',
-    ans:['100'], unit:'درجة',
-    explain:'مجموع الزوايا الداخلة 360°:'+EQ(M('90° + 100° + 70° = 260°'))+EQ(M('360° − 260° = 100°'))
-  },
+    text:'في شكل رباعي، قياسات ثلاث زوايا فيه 90° و100° و70°. فما قياس الزاوية الرابعة؟', unit:'درجة'},
   { level:'easy', type:'num', pts:5,
-    text:'في متوازي أضلاع، قياس إحدى زواياه 65°. فما قياس الزاوية المجاورة لها؟',
-    ans:['115'], unit:'درجة',
-    explain:'كل زاويتين متتاليتين في متوازي الأضلاع متكاملتان:'+EQ(M('180° − 65° = 115°'))
-  },
+    text:'في متوازي أضلاع، قياس إحدى زواياه 65°. فما قياس الزاوية المجاورة لها؟', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'قطرا متوازي الأضلاع:',
-    opts:['ينصف كل منهما الآخر','متعامدان دائمًا','متساويان دائمًا','متوازيان'],
-    ans:0,
-    explain:'من خواص متوازي الأضلاع أن قطريه ينصف كل منهما الآخر.'
-  },
+    opts:['ينصف كل منهما الآخر','متعامدان دائمًا','متساويان دائمًا','متوازيان']},
   { level:'easy', type:'tf', pts:5,
-    text:'قطرا المعين متساويان في الطول دائمًا.',
-    ans:1,
-    explain:'قطرا المعين متعامدان وينصفان زواياه، لكنهما غير متساويين إلا في حالة المربع. أما المستطيل فقطراه متساويان.'
-  },
+    text:'قطرا المعين متساويان في الطول دائمًا.'},
   { level:'easy', type:'num', pts:5,
-    text:'متوازي أضلاع طولا ضلعين متجاورين فيه 6 سم و9 سم. فما محيطه؟',
-    ans:['30'], unit:'سم',
-    explain:'كل ضلعين متقابلين متساويان:'+EQ(M('2 × (6 + 9) = 30'))
-  },
+    text:'متوازي أضلاع طولا ضلعين متجاورين فيه 6 سم و9 سم. فما محيطه؟', unit:'سم'},
   { level:'easy', type:'mcq', pts:5,
     text:'المستطيل هو متوازي أضلاع:',
-    opts:['فيه ضلعان متجاوران متساويان','قطراه متعامدان','أضلاعه كلها متساوية','إحدى زواياه قائمة'],
-    ans:3,
-    explain:'المستطيل هو متوازي أضلاع إحدى زواياه قائمة، وبالتالي زواياه الأربع قوائم.'
-  },
+    opts:['فيه ضلعان متجاوران متساويان','قطراه متعامدان','أضلاعه كلها متساوية','إحدى زواياه قائمة']},
   { level:'medium', type:'num', pts:5,
-    text:'في شكل رباعي ثلاث زوايا متساوية، قياس كل منها 80°. فما قياس الزاوية الرابعة؟',
-    ans:['120'], unit:'درجة',
-    explain:'مجموع الزوايا الثلاث:'+EQ(M('3 × 80° = 240°'))+'والزاوية الرابعة:'+EQ(M('360° − 240° = 120°'))
-  },
+    text:'في شكل رباعي ثلاث زوايا متساوية، قياس كل منها 80°. فما قياس الزاوية الرابعة؟', unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'قياسات زوايا شكل رباعي (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('3x + 10 , 2x , x + 50 , 90'),
-    ans:['35'],
-    explain:'مجموع الزوايا 360°:'+EQ(M('3x + 10 + 2x + x + 50 + 90 = 360'))+EQ(M('6x + 150 = 360'))+EQ(M('6x = 210 ,  x = 35'))
-  },
+    math:M('3x + 10 , 2x , x + 50 , 90')},
   { level:'medium', type:'num', pts:5,
     text:'في متوازي أضلاع، قياسا زاويتين متقابلتين فيه (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('3x + 20 , 5x − 40'),
-    ans:['30'],
-    explain:'كل زاويتين متقابلتين في متوازي الأضلاع متساويتان:'+EQ(M('3x + 20 = 5x − 40'))+EQ(M('60 = 2x ,  x = 30'))
-  },
+    math:M('3x + 20 , 5x − 40')},
   { level:'medium', type:'num', pts:5,
     text:'في متوازي أضلاع، قياسا زاويتين متتاليتين فيه (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('2x + 10 , 3x + 30'),
-    ans:['28'],
-    explain:'الزاويتان المتتاليتان متكاملتان:'+EQ(M('2x + 10 + 3x + 30 = 180'))+EQ(M('5x + 40 = 180'))+EQ(M('5x = 140 ,  x = 28'))
-  },
+    math:M('2x + 10 , 3x + 30')},
   { level:'medium', type:'num', pts:5,
-    text:'ABCD شبه منحرف فيه AB // DC، وقياس الزاوية A يساوي 75°. فما قياس الزاوية D؟',
-    ans:['105'], unit:'درجة',
-    explain:'AD قاطع للمستقيمين المتوازيين، والزاويتان A و D داخليتان في جهة واحدة فهما متكاملتان:'+EQ(M('180° − 75° = 105°'))
-  },
+    text:'ABCD شبه منحرف فيه AB // DC، وقياس الزاوية A يساوي 75°. فما قياس الزاوية D؟', unit:'درجة'},
   { level:'medium', type:'mcq', pts:5,
     text:'متوازي أضلاع ABCD قطراه AC و BD يتقاطعان في M، وطول AC يساوي 10 سم وطول BD يساوي 14 سم. فما طول AM؟',
-    opts:['10 سم','5 سم','7 سم','14 سم'],
-    ans:1,
-    explain:'القطران ينصف كل منهما الآخر:'+EQ(M('AM = '+F(10,2)+' = 5'))
-  },
+    opts:['10 سم','5 سم','7 سم','14 سم']},
   { level:'medium', type:'num', pts:5,
-    text:'مستطيل طول أحد قطريه 13 سم. فما طول القطر الآخر؟',
-    ans:['13'], unit:'سم',
-    explain:'قطرا المستطيل متساويان في الطول، فطول القطر الآخر 13 سم.'
-  },
+    text:'مستطيل طول أحد قطريه 13 سم. فما طول القطر الآخر؟', unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'أي الأشكال الرباعية التالية قطراه متعامدان دائمًا؟',
-    opts:['المستطيل','متوازي الأضلاع','المعين','شبه المنحرف'],
-    ans:2,
-    explain:'في المعين القطران متعامدان وينصفان زواياه.'
-  },
+    opts:['المستطيل','متوازي الأضلاع','المعين','شبه المنحرف']},
   { level:'hard', type:'num', pts:5,
-    text:'النسبة بين قياسات زوايا شكل رباعي 1 : 2 : 3 : 4. فما قياس أكبر زاوية فيه؟',
-    ans:['144'], unit:'درجة',
-    explain:'مجموع أجزاء النسبة 10 يمثل 360°، والجزء الواحد:'+EQ(M(F(360,10)+' = 36°'))+'الزاوية الأكبر:'+EQ(M('4 × 36° = 144°'))
-  },
+    text:'النسبة بين قياسات زوايا شكل رباعي 1 : 2 : 3 : 4. فما قياس أكبر زاوية فيه؟', unit:'درجة'},
   { level:'hard', type:'num', pts:5,
-    text:'في معين، قياس إحدى زاويتين متتاليتين يساوي ضعف قياس الأخرى. فما قياس الزاوية الأصغر؟',
-    ans:['60'], unit:'درجة',
-    explain:'المتتاليتان متكاملتان، نفرض الأصغر a:'+EQ(M('a + 2a = 180°'))+EQ(M('3a = 180° ,  a = 60°'))
-  },
+    text:'في معين، قياس إحدى زاويتين متتاليتين يساوي ضعف قياس الأخرى. فما قياس الزاوية الأصغر؟', unit:'درجة'},
   { level:'hard', type:'num', pts:5,
-    text:'محيط متوازي أضلاع 36 سم، وطول أحد أضلاعه 10 سم. فما طول الضلع المجاور له؟',
-    ans:['8'], unit:'سم',
-    explain:'مجموع طولي ضلعين متجاورين نصف المحيط:'+EQ(M(F(36,2)+' = 18'))+'والضلع المجاور:'+EQ(M('18 − 10 = 8'))
-  },
+    text:'محيط متوازي أضلاع 36 سم، وطول أحد أضلاعه 10 سم. فما طول الضلع المجاور له؟', unit:'سم'},
   { level:'hard', type:'mcq', pts:5,
     text:'أي العبارات التالية صحيحة؟',
-    opts:['كل مستطيل متوازي أضلاع','كل معين مربع','كل شبه منحرف متوازي أضلاع','كل متوازي أضلاع مستطيل'],
-    ans:0,
-    explain:'المستطيل هو متوازي أضلاع إحدى زواياه قائمة، فكل مستطيل متوازي أضلاع. أما العبارات الأخرى فعكسها ليس صحيحًا دائمًا.'
-  }
+    opts:['كل مستطيل متوازي أضلاع','كل معين مربع','كل شبه منحرف متوازي أضلاع','كل متوازي أضلاع مستطيل']}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -860,6 +800,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -881,13 +822,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-4-4';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
