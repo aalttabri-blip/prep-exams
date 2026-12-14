@@ -291,120 +291,60 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'حاصل ضرب عددين سالبين يكون عددًا سالبًا.',
-    ans:1,
-    explain:'حاصل ضرب عددين لهما نفس الإشارة موجب، ولا يكون سالبًا إلا إذا اختلفت الإشارتان.'+EQ(M('(−4) × (−7) = 28'))
-  },
+    text:'حاصل ضرب عددين سالبين يكون عددًا سالبًا.'},
   { level:'easy', type:'mcq', pts:5,
     text:'أي من نواتج الجمع التالية تكون إشارته موجبة؟',
-    opts:[M('23 + (−31)'), M('−42 + 18'), M('36 + (−21)'), M('−17 + (−9)')],
-    ans:2,
-    explain:'في جمع عددين مختلفي الإشارة نطرح القيمتين المطلقتين ونأخذ إشارة العدد الأكبر قيمة مطلقة، فالناتج الموجب هو:'+EQ(M('36 + (−21) = 15'))
-  },
+    opts:[M('23 + (−31)'), M('−42 + 18'), M('36 + (−21)'), M('−17 + (−9)')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('8 + (−3) = ?'),
-    ans:['5'],
-    explain:'العددان مختلفان في الإشارة فنطرح، وإشارة الناتج موجبة لأن العدد 8 أكبر قيمة مطلقة.'+EQ(M('8 − 3 = 5'))
-  },
+    math:M('8 + (−3) = ?')},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('(−15) + 15 = ?'),
-    ans:['0'],
-    explain:'مجموع أي عدد ومعكوسه الجمعي يساوي صفرًا.'+EQ(M('(−15) + 15 = 0'))
-  },
+    math:M('(−15) + 15 = ?')},
   { level:'easy', type:'mcq', pts:5,
     text:'أي من نواتج الضرب التالية تكون إشارته سالبة؟',
-    opts:[M('−3 × 6'), M('(−4) × (−7)'), M('0 × (−9)'), M('(−1) × (−2)')],
-    ans:0,
-    explain:'الإشارتان المختلفتان في الضرب تعطيان ناتجًا سالبًا:'+EQ(M('−3 × 6 = −18'))
-  },
+    opts:[M('−3 × 6'), M('(−4) × (−7)'), M('0 × (−9)'), M('(−1) × (−2)')]},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M(F('(−56)','8')+' = ?'),
-    ans:['-7'],
-    explain:'الإشارتان مختلفتان فالناتج سالب:'+EQ(M(F('(−56)','8')+' = −7'))
-  },
+    math:M(F('(−56)','8')+' = ?')},
   { level:'easy', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('−9 − 8 = ?'),
-    ans:['-17'],
-    explain:'الطرح هو جمع المعكوس الجمعي:'+EQ(M('−9 − 8 = −9 + (−8) = −17'))
-  },
+    math:M('−9 − 8 = ?')},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('−23 − (−31) = ?'),
-    ans:['8'],
-    explain:'الإشارتان مختلفتان فنطرح ونأخذ إشارة العدد الأكبر قيمة مطلقة (31) الموجبة:'+EQ(M('−23 − (−31) = −23 + 31 = 8'))
-  },
+    math:M('−23 − (−31) = ?')},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('−46 + 71 = ?'),
-    ans:['25'],
-    explain:'نطرح ونأخذ إشارة العدد الأكبر قيمة مطلقة (71) الموجبة:'+EQ(M('−46 + 71 = 25'))
-  },
+    math:M('−46 + 71 = ?')},
   { level:'medium', type:'mcq', pts:5,
     text:'أي مما يلي يكافئ التعبير '+M('7 − (−12)')+'؟',
-    opts:[M('−7 − 12'), M('12 − 7'), M('−7 + 12'), M('7 + 12')],
-    ans:3,
-    explain:'طرح عدد سالب هو جمع موجب:'+EQ(M('7 − (−12) = 7 + 12 = 19'))
-  },
+    opts:[M('−7 − 12'), M('12 − 7'), M('−7 + 12'), M('7 + 12')]},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('−8 × 104 = ?'),
-    ans:['-832'],
-    explain:'باستخدام خاصية التوزيع:'+EQ(M('−8 × 104 = −800 + (−32)'))+EQ(M('= −832'))
-  },
+    math:M('−8 × 104 = ?')},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('−5 × (−18) × 20 = ?'),
-    ans:['1800'],
-    explain:'بخاصيتي الإبدال والدمج:'+EQ(M('−5 × 20 = −100'))+EQ(M('−100 × (−18) = 1800'))
-  },
+    math:M('−5 × (−18) × 20 = ?')},
   { level:'medium', type:'tf', pts:5,
-    text:'مجموع أي عدد صحيح ومعكوسه الجمعي يساوي صفرًا.',
-    ans:0,
-    explain:'وهذا هو معنى المعكوس الجمعي، مثل:'+EQ(M('9 + (−9) = 0'))
-  },
+    text:'مجموع أي عدد صحيح ومعكوسه الجمعي يساوي صفرًا.'},
   { level:'medium', type:'num', pts:5,
-    text:'إذا كانت '+M('c = 14')+' فما قيمة '+M('|5 − c|')+'؟',
-    ans:['9'],
-    explain:'نحسب المقدار أولًا ثم نأخذ القيمة المطلقة:'+EQ(M('5 − 14 = −9'))+EQ(M('|−9| = 9'))
-  },
+    text:'إذا كانت '+M('c = 14')+' فما قيمة '+M('|5 − c|')+'؟'},
   { level:'medium', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('12 − (−95) = ?'),
-    ans:['107'],
-    explain:'طرح عدد سالب هو جمع موجب:'+EQ(M('12 − (−95) = 12 + 95 = 107'))
-  },
+    math:M('12 − (−95) = ?')},
   { level:'hard', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M(F('540','(−18)')+' = ?'),
-    ans:['-30'],
-    explain:'الإشارتان مختلفتان فالناتج سالب:'+EQ(M(F('540','(−18)')+' = −30'))
-  },
+    math:M(F('540','(−18)')+' = ?')},
   { level:'hard', type:'num', pts:5,
-    text:'كانت درجة الحرارة في أحد الأيام '+M('6°')+'، ثم انخفضت '+M('14')+' درجة. فما درجة الحرارة بعد الانخفاض؟',
-    ans:['-8'], unit:'درجة',
-    explain:'الانخفاض يعني جمع عدد سالب:'+EQ(M('6 + (−14) = −8'))+'أي ثماني درجات تحت الصفر.'
-  },
+    text:'كانت درجة الحرارة في أحد الأيام '+M('6°')+'، ثم انخفضت '+M('14')+' درجة. فما درجة الحرارة بعد الانخفاض؟', unit:'درجة'},
   { level:'hard', type:'num', pts:5,
-    text:'غواصة على عمق '+M('105')+' أمتار تحت سطح الماء، ثم بدأت في الصعود بمعدل '+M('6')+' أمتار كل دقيقة لمدة '+M('15')+' دقيقة. ما عمقها بعد ذلك؟',
-    ans:['-15'], unit:'متر',
-    explain:'تصعد الغواصة 90 مترًا، فيصبح عمقها:'+EQ(M('−105 + 90 = −15'))+'أي 15 مترًا تحت سطح الماء.'
-  },
+    text:'غواصة على عمق '+M('105')+' أمتار تحت سطح الماء، ثم بدأت في الصعود بمعدل '+M('6')+' أمتار كل دقيقة لمدة '+M('15')+' دقيقة. ما عمقها بعد ذلك؟', unit:'متر'},
   { level:'hard', type:'mcq', pts:5,
     text:'أي مما يلي يساوي '+M('−6')+'؟',
-    opts:[M(F('(−36)','(−6)')), M(F('−36','6')), M(F('36','6')), M(F('(−36)','0'))],
-    ans:1,
-    explain:'الإشارتان مختلفتان فالناتج سالب:'+EQ(M(F('−36','6')+' = −6'))
-  },
+    opts:[M(F('(−36)','(−6)')), M(F('−36','6')), M(F('36','6')), M(F('(−36)','0'))]},
   { level:'hard', type:'num', pts:5,
     text:'أوجد ناتج:',
-    math:M('−7 + (−18) + 7 = ?'),
-    ans:['-18'],
-    explain:'نجمع العددين المتعاكسين جمعيًا أولًا فيكون مجموعهما صفرًا:'+EQ(M('−7 + (−18) + 7 = −18'))
-  }
+    math:M('−7 + (−18) + 7 = ?')}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -764,6 +704,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -785,13 +726,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-1-4';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
