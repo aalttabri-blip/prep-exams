@@ -291,123 +291,63 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.',
-    ans:0,
-    explain:'مقياس الرسم يُكتب على صورة نسبة:'+M(F('الطول في الرسم','الطول الحقيقي'))+'، وهو ما يعني أن كل وحدة في الرسم تقابل عددًا من الوحدات في الحقيقة.'
-  },
+    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.'},
   { level:"easy", type:"num", pts:5,
     text:'إذا كانت '+M('A = {1, 2, 3, 4}')+' فما عدد المجموعات الجزئية من المجموعة A؟',
-    ans:["16"],
-    unit:"",
-    explain:'عدد المجموعات الجزئية = '+M('2^4 = 16')+'، لأن لكل عنصر اختيارين: أن يكون في المجموعة الجزئية أو لا يكون.'
-  },
+    unit:""},
   { level:"easy", type:"tf", pts:5,
-    text:'المعكوس الجمعي للعدد '+M(F('3','4'))+' هو '+M('−'+F('3','4'))+'.',
-    ans:0,
-    explain:'المعكوس الجمعي هو العدد الذي مجموعه مع العدد الأصلي صفر: '+M(F('3','4')+' + (−'+F('3','4')+') = 0')+'.'
-  },
+    text:'المعكوس الجمعي للعدد '+M(F('3','4'))+' هو '+M('−'+F('3','4'))+'.'},
   { level:"easy", type:"tf", pts:5,
-    text:'الحدان '+M('3x')+' و'+M('3y')+' حدان متشابهان.',
-    ans:1,
-    explain:'الحدان المتشابهان يتفقان في المتغير وأسه، وهذان الحدان يختلفان في المتغير، فليسا متشابهين.'
-  },
+    text:'الحدان '+M('3x')+' و'+M('3y')+' حدان متشابهان.'},
   { level:"easy", type:"tf", pts:5,
-    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.',
-    ans:0,
-    explain:'هذه خاصية الجمع للمساواة: إضافة العدد نفسه إلى الطرفين تحافظ على صحة المعادلة، وكذلك الطرح والضرب والقسمة (على عدد غير صفر).'
-  },
+    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.'},
   { level:"easy", type:"tf", pts:5,
-    text:'المدى يتأثر بالقيم المتطرفة في البيانات.',
-    ans:0,
-    explain:'المدى يعتمد على أكبر قيمة وأصغر قيمة فقط، فأي قيمة متطرفة تزيده أو تنقصه، بخلاف الوسيط الذي لا يتأثر بها.'
-  },
+    text:'المدى يتأثر بالقيم المتطرفة في البيانات.'},
   { level:"medium", type:"mcq", pts:5,
     text:'يوضح الجدول المقابل ثمن عدد من الأقلام. أي وصف يصف العلاقة وصفًا صحيحًا؟',
     opts:['علاقة تناسبية وثابت التناسب '+M('9'), 'ليست علاقة تناسبية', 'علاقة تناسبية وثابت التناسب '+M('13'), 'علاقة تناسبية وثابت التناسب '+M('18')],
-    ans:0,
-    table:{"head": ["عدد الأقلام", "4", "8", "12"], "rows": [["الثمن بالجنيه", "36", "72", "108"]]},
-    explain:'نقسم الثمن على العدد: '+M(F('36','4')+' = 9')+' و'+M(F('72','8')+' = 9')+'، فالنسبة ثابتة وتساوي '+M('9')+'، إذن العلاقة تناسبية وثابت التناسب 9.'
-  },
+    table:{"head": ["عدد الأقلام", "4", "8", "12"], "rows": [["الثمن بالجنيه", "36", "72", "108"]]}},
   { level:"medium", type:"mcq", pts:5,
     text:'إذا كانت '+M('A = {4, 6, 11, 15}')+' و'+M('B = {2, 5, 6, 11}')+' فما المجموعة التي تعبّر عن '+M('A ∩ B')+'؟',
-    opts:[M('{6, 4, 15}'), M('{2, 4, 5, 6, 11, 15}'), M('{6, 11}'), M('{4, 15}')],
-    ans:2,
-    explain:'التقاطع '+M('A ∩ B')+' يضم العناصر المشتركة بين المجموعتين فقط، وهي '+M('{6, 11}')+'.'
-  },
+    opts:[M('{6, 4, 15}'), M('{2, 4, 5, 6, 11, 15}'), M('{6, 11}'), M('{4, 15}')]},
   { level:"medium", type:"num", pts:5,
     text:'إذا كانت '+M('c = 15')+' فما قيمة '+M('|5 − c|')+'؟',
-    ans:["10"],
-    unit:"",
-    explain:'نعوّض أولًا: '+M('5 − (15) = −10')+'، والقيمة المطلقة هي المسافة من الصفر، إذن '+M('|−10| = 10')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري: '+M(F('2','5')+' × '+F('1','2')),
-    ans:["0.2"],
-    unit:"",
-    explain:'نضرب البسط في البسط والمقام في المقام: '+M(F('2','5')+' × '+F('1','2')+' = '+F('2','10')+' = 0.2')+'.'
-  },
+    unit:""},
   { level:"medium", type:"mcq", pts:5,
     text:'ما أبسط صورة للمقدار: '+M('4x + 2x − 5x'),
-    opts:[M('11x'), M('x'), M('x²'), M('3x')],
-    ans:1,
-    explain:'الحدود متشابهة فنجمع معاملاتها: '+M('4 + 2 − 5 = 1')+'، إذن أبسط صورة '+M('x')+'.'
-  },
+    opts:[M('11x'), M('x'), M('x²'), M('3x')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد حل المعادلة: '+M('4x + 5 = 2x + 19'),
-    ans:["7"],
-    unit:"x =",
-    explain:'نجمع حدود x في طرف والثوابت في الطرف الآخر: '+M('4x − 2x = 19 − 5')+'، إذن '+M('2x = 14')+'، ومنها '+M('x = 7')+'.'
-  },
+    unit:"x ="},
   { level:"medium", type:"num", pts:5,
     text:'يوضح الجدول المقابل عدد أفراد عينة من الأسر وعدد الأبناء في كل أسرة. فما عدد الأسر في العينة؟',
-    ans:["19"],
     unit:"أسرة",
-    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "5", "7", "3", "4"]]},
-    explain:'عدد الأسر = مجموع التكرارات = '+M('5 + 7 + 3 + 4 = 19')+' أسرة.'
-  },
+    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "5", "7", "3", "4"]]}},
   { level:"hard", type:"num", pts:5,
     text:'قسّم شخص 720 جنيهًا بين أحمد وسارة بنسبة '+M('3 : 7')+'. فكم جنيهًا نصيب صاحب النصيب الأكبر؟',
-    ans:["504"],
-    unit:"جنيهًا",
-    explain:'مجموع الأجزاء = '+M('3 + 7 = 10')+'، وقيمة الجزء = '+M(F('720','10')+' = 72')+' جنيهًا، والنصيب الأكبر = '+M('7 × 72 = 504')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"mcq", pts:5,
     text:'زاد سعر سلعة 20%، ثم انخفض السعر الجديد 10%. فما نسبة التغير الكلي عن السعر الأصلي؟',
-    opts:[M('30%'), M('10%'), M('13%'), M('8%')],
-    ans:3,
-    explain:'نفرض السعر الأصلي 100 جنيه: بعد الزيادة = '+M('100 + 20 = 120')+'، وبعد الانخفاض = '+M('120 − 10% × 120 = 108')+'، فالتغير الكلي = '+M('108 − 100 = 8')+'، أي 8%.'
-  },
+    opts:[M('30%'), M('10%'), M('13%'), M('8%')]},
   { level:"hard", type:"num", pts:5,
     text:'كانت درجة الحرارة في أحد الأيام 8°، ثم انخفضت 12 درجات. فما درجة الحرارة الجديدة؟',
-    ans:["-4"],
-    unit:"°",
-    explain:'الانخفاض يعني الطرح: '+M('8 − 12 = −4')+'، فدرجة الحرارة الجديدة '+M('−4°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'مع سمر 300 جنيهًا، أنفقت '+M(F('5','5'))+' المبلغ. فكم جنيهًا أنفقت؟',
-    ans:["300"],
-    unit:"جنيهًا",
-    explain:'نقسم المبلغ على المقام ثم نضرب في البسط: '+M(F('300','5')+' = 60')+'، ثم '+M('60 × 5 = 300')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 25n + 20')+'، حيث n عدد الطلاب. فما تكلفة رحلة يشترك فيها 16 طالبًا؟',
-    ans:["420"],
-    unit:"جنيهًا",
-    explain:'نعوّض بـ '+M('n = 16')+': '+M('C = 25 × 16 + 20 = 400 + 20 = 420')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'أوجد حل المعادلة في '+M('Q')+': '+M(F('x','4')+' + 3 = 7'),
-    ans:["16"],
-    unit:"x =",
-    explain:'نطرح 3 من الطرفين: '+M(F('x','4')+' = 4')+'، ثم نضرب الطرفين في 4: '+M('x = 4 × 4 = 16')+'.'
-  },
+    unit:"x ="},
   { level:"hard", type:"num", pts:5,
     text:'يوضح الجدول المقابل توزيعًا تكراريًا لبيانات. فما وسيط هذه البيانات؟',
-    ans:["6"],
     unit:"",
-    table:{"head": ["القيمة", "2", "4", "6", "8"], "rows": [["التكرار", "3", "4", "5", "5"]]},
-    explain:'مجموع التكرارات = '+M('17')+'، فموضع الوسيط هو القيمة التي يصل عندها التكرار التراكمي إلى '+M(F('18','2'))+'، وهي القيمة '+M('6')+'.'
-  }
+    table:{"head": ["القيمة", "2", "4", "6", "8"], "rows": [["التكرار", "3", "4", "5", "5"]]}}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -894,6 +834,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -915,13 +856,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c08';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
