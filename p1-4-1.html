@@ -291,119 +291,59 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
-    text:'الزاوية التي قياسها 90° تسمى زاوية قائمة.',
-    ans:0,
-    explain:'الزاوية القائمة هي التي قياسها 90° تمامًا.'
-  },
+    text:'الزاوية التي قياسها 90° تسمى زاوية قائمة.'},
   { level:'easy', type:'mcq', pts:5,
     text:'الزاوية المنفرجة هي الزاوية التي قياسها:',
-    opts:['أصغر من 90°','يساوي 180°','أكبر من 90° وأصغر من 180°','أكبر من 180°'],
-    ans:2,
-    explain:'الزاوية المنفرجة قياسها أكبر من 90° وأصغر من 180°.'
-  },
+    opts:['أصغر من 90°','يساوي 180°','أكبر من 90° وأصغر من 180°','أكبر من 180°']},
   { level:'easy', type:'num', pts:5,
-    text:'أوجد قياس متممة زاوية قياسها 35°.',
-    ans:['55'], unit:'درجة',
-    explain:'الزاويتان المتتامتان مجموع قياسيهما 90°:'+EQ(M('90° − 35° = 55°'))
-  },
+    text:'أوجد قياس متممة زاوية قياسها 35°.', unit:'درجة'},
   { level:'easy', type:'num', pts:5,
-    text:'أوجد قياس مكملة زاوية قياسها 110°.',
-    ans:['70'], unit:'درجة',
-    explain:'الزاويتان المتكاملتان مجموع قياسيهما 180°:'+EQ(M('180° − 110° = 70°'))
-  },
+    text:'أوجد قياس مكملة زاوية قياسها 110°.', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'الزاويتان المتكاملتان هما زاويتان مجموع قياسيهما:',
-    opts:['180°','90°','270°','360°'],
-    ans:0,
-    explain:'المتكاملتان مجموعهما 180°، أما المتتامتان فمجموعهما 90°.'
-  },
+    opts:['180°','90°','270°','360°']},
   { level:'easy', type:'tf', pts:5,
-    text:'الزاويتان المتقابلتان بالرأس مجموع قياسيهما دائمًا 180°.',
-    ans:1,
-    explain:'الزاويتان المتقابلتان بالرأس متساويتان في القياس، وليس مجموعهما 180° دائمًا.'
-  },
+    text:'الزاويتان المتقابلتان بالرأس مجموع قياسيهما دائمًا 180°.'},
   { level:'easy', type:'num', pts:5,
-    text:'قياس زاوية 70°. فما قياس الزاوية المنعكسة المقابلة لها؟',
-    ans:['290'], unit:'درجة',
-    explain:'قياس الدائرة 360°:'+EQ(M('360° − 70° = 290°'))
-  },
+    text:'قياس زاوية 70°. فما قياس الزاوية المنعكسة المقابلة لها؟', unit:'درجة'},
   { level:'easy', type:'mcq', pts:5,
     text:'الزاوية التي قياسها 150° هي زاوية:',
-    opts:['حادة','قائمة','منعكسة','منفرجة'],
-    ans:3,
-    explain:'150° أكبر من 90° وأصغر من 180°، فهي زاوية منفرجة.'
-  },
+    opts:['حادة','قائمة','منعكسة','منفرجة']},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل الزاويتان تقعان على مستقيم واحد. أوجد قيمة x.',
-    fig:{rays:[0,50,180], labels:['50°','x','']},
-    ans:['130'], unit:'درجة',
-    explain:'الزاويتان على استقامة واحدة مجموعهما 180°:'+EQ(M('x = 180° − 50° = 130°'))
-  },
+    fig:{rays:[0,50,180], labels:['50°','x','']}, unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل مستقيمان متقاطعان. أوجد قيمة x.',
-    fig:{rays:[0,65,180,245], labels:['65°','x','','']},
-    ans:['115'], unit:'درجة',
-    explain:'الزاويتان المتجاورتان الناتجتان من تقاطع مستقيمين متكاملتان:'+EQ(M('x = 180° − 65° = 115°'))
-  },
+    fig:{rays:[0,65,180,245], labels:['65°','x','','']}, unit:'درجة'},
   { level:'medium', type:'num', pts:5,
     text:'قياسا زاويتين متتامتين هما (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('2x , x + 30'),
-    ans:['20'],
-    explain:'مجموع المتتامتين 90°:'+EQ(M('2x + x + 30 = 90'))+EQ(M('3x = 60 ,  x = 20'))
-  },
+    math:M('2x , x + 30')},
   { level:'medium', type:'num', pts:5,
     text:'قياسا زاويتين متكاملتين هما (بالدرجات) كما يلي. أوجد قيمة x:',
-    math:M('3x + 10 , 2x − 20'),
-    ans:['38'],
-    explain:'مجموع المتكاملتين 180°:'+EQ(M('3x + 10 + 2x − 20 = 180'))+EQ(M('5x − 10 = 180'))+EQ(M('5x = 190 ,  x = 38'))
-  },
+    math:M('3x + 10 , 2x − 20')},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل مستقيمان متقاطعان، والزاويتان المتقابلتان بالرأس المكتوب قياساهما متساويتان. أوجد قيمة x.',
-    fig:{rays:[0,70,180,250], labels:['(3x+10)°','','(5x−30)°','']},
-    ans:['20'],
-    explain:'المتقابلتان بالرأس متساويتان:'+EQ(M('3x + 10 = 5x − 30'))+EQ(M('40 = 2x ,  x = 20'))
-  },
+    fig:{rays:[0,70,180,250], labels:['(3x+10)°','','(5x−30)°','']}},
   { level:'medium', type:'mcq', pts:5,
     text:'زاويتان متجاورتان تقعان على مستقيم، وقياس إحداهما ثلاثة أمثال قياس الأخرى. فما قياس الزاوية الأصغر؟',
-    opts:['30°','45°','60°','135°'],
-    ans:1,
-    explain:'نفرض الأصغر x والأكبر 3x:'+EQ(M('x + 3x = 180°'))+EQ(M('4x = 180° ,  x = 45°'))
-  },
+    opts:['30°','45°','60°','135°']},
   { level:'medium', type:'num', pts:5,
     text:'في الشكل المقابل أربع زوايا متجمعة حول نقطة. أوجد قيمة x.',
-    fig:{rays:[0,90,210,310], labels:['90°','120°','100°','x']},
-    ans:['50'], unit:'درجة',
-    explain:'مجموع الزوايا المتجمعة حول نقطة 360°:'+EQ(M('x = 360° − (90° + 120° + 100°) = 50°'))
-  },
+    fig:{rays:[0,90,210,310], labels:['90°','120°','100°','x']}, unit:'درجة'},
   { level:'medium', type:'mcq', pts:5,
     text:'الزاويتان اللتان قياساهما كما يلي تكونان:',
     math:M('35° 20′ , 54° 40′'),
-    opts:['متكاملتين','متقابلتين بالرأس','متتامتين','متجاورتين دائمًا'],
-    ans:2,
-    explain:'الجمع: 35° + 54° = 89° و 20′ + 40′ = 60′ = 1°، فالمجموع 90°، أي أنهما متتامتان.'
-  },
+    opts:['متكاملتين','متقابلتين بالرأس','متتامتين','متجاورتين دائمًا']},
   { level:'hard', type:'num', pts:5,
-    text:'زاوية قياسها يساوي ضعف قياس متممتها. فما قياس هذه الزاوية؟',
-    ans:['60'], unit:'درجة',
-    explain:'نفرض الزاوية a، فمتممتها 90° − a:'+EQ(M('a = 2(90° − a)'))+EQ(M('a = 180° − 2a ,  3a = 180°'))+'إذن:'+EQ(M('a = 60°'))
-  },
+    text:'زاوية قياسها يساوي ضعف قياس متممتها. فما قياس هذه الزاوية؟', unit:'درجة'},
   { level:'hard', type:'num', pts:5,
-    text:'مكملة زاوية تساوي ثلاثة أمثال متممتها. فما قياس الزاوية؟',
-    ans:['45'], unit:'درجة',
-    explain:'نفرض الزاوية a:'+EQ(M('180° − a = 3(90° − a)'))+EQ(M('180° − a = 270° − 3a'))+EQ(M('2a = 90° ,  a = 45°'))
-  },
+    text:'مكملة زاوية تساوي ثلاثة أمثال متممتها. فما قياس الزاوية؟', unit:'درجة'},
   { level:'hard', type:'num', pts:5,
     text:'في الشكل المقابل ثلاث زوايا متجاورة على مستقيم واحد. أوجد قيمة x.',
-    fig:{rays:[0,25,75,180], labels:['x','2x','(3x+30)°','']},
-    ans:['25'],
-    explain:'مجموع الزوايا على استقامة واحدة 180°:'+EQ(M('x + 2x + 3x + 30 = 180'))+EQ(M('6x = 150 ,  x = 25'))
-  },
+    fig:{rays:[0,25,75,180], labels:['x','2x','(3x+30)°','']}},
   { level:'hard', type:'mcq', pts:5,
     text:'مستقيمان متقاطعان، قياس إحدى الزوايا الناتجة (2x + 5)° وقياس الزاوية المجاورة لها (x + 40)°. فما قياس الزاوية الأكبر منهما؟',
-    opts:['95°','85°','100°','45°'],
-    ans:0,
-    explain:'المتجاورتان متكاملتان:'+EQ(M('2x + 5 + x + 40 = 180'))+EQ(M('3x = 135 ,  x = 45'))+'والزاويتان 95° و85°، والأكبر 95°.'
-  }
+    opts:['95°','85°','100°','45°']}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -802,6 +742,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -823,13 +764,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-4-1';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
