@@ -297,129 +297,69 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: متوسط المثلث هو القطعة المستقيمة الواصلة من رأس إلى منتصف الضلع المقابل.',
-    fig4:{k:'med1'},
-    ans:0,
-    explain:'هذا هو تعريف متوسط المثلث، ولكل مثلث ثلاثة متوسطات.'
-  },
+    fig4:{k:'med1'}},
   { level:'easy', type:'mcq', pts:5,
     text:'عدد متوسطات المثلث يساوي:',
-    opts:['ثلاثة','اثنتين','واحدة','ستة'],
-    ans:0,
-    explain:'من كل رأس يُرسم متوسط واحد، فالمجموع ثلاثة.'
-  },
+    opts:['ثلاثة','اثنتين','واحدة','ستة']},
   { level:'easy', type:'num', pts:5,
     text:'AD متوسط في المثلث ABC و BC = 12 سم. أوجد طول BD.',
-    fig4:{k:'med1'},
-    ans:['6'], unit:'سم',
-    explain:'D منتصف BC:'+EQ(M('BD = ½ × 12 = 6'))
-  },
+    fig4:{k:'med1'}, unit:'سم'},
   { level:'easy', type:'mcq', pts:5,
     text:'متوسطات المثلث الثلاثة تتلاقى في:',
-    opts:['نقطتين','نقطة واحدة','ثلاث نقاط','لا تتلاقى'],
-    ans:1,
-    explain:'المتوسطات الثلاثة تتقاطع كلها في نقطة واحدة داخل المثلث.'
-  },
+    opts:['نقطتين','نقطة واحدة','ثلاث نقاط','لا تتلاقى']},
   { level:'easy', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: نقطة تلاقي متوسطات المثلث تقع خارج المثلث دائمًا.',
-    fig4:{k:'med'},
-    ans:1,
-    explain:'العبارة خاطئة: نقطة تلاقي المتوسطات تقع دائمًا داخل المثلث.'
-  },
+    fig4:{k:'med'}},
   { level:'easy', type:'num', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC و AM = 6 سم. أوجد طول MD.',
-    fig4:{k:'med', am:'6 سم'},
-    ans:['3'], unit:'سم',
-    explain:'النقطة تقسم المتوسط بنسبة 2 : 1 من جهة الرأس:'+EQ(M('MD = ½ × 6 = 3'))
-  },
+    fig4:{k:'med', am:'6 سم'}, unit:'سم'},
   { level:'easy', type:'mcq', pts:5,
     text:'نقطة تلاقي متوسطات المثلث تقسم كل متوسط بنسبة (من جهة الرأس إلى جهة القاعدة):',
-    opts:['1 : 1','3 : 1','2 : 1','1 : 2'],
-    ans:2,
-    explain:'الجزء من جهة الرأس ضعف الجزء من جهة القاعدة، أي 2 : 1.'
-  },
+    opts:['1 : 1','3 : 1','2 : 1','1 : 2']},
   { level:'easy', type:'mcq', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC، والقطعة CM جزء من المتوسط CF. إذا كان MC = 8 سم فما طول ME؟',
     fig4:{k:'med', mc:'8 سم'},
-    opts:['16 سم','2 سم','8 سم','4 سم'],
-    ans:3,
-    explain:'MC ضعف ME:'+EQ(M('ME = ½ × 8 = 4'))
-  },
+    opts:['16 سم','2 سم','8 سم','4 سم']},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: إذا كان AM = 10 سم في الشكل فإن MD = 5 سم.',
-    fig4:{k:'med', am:'10 سم', md:'س'},
-    ans:0,
-    explain:'النسبة 2 : 1:'+EQ(M('MD = ½ × 10 = 5'))
-  },
+    fig4:{k:'med', am:'10 سم', md:'س'}},
   { level:'medium', type:'mcq', pts:5,
     text:'AD متوسط في المثلث ABC و BD = 9 سم. ما طول BC؟',
     fig4:{k:'med1'},
-    opts:['18 سم','9 سم','4.5 سم','27 سم'],
-    ans:0,
-    explain:'D منتصف BC:'+EQ(M('BC = 2 × 9 = 18'))
-  },
+    opts:['18 سم','9 سم','4.5 سم','27 سم']},
   { level:'medium', type:'num', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC و AM = 9 سم. أوجد طول MD.',
-    fig4:{k:'med', am:'9 سم'},
-    ans:['4.5'], unit:'سم',
-    explain:'MD نصف AM:'+EQ(M('MD = ½ × 9 = 4.5'))
-  },
+    fig4:{k:'med', am:'9 سم'}, unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'نقطة تلاقي متوسطات المثلث تُسمّى:',
-    opts:['ملتقى الارتفاعات','مركز ثقل المثلث','مركز الدائرة المحيطة','ملتقى المنصفات'],
-    ans:1,
-    explain:'نقطة تلاقي المتوسطات هي مركز ثقل المثلث.'
-  },
+    opts:['ملتقى الارتفاعات','مركز ثقل المثلث','مركز الدائرة المحيطة','ملتقى المنصفات']},
   { level:'medium', type:'tf', pts:5,
     text:'العبارة التالية صحيحة: المتوسط هو القطعة الواصلة بين منتصفي ضلعين في المثلث.',
-    fig4:{k:'med'},
-    ans:1,
-    explain:'العبارة خاطئة: هذا تعريف القطعة المتوسطة، أما المتوسط فيصل الرأس بمنتصف الضلع المقابل.'
-  },
+    fig4:{k:'med'}},
   { level:'medium', type:'num', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC و MD = 4 سم. أوجد طول AM.',
-    fig4:{k:'med', md:'4 سم'},
-    ans:['8'], unit:'سم',
-    explain:'AM ضعف MD:'+EQ(M('AM = 2 × 4 = 8'))
-  },
+    fig4:{k:'med', md:'4 سم'}, unit:'سم'},
   { level:'medium', type:'mcq', pts:5,
     text:'في المثلث ABC، AD متوسط طوله 12 سم، و M نقطة تلاقي المتوسطات. ما طول AM؟',
     fig4:{k:'med', am:'س'},
-    opts:['4 سم','6 سم','8 سم','24 سم'],
-    ans:2,
-    explain:'AM ثلثا المتوسط:'+EQ(M('AM = ⅔ × 12 = 8'))
-  },
+    opts:['4 سم','6 سم','8 سم','24 سم']},
   { level:'medium', type:'num', pts:5,
     text:'E و F منتصفا AC و AB على الترتيب. إذا كان AB = 8 سم و AC = 10 سم و BC = 12 سم، أوجد محيط المثلث AFE.',
-    fig4:{k:'med'},
-    ans:['15'], unit:'سم',
-    explain:'AF نصف AB و AE نصف AC و EF نصف BC:'+EQ(M('AF = 4 , AE = 5 , EF = 6'))+EQ(M('4 + 5 + 6 = 15'))
-  },
+    fig4:{k:'med'}, unit:'سم'},
   { level:'hard', type:'mcq', pts:5,
     text:'المثلث ABC قائم الزاوية في B، و AB = 6 سم و BC = 8 سم. E منتصف AC و F منتصف AB. أوجد طول FE.',
     fig4:{k:'rtm', ab:'6 سم', bc:'8 سم', fe:'س'},
-    opts:['5 سم','6 سم','3 سم','4 سم'],
-    ans:3,
-    explain:'الوتر:'+EQ(M('AC² = 36 + 64 = 100'))+EQ(M('AC = 10'))+'و FE قطعة متوسطة توازي BC:'+EQ(M('FE = ½ × 8 = 4'))
-  },
+    opts:['5 سم','6 سم','3 سم','4 سم']},
   { level:'hard', type:'mcq', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC، و AM = (X + 4) سم، و MD = (X − 1) سم. أوجد قيمة X.',
     fig4:{k:'med', am:'X + 4', md:'X − 1'},
-    opts:['6','5','4','3'],
-    ans:0,
-    explain:'AM ضعف MD:'+EQ(M('X + 4 = 2 (X − 1)'))+EQ(M('X + 4 = 2X − 2'))+EQ(M('X = 6'))
-  },
+    opts:['6','5','4','3']},
   { level:'hard', type:'num', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC و AM = 6 سم. أوجد طول المتوسط AD كاملًا.',
-    fig4:{k:'med', am:'6 سم'},
-    ans:['9'], unit:'سم',
-    explain:'MD نصف AM ثم نجمع الجزأين:'+EQ(M('MD = 3 سم'))+EQ(M('AD = 6 + 3 = 9'))
-  },
+    fig4:{k:'med', am:'6 سم'}, unit:'سم'},
   { level:'hard', type:'num', pts:5,
     text:'M نقطة تلاقي متوسطات المثلث ABC، والقطعة CM جزء من المتوسط CE. إذا كان MC = 10 سم فأوجد طول CE كاملًا.',
-    fig4:{k:'med', mc:'10 سم'},
-    ans:['15'], unit:'سم',
-    explain:'ME نصف MC:'+EQ(M('ME = 5 سم'))+EQ(M('CE = 10 + 5 = 15'))
-  }
+    fig4:{k:'med', mc:'10 سم'}, unit:'سم'}
 ];
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
 
@@ -1120,6 +1060,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1141,13 +1082,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-3-4';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
