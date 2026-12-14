@@ -321,37 +321,19 @@ const P = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { level:"easy", type:"num", pts:5,
     text:'أوجد قيمة المقدار التالي: '+M('('+RT('7')+')²'),
-    ans:["49"],
-    unit:"",
-    explain:'مربع الجذر التربيعي لعدد موجب يساوي العدد نفسه: '+M('('+RT('7')+')² = 49')+'.'
-  },
+    unit:""},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('2'+'<sup>'+'3'+'</sup>'+' × 2'+'<sup>'+'2'+'</sup>'+' = 2'+'<sup>'+'6'+'</sup>')+'</div>',
-    ans:1,
-    explain:'عند ضرب قوتين لهما الأساس نفسه نجمع الأسّين: '+M('2'+'<sup>'+'3'+'</sup>'+' × 2'+'<sup>'+'2'+'</sup>'+' = 2'+'<sup>'+'5'+'</sup>')+'.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+M('2'+'<sup>'+'3'+'</sup>'+' × 2'+'<sup>'+'2'+'</sup>'+' = 2'+'<sup>'+'6'+'</sup>')+'</div>'},
   { level:"medium", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'المثلث الذي أطوال أضلاعه 3 و 4 و 6 قائم الزاوية.'+'</div>',
-    ans:1,
-    explain:'خطأ: '+M('6² = 36')+' بينما '+M('3² + 4² = 25')+'، فشرط فيثاغورس غير محقق.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'المثلث الذي أطوال أضلاعه 3 و 4 و 6 قائم الزاوية.'+'</div>'},
   { level:"easy", type:"num", pts:5,
     text:'في الشكل، مستقيمان متوازيان وقاطعهما. إذا كان قياس إحدى الزاويتين المتناظرتين '+M('65°')+'، فما قياس الزاوية المتناظرة لها؟',
-    ans:["65"],
-    unit:"°",
-    explain:'الزاويتان المتناظرتان متساويتان عند التوازي، إذن القياس '+M('65°')+'.'
-  },
+    unit:"°"},
   { level:"easy", type:"tf", pts:5,
-    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'متوسط المثلث هو القطعة المستقيمة الواصلة بين رأس المثلث ومنتصف الضلع المقابل له.'+'</div>',
-    ans:0,
-    explain:'هذا هو تعريف متوسط المثلث، ولكل مثلث ثلاثة متوسطات تتقاطع في نقطة واحدة.'
-  },
+    text:'حدّد صحة العبارة التالية:'+'<div class="tfstmt" style="margin-top:8px;font-weight:700">'+'متوسط المثلث هو القطعة المستقيمة الواصلة بين رأس المثلث ومنتصف الضلع المقابل له.'+'</div>'},
   { level:"easy", type:"num", pts:5,
     text:'مثلث متساوي الساقين قياس زاوية رأسه '+M('50°')+'. أوجد قياس إحدى زاويتي القاعدة.',
-    ans:["65"],
-    unit:"°",
-    explain:'زاويتا القاعدة متساويتان: '+M(F('180 − 50','2')+' = 65°')+'.'
-  },
+    unit:"°"},
   { level:"medium", type:"mcq", pts:5,
     text:'ناتج العملية التالية هو: '+M('[1 , 7] ∩ ]2 , 8]'),
     opts:[M(']2 , 7]'), M('[1 , 8]'), M(']1 , 7['), M('[2 , 7]')],
@@ -1168,6 +1150,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -1189,13 +1172,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p2-daily-2026-12-11';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
