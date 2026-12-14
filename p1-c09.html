@@ -291,123 +291,63 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'في التناسب '+M(F('2','3')+' = '+F('6','9'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.',
-    ans:0,
-    explain:'خاصية الضرب التبادلي: '+M('2 × 9 = 6 × 3')+'، والنتيجة واحدة في الطرفين.'
-  },
+    text:'في التناسب '+M(F('2','3')+' = '+F('6','9'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يساوي 20% من 500؟',
-    opts:[M('400'), M('150'), M('100'), M('75')],
-    ans:2,
-    explain:'النسبة المئوية تعني القسمة على 100: '+M('20% × 500 = '+F('20','100')+' × 500 = 100')+'.'
-  },
+    opts:[M('400'), M('150'), M('100'), M('75')]},
   { level:"easy", type:"tf", pts:5,
-    text:'حاصل ضرب عددين سالبين يكون عددًا موجبًا.',
-    ans:0,
-    explain:'الإشارتان متشابهتان، وحاصل ضرب عددين سالبين موجب دائمًا، مثل '+M('(−4) × (−3) = 12')+'.'
-  },
+    text:'حاصل ضرب عددين سالبين يكون عددًا موجبًا.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يمثل العدد '+M(F('3','5'))+' في صورة كسر عشري؟',
-    opts:[M('0.85'), M('0.6'), M('6'), M('1.1')],
-    ans:1,
-    explain:'نقسم البسط على المقام: '+M(F('3','5')+' = 0.6')+'.'
-  },
+    opts:[M('0.85'), M('0.6'), M('6'), M('1.1')]},
   { level:"easy", type:"tf", pts:5,
-    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.',
-    ans:0,
-    explain:'هذه خاصية الجمع للمساواة: إضافة العدد نفسه إلى الطرفين تحافظ على صحة المعادلة، وكذلك الطرح والضرب والقسمة (على عدد غير صفر).'
-  },
+    text:'إذا أضفنا العدد نفسه إلى طرفي معادلة فإن المعادلة تبقى صحيحة.'},
   { level:"easy", type:"tf", pts:5,
-    text:'المدى يتأثر بالقيم المتطرفة في البيانات.',
-    ans:0,
-    explain:'المدى يعتمد على أكبر قيمة وأصغر قيمة فقط، فأي قيمة متطرفة تزيده أو تنقصه، بخلاف الوسيط الذي لا يتأثر بها.'
-  },
+    text:'المدى يتأثر بالقيم المتطرفة في البيانات.'},
   { level:"easy", type:"tf", pts:5,
-    text:'الوسط الحسابي يتأثر بالقيم المتطرفة أكثر من الوسيط.',
-    ans:0,
-    explain:'الوسط الحسابي يعتمد على مجموع كل القيم، فقيمة متطرفة واحدة تغيّره، أما الوسيط فيعتمد على ترتيب القيم فقط.'
-  },
+    text:'الوسط الحسابي يتأثر بالقيم المتطرفة أكثر من الوسيط.'},
   { level:"medium", type:"num", pts:5,
     text:'مقياس رسم مخطط '+M('1 : 2500')+' والطول في المخطط 7 سم. فما الطول الحقيقي بالمتر؟',
-    ans:["175"],
-    unit:"متر",
-    explain:'الطول الحقيقي = '+M('7 × 2500 = 17500')+' سم، وبالتحويل إلى المتر: '+M(F('17500','100')+' = 175')+' متر.'
-  },
+    unit:"متر"},
   { level:"medium", type:"mcq", pts:5,
     text:'إذا كانت '+M('A = {7, 8, 12, 15}')+' و'+M('B = {2, 7, 9, 15}')+' فما المجموعة التي تعبّر عن '+M('A ∩ B')+'؟',
-    opts:[M('{7, 8, 12}'), M('{7, 15}'), M('{8, 12}'), M('{2, 7, 8, 9, 12, 15}')],
-    ans:1,
-    explain:'التقاطع '+M('A ∩ B')+' يضم العناصر المشتركة بين المجموعتين فقط، وهي '+M('{7, 15}')+'.'
-  },
+    opts:[M('{7, 8, 12}'), M('{7, 15}'), M('{8, 12}'), M('{2, 7, 8, 9, 12, 15}')]},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري: '+M(F('2','5')+' × '+F('1','2')),
-    ans:["0.2"],
-    unit:"",
-    explain:'نضرب البسط في البسط والمقام في المقام: '+M(F('2','5')+' × '+F('1','2')+' = '+F('2','10')+' = 0.2')+'.'
-  },
+    unit:""},
   { level:"medium", type:"mcq", pts:5,
     text:'ما أبسط صورة للمقدار: '+M('2x + 4x − 7x'),
-    opts:[M('−x²'), M('13x'), M('−x'), M('x')],
-    ans:2,
-    explain:'الحدود متشابهة فنجمع معاملاتها: '+M('2 + 4 − 7 = −1')+'، إذن أبسط صورة '+M('−x')+'.'
-  },
+    opts:[M('−x²'), M('13x'), M('−x'), M('x')]},
   { level:"medium", type:"num", pts:5,
     text:'يوضح الجدول المقابل عدد أفراد عينة من الأسر وعدد الأبناء في كل أسرة. فما عدد الأسر في العينة؟',
-    ans:["26"],
     unit:"أسرة",
-    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "8", "8", "3", "7"]]},
-    explain:'عدد الأسر = مجموع التكرارات = '+M('8 + 8 + 3 + 7 = 26')+' أسرة.'
-  },
+    table:{"head": ["عدد الأبناء", "1", "2", "3", "4"], "rows": [["عدد الأسر", "8", "8", "3", "7"]]}},
   { level:"medium", type:"num", pts:5,
     text:'يبين الجدول المقابل عدد الكتب التي قرأها طلاب فصل في شهر. فما الوسط الحسابي لعدد الكتب؟',
-    ans:["2"],
     unit:"كتاب",
-    table:{"head": ["عدد الكتب", "1", "2", "3", "4"], "rows": [["عدد الطلاب", "9", "3", "5", "2"]]},
-    explain:'مجموع حواصل الضرب = '+M('1 × 9 + 2 × 3 + 3 × 5 + 4 × 2 = 38')+'، وعدد الطلاب = '+M('19')+'، إذن الوسط = '+M(F('38','19')+' = 2')+' كتابًا.'
-  },
+    table:{"head": ["عدد الكتب", "1", "2", "3", "4"], "rows": [["عدد الطلاب", "9", "3", "5", "2"]]}},
   { level:"hard", type:"num", pts:5,
     text:'قسّم شخص 360 جنيهًا بين أحمد وسارة بنسبة '+M('4 : 5')+'. فكم جنيهًا نصيب صاحب النصيب الأكبر؟',
-    ans:["200"],
-    unit:"جنيهًا",
-    explain:'مجموع الأجزاء = '+M('4 + 5 = 9')+'، وقيمة الجزء = '+M(F('360','9')+' = 40')+' جنيهًا، والنصيب الأكبر = '+M('5 × 40 = 200')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'في فصل عدد طلابه 22 طالبًا، يشترك 16 طالبًا في النشاط الرياضي و10 في النشاط الفني و4 في النشاطين معًا. فما عدد الطلاب المشتركين في نشاط واحد على الأقل؟',
-    ans:["22"],
-    unit:"طالبًا",
-    explain:'عدد المشتركين في نشاط واحد على الأقل = '+M('16 + 10 − 4 = 22')+'، لأن الطلاب المشتركين في النشاطين حُسبوا مرتين، فنطرح عددهم مرة واحدة.'
-  },
+    unit:"طالبًا"},
   { level:"hard", type:"num", pts:5,
     text:'كانت درجة الحرارة في أحد الأيام 8°، ثم انخفضت 13 درجات. فما درجة الحرارة الجديدة؟',
-    ans:["-5"],
-    unit:"°",
-    explain:'الانخفاض يعني الطرح: '+M('8 − 13 = −5')+'، فدرجة الحرارة الجديدة '+M('−5°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'تكلفة رحلة مدرسية بالجنيه تعطيها الصيغة '+M('C = 25n + 20')+'، حيث n عدد الطلاب. فما تكلفة رحلة يشترك فيها 12 طالبًا؟',
-    ans:["320"],
-    unit:"جنيهًا",
-    explain:'نعوّض بـ '+M('n = 12')+': '+M('C = 25 × 12 + 20 = 300 + 20 = 320')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"num", pts:5,
     text:'أوجد حل المعادلة في '+M('Q')+': '+M(F('x','2')+' + 3 = 8'),
-    ans:["10"],
-    unit:"x =",
-    explain:'نطرح 3 من الطرفين: '+M(F('x','2')+' = 5')+'، ثم نضرب الطرفين في 2: '+M('x = 5 × 2 = 10')+'.'
-  },
+    unit:"x ="},
   { level:"hard", type:"num", pts:5,
     text:'يوضح الجدول المقابل توزيعًا تكراريًا لبيانات. فما وسيط هذه البيانات؟',
-    ans:["6"],
     unit:"",
-    table:{"head": ["القيمة", "2", "4", "6", "8"], "rows": [["التكرار", "3", "3", "5", "5"]]},
-    explain:'مجموع التكرارات = '+M('16')+'، فموضع الوسيط هو القيمة التي يصل عندها التكرار التراكمي إلى '+M(F('17','2'))+'، وهي القيمة '+M('6')+'.'
-  },
+    table:{"head": ["القيمة", "2", "4", "6", "8"], "rows": [["التكرار", "3", "3", "5", "5"]]}},
   { level:"hard", type:"num", pts:5,
     text:'الوسط الحسابي لـ 5 قيم يساوي 8. إذا أضفنا إليها القيمة 20، فما الوسط الحسابي الجديد؟',
-    ans:["10"],
-    unit:"",
-    explain:'مجموع القيم = '+M('8 × 5 = 40')+'، وبعد الإضافة = '+M('40 + 20 = 60')+'، والوسط الجديد = '+M(F('60','6')+' = 10')+'.'
-  }
+    unit:""}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -894,6 +834,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -915,13 +856,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c09';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
