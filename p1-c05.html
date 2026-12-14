@@ -291,122 +291,62 @@ const ICON = {
    ============================================================ */
 const QUESTIONS = [
   { level:"easy", type:"tf", pts:5,
-    text:'في التناسب '+M(F('4','5')+' = '+F('12','15'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.',
-    ans:0,
-    explain:'خاصية الضرب التبادلي: '+M('4 × 15 = 12 × 5')+'، والنتيجة واحدة في الطرفين.'
-  },
+    text:'في التناسب '+M(F('4','5')+' = '+F('12','15'))+' يكون حاصل ضرب الطرفين مساويًا لحاصل ضرب الوسطين.'},
   { level:"easy", type:"tf", pts:5,
-    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.',
-    ans:0,
-    explain:'مقياس الرسم يُكتب على صورة نسبة:'+M(F('الطول في الرسم','الطول الحقيقي'))+'، وهو ما يعني أن كل وحدة في الرسم تقابل عددًا من الوحدات في الحقيقة.'
-  },
+    text:'مقياس الرسم نسبة تقارن بين البعد في الرسم أو النموذج والبعد الحقيقي المقابل له.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يعبّر عن المجموعة {2, 6, 10, 12} بطريقة السرد (القائمة)؟',
-    opts:[M('{2, 6, 10, 12}'), M('{2, 6, 10, 12} (1)'), M('{2, 6, 10}'), M('{2, 6, 10, 12, 12}')],
-    ans:0,
-    explain:'طريقة السرد تعني كتابة عناصر المجموعة بين قوسين معقوفين، وكل عنصر مرة واحدة فقط، دون تغيير العناصر.'
-  },
+    opts:[M('{2, 6, 10, 12}'), M('{2, 6, 10, 12} (1)'), M('{2, 6, 10}'), M('{2, 6, 10, 12, 12}')]},
   { level:"easy", type:"tf", pts:5,
-    text:'المجموعة الخالية مجموعة جزئية من أي مجموعة.',
-    ans:0,
-    explain:'المجموعة الخالية لا تحتوي على أي عنصر، فكل عناصرها (ولا شيء منها) موجودة في أي مجموعة أخرى، إذن هي مجموعة جزئية من أي مجموعة.'
-  },
+    text:'المجموعة الخالية مجموعة جزئية من أي مجموعة.'},
   { level:"easy", type:"tf", pts:5,
-    text:'حاصل ضرب عددين سالبين يكون عددًا موجبًا.',
-    ans:0,
-    explain:'الإشارتان متشابهتان، وحاصل ضرب عددين سالبين موجب دائمًا، مثل '+M('(−4) × (−3) = 12')+'.'
-  },
+    text:'حاصل ضرب عددين سالبين يكون عددًا موجبًا.'},
   { level:"easy", type:"mcq", pts:5,
     text:'أي مما يلي يمثل العدد '+M(F('3','5'))+' في صورة كسر عشري؟',
-    opts:[M('0.85'), M('1.1'), M('0.6'), M('6')],
-    ans:2,
-    explain:'نقسم البسط على المقام: '+M(F('3','5')+' = 0.6')+'.'
-  },
+    opts:[M('0.85'), M('1.1'), M('0.6'), M('6')]},
   { level:"easy", type:"tf", pts:5,
-    text:'المعكوس الجمعي للعدد '+M(F('3','4'))+' هو '+M('−'+F('3','4'))+'.',
-    ans:0,
-    explain:'المعكوس الجمعي هو العدد الذي مجموعه مع العدد الأصلي صفر: '+M(F('3','4')+' + (−'+F('3','4')+') = 0')+'.'
-  },
+    text:'المعكوس الجمعي للعدد '+M(F('3','4'))+' هو '+M('−'+F('3','4'))+'.'},
   { level:"medium", type:"mcq", pts:5,
     text:'يوضح الجدول المقابل ثمن عدد من الأقلام. أي وصف يصف العلاقة وصفًا صحيحًا؟',
     opts:['علاقة تناسبية وثابت التناسب '+M('4'), 'علاقة تناسبية وثابت التناسب '+M('10'), 'علاقة تناسبية وثابت التناسب '+M('5'), 'ليست علاقة تناسبية'],
-    ans:2,
-    table:{"head": ["عدد الأقلام", "4", "8", "12"], "rows": [["الثمن بالجنيه", "20", "40", "60"]]},
-    explain:'نقسم الثمن على العدد: '+M(F('20','4')+' = 5')+' و'+M(F('40','8')+' = 5')+'، فالنسبة ثابتة وتساوي '+M('5')+'، إذن العلاقة تناسبية وثابت التناسب 5.'
-  },
+    table:{"head": ["عدد الأقلام", "4", "8", "12"], "rows": [["الثمن بالجنيه", "20", "40", "60"]]}},
   { level:"medium", type:"num", pts:5,
     text:'ثمن 3 أقلام 27 جنيهًا. فكم جنيهًا ثمن 8 أقلام بالأسعار نفسها؟',
-    ans:["72"],
-    unit:"جنيهًا",
-    explain:'ثمن القلم الواحد '+M(F('27','3')+' = 9')+' جنيهًا، إذن ثمن 8 أقلام = '+M('8 × 9 = 72')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"medium", type:"num", pts:5,
     text:'مقياس رسم مخطط '+M('1 : 2000')+' والطول في المخطط 5 سم. فما الطول الحقيقي بالمتر؟',
-    ans:["100"],
-    unit:"متر",
-    explain:'الطول الحقيقي = '+M('5 × 2000 = 10000')+' سم، وبالتحويل إلى المتر: '+M(F('10000','100')+' = 100')+' متر.'
-  },
+    unit:"متر"},
   { level:"medium", type:"mcq", pts:5,
     text:'إذا كانت '+M('A = {4, 11, 12, 15}')+' و'+M('B = {6, 11, 12, 13}')+' فما المجموعة التي تعبّر عن '+M('A ∩ B')+'؟',
-    opts:[M('{11, 12}'), M('{4, 15}'), M('{4, 6, 11, 12, 13, 15}'), M('{11, 4, 15}')],
-    ans:0,
-    explain:'التقاطع '+M('A ∩ B')+' يضم العناصر المشتركة بين المجموعتين فقط، وهي '+M('{11, 12}')+'.'
-  },
+    opts:[M('{11, 12}'), M('{4, 15}'), M('{4, 6, 11, 12, 13, 15}'), M('{11, 4, 15}')]},
   { level:"medium", type:"num", pts:5,
     text:'إذا كانت '+M('c = 13')+' فما قيمة '+M('|4 − c|')+'؟',
-    ans:["9"],
-    unit:"",
-    explain:'نعوّض أولًا: '+M('4 − (13) = −9')+'، والقيمة المطلقة هي المسافة من الصفر، إذن '+M('|−9| = 9')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج:',
     math:M('(−6) × (−2) + (7) = ?'),
-    ans:["19"],
-    unit:"",
-    explain:'نبدأ بالضرب: '+M('(−6) × (−2) = 12')+'، ثم نجمع: '+M('12 + (7) = 19')+'.'
-  },
+    unit:""},
   { level:"medium", type:"num", pts:5,
     text:'أوجد ناتج الضرب في صورة كسر عشري: '+M(F('1','2')+' × '+F('3','10')),
-    ans:["0.15"],
-    unit:"",
-    explain:'نضرب البسط في البسط والمقام في المقام: '+M(F('1','2')+' × '+F('3','10')+' = '+F('3','20')+' = 0.15')+'.'
-  },
+    unit:""},
   { level:"hard", type:"num", pts:5,
     text:'قسّم شخص 360 جنيهًا بين أحمد وسارة بنسبة '+M('3 : 5')+'. فكم جنيهًا نصيب صاحب النصيب الأكبر؟',
-    ans:["225"],
-    unit:"جنيهًا",
-    explain:'مجموع الأجزاء = '+M('3 + 5 = 8')+'، وقيمة الجزء = '+M(F('360','8')+' = 45')+' جنيهًا، والنصيب الأكبر = '+M('5 × 45 = 225')+' جنيهًا.'
-  },
+    unit:"جنيهًا"},
   { level:"hard", type:"mcq", pts:5,
     text:'زاد سعر سلعة 25%، ثم انخفض السعر الجديد 25%. فما نسبة التغير الكلي عن السعر الأصلي؟',
-    opts:[M('50%'), M('0%'), M('−6.25%'), M('11.25%')],
-    ans:2,
-    explain:'نفرض السعر الأصلي 100 جنيه: بعد الزيادة = '+M('100 + 25 = 125')+'، وبعد الانخفاض = '+M('125 − 25% × 125 = 93.75')+'، فالتغير الكلي = '+M('93.75 − 100 = −6.25')+'، أي −6.25%.'
-  },
+    opts:[M('50%'), M('0%'), M('−6.25%'), M('11.25%')]},
   { level:"hard", type:"num", pts:5,
     text:'مخطط لحديقة مستطيلة بعداها 9 سم و4 سم، وكل 1 سم في المخطط يمثل 5 أمتار في الحقيقة. فما محيط الحديقة الحقيقي بالمتر؟',
-    ans:["130"],
-    unit:"متر",
-    explain:'محيط المخطط = '+M('2 × (9 + 4) = 26')+' سم، والمحيط الحقيقي = '+M('26 × 5 = 130')+' مترًا.'
-  },
+    unit:"متر"},
   { level:"hard", type:"num", pts:5,
     text:'في فصل عدد طلابه 25 طالبًا، يشترك 20 طالبًا في النشاط الرياضي و9 في النشاط الفني و4 في النشاطين معًا. فما عدد الطلاب المشتركين في نشاط واحد على الأقل؟',
-    ans:["25"],
-    unit:"طالبًا",
-    explain:'عدد المشتركين في نشاط واحد على الأقل = '+M('20 + 9 − 4 = 25')+'، لأن الطلاب المشتركين في النشاطين حُسبوا مرتين، فنطرح عددهم مرة واحدة.'
-  },
+    unit:"طالبًا"},
   { level:"hard", type:"num", pts:5,
     text:'كانت درجة الحرارة في أحد الأيام 8°، ثم انخفضت 13 درجات. فما درجة الحرارة الجديدة؟',
-    ans:["-5"],
-    unit:"°",
-    explain:'الانخفاض يعني الطرح: '+M('8 − 13 = −5')+'، فدرجة الحرارة الجديدة '+M('−5°')+'.'
-  },
+    unit:"°"},
   { level:"hard", type:"num", pts:5,
     text:'مع سمر 300 جنيهًا، أنفقت '+M(F('5','10'))+' المبلغ. فكم جنيهًا أنفقت؟',
-    ans:["150"],
-    unit:"جنيهًا",
-    explain:'نقسم المبلغ على المقام ثم نضرب في البسط: '+M(F('300','10')+' = 30')+'، ثم '+M('30 × 5 = 150')+' جنيهًا.'
-  }
+    unit:"جنيهًا"}
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -893,6 +833,7 @@ function render(){
    المؤقّت (محسوب من وقت نهائي حقيقي، فلا يتوقف ولا يتكرر)
    ============================================================ */
 function startTimer(){
+  try{ ensureToken(); }catch(e){}
   if(state.timerId) return;               // يمنع تشغيل مؤقتين معًا
   if(!(state.deadline > 0)) state.deadline = Date.now() + Math.max(0, state.left) * 1000;
   state.left = Math.max(0, Math.round((state.deadline - Date.now())/1000));
@@ -914,13 +855,47 @@ function updateTimerUI(){
   t.classList.toggle('low', state.left <= 120);
 }
 
+/* ===== توكن المحاولة + التصحيح على السيرفر ===== */
+const API_URL = 'https://script.google.com/macros/s/AKfycbyrprenKMC7A1UBLgSDbQMub6wXm0E-kgvno3DTGk1sAIHCZeWwFKY4nbj5_xaIvE4/exec';
+const EXAM_ID = 'p1-c05';
+let ATTEMPT_TOKEN = null, TOKEN_PENDING = null;
+function ensureToken(){
+  if(ATTEMPT_TOKEN) return Promise.resolve(ATTEMPT_TOKEN);
+  if(TOKEN_PENDING) return TOKEN_PENDING;
+  const u = API_URL + (API_URL.indexOf('?') >= 0 ? '&' : '?') + 'action=start&exam=' + encodeURIComponent(EXAM_ID);
+  TOKEN_PENDING = fetch(u, {method:'GET', redirect:'follow'})
+    .then(r => r.json())
+    .then(d => { if(d && d.ok && d.token) ATTEMPT_TOKEN = d.token; return ATTEMPT_TOKEN; })
+    .catch(() => null)
+    .finally(() => { TOKEN_PENDING = null; });
+  return TOKEN_PENDING;
+}
+function submitToServer(){
+  ensureToken().then(tok => {
+    if(!tok){ state.submitted = false; state.submitting = false; render(); return; }
+    const payload = {exam: EXAM_ID, token: tok, answers: {}};
+    QUESTIONS.forEach((q, k) => { const v = state.answers[k]; if(answered(v)) payload.answers[String(k+1)] = v; });
+    fetch(API_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload), redirect:'follow'})
+      .then(r => r.text())
+      .then(txt => {
+        const data = JSON.parse(txt);
+        if(!data || data.ok !== true) throw new Error('server');
+        (data.items || []).forEach(it => {
+          const q = QUESTIONS[Number(it.id) - 1];
+          if(!q) return;
+          if(it.a !== undefined && it.a !== null) q.ans = it.a;
+          if(it.e) q.explain = it.e;
+        });
+        state.submitted = true; stopTimer(); storageClear(); state.screen = 'result'; render();
+      })
+      .catch(() => { state.submitted = false; state.submitting = false; render(); });
+  });
+}
 function submit(auto){
   if(state.submitted) return;
-  state.submitted = true;
+  state.submitting = true;
   stopTimer();
-  storageClear();
-  state.screen = 'result';
-  render();
+  submitToServer();
 }
 
 function resetAll(){
