@@ -1343,11 +1343,15 @@ var memStore = {};
 function pGet(k){ try{ return localStorage.getItem(k); }catch(e){ try{ return sessionStorage.getItem(k); }catch(e2){ return memStore[k]===undefined?null:memStore[k]; } } }
 function pSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){ try{ sessionStorage.setItem(k,v); }catch(e2){ memStore[k]=v; } } }
 function withTimeout(url, opts){
-  var c = (typeof AbortController!=='undefined') ? new AbortController() : null;
-  var t = setTimeout(function(){ if(c) c.abort(); }, 20000);
-  opts = opts || {}; if(c) opts.signal = c.signal;
-  return fetch(url, opts).then(function(r){ clearTimeout(t); return r.json(); },
-                               function(e){ clearTimeout(t); throw e; });
+  function once(left){
+    var c = (typeof AbortController!=='undefined') ? new AbortController() : null;
+    var t = setTimeout(function(){ if(c) c.abort(); }, 20000);
+    var o = {}; for(var k in (opts||{})) o[k] = opts[k];
+    if(c) o.signal = c.signal;
+    return fetch(url, o).then(function(r){ clearTimeout(t); return r.json(); },
+      function(e){ clearTimeout(t); if(left > 0){ return once(left - 1); } throw e; });
+  }
+  return once(1);
 }
 function api(params){
   return withTimeout(SERVICE_URL + '?' + Object.keys(params).map(function(k){
@@ -1367,7 +1371,11 @@ var ERR = {
 ERR.IDENTITY = ERR.IDENTITY_MISMATCH;
 function errText(r, e){
   if(r && r.error && ERR[r.error]) return ERR[r.error];
-  return e ? 'مفيش اتصال بالإنترنت. اتأكد من الشبكة وجرّب تاني.' : 'حصل خطأ، جرّب تاني.';
+  if(e){
+    var off = (typeof navigator !== 'undefined' && navigator.onLine === false);
+    return off ? 'مفيش اتصال بالإنترنت. اتأكد من الشبكة وجرّب تاني.' : ERR.BUSY;
+  }
+  return 'حصل خطأ، جرّب تاني.';
 }
 
 /* ---------- الجلسة ---------- */
