@@ -430,7 +430,7 @@ const QUESTIONS = [
 
   { type: "num", tag: "إجابة رقم", text: "مجموع درجات 5 طلاب 45 درجة. ما الوسط الحسابي لدرجاتهم؟", ans: 9, unit: "درجة", explain: "الوسط الحسابي = مجموع الدرجات مقسومًا على عدد الطلاب = <span class=\"frac\"><span class=\"num\">45</span><span class=\"den\">5</span></span> = <span class=\"m\" dir=\"ltr\">9</span>.", n: 2, pts: 10 },
 
-  { type: "word", tag: "إجابة كلمة", text: "بعد ترتيب البيانات تصاعديًا، ما اسم القيمة التي تقع في المنتصف؟", accept: ["الوسيط", "وسيط"], explain: "القيمة الوسطى بعد الترتيب تُسمّى الوسيط.", n: 3, pts: 10 },
+  { type: "word", tag: "إجابة كلمة", text: "بعد ترتيب البيانات تصاعديًا، ما اسم القيمة التي تقسم البيانات إلى نصفين متساويين؟", accept: ["الوسيط", "وسيط"], explain: "القيمة الوسطى بعد الترتيب تُسمّى الوسيط.", n: 3, pts: 10 },
 
   { type: "match", tag: "توصيل", text: "وصّل كل عبارة في العمود (أ) بقيمتها في العمود (ب).", left: ["قيمة <span class=\"m\" dir=\"ltr\">3x + 5</span> عندما <span class=\"m\" dir=\"ltr\">x = 2</span>", "مساحة مربع طول ضلعه 4 سم", "قيمة 2<sup>5</sup>", "محيط مثلث أضلاعه <span class=\"m\" dir=\"ltr\">3, 4, 5</span> سم"], right: ["16", "12", "11", "32"], ans: [2, 0, 3, 1], explain: "قيمة المقدار = <span class=\"m\" dir=\"ltr\">3×2+5 = 11</span>، ومساحة المربع = <span class=\"m\" dir=\"ltr\">4×4 = 16</span>، وقيمة <span class=\"m\" dir=\"ltr\">2⁵ = 32</span>، والمحيط = <span class=\"m\" dir=\"ltr\">3+4+5 = 12</span>.", n: 4, pts: 10 },
 
@@ -438,7 +438,7 @@ const QUESTIONS = [
 
   { type: "tf", tag: "صح أو خطأ مع التصحيح", text: "حدّد صحة العبارة التالية:<div class=\"stmt\"><span class=\"m\" dir=\"ltr\">(−7) + 3 = −10</span></div>", ans: false, fix: [{ t: "الناتج يساوي <span class=\"m\" dir=\"ltr\">−4</span>.", ok: true }, { t: "الناتج يساوي <span class=\"m\" dir=\"ltr\">10</span>.", ok: false }, { t: "الناتج يساوي <span class=\"m\" dir=\"ltr\">−21</span>.", ok: false }], explain: "عددان مختلفان في الإشارة: نطرح ونأخذ إشارة الأكبر، فيكون الناتج <span class=\"m\" dir=\"ltr\">−4</span>.", n: 6, pts: 10 },
 
-  { type: "fig", tag: "اختر الشكل الصح", text: "أي الأشكال التالية يمثّل مثلثًا قائم الزاوية؟", figs: ["right", "equilateral", "obtuse", "acute"], ans: 0, explain: "المثلث القائم به زاوية قائمة (90)، وعلامتها المربع الصغير في الركن.", n: 7, pts: 10 },
+  { type: "fig", tag: "اختر الشكل الصح", text: "أي الأشكال التالية يمثّل مثلثًا قائم الزاوية؟", figs: ["right", "equilateral", "obtuse", "acute"], ans: 0, explain: "المثلث القائم به زاوية قائمة <span class=\"m\" dir=\"ltr\">90°</span>، وعلامتها المربع الصغير في الركن.", n: 7, pts: 10 },
 
   { type: "reason", tag: "أي تعليل صح؟", text: "المجموعة <span class=\"m\" dir=\"ltr\">2, 4, 6, 8</span> وسطها الحسابي <span class=\"m\" dir=\"ltr\">5</span>. أضفنا العدد <span class=\"m\" dir=\"ltr\">10</span> فصار الوسط <span class=\"m\" dir=\"ltr\">6</span>. أي التعليلات التالية هو السبب الصحيح لزيادة الوسط؟", opts: ["لأن العدد المضاف أكبر من الوسط القديم، فرفع مجموع البيانات.", "لأن عدد البيانات زاد، وأي زيادة في العدد ترفع الوسط.", "لأن الوسط الحسابي يتضاعف كلما أضفنا عددًا.", "لأن العدد 10 عدد زوجي والوسط القديم 5."], ans: 0, explain: "الوسط يتأثر بمجموع البيانات: إضافة قيمة أكبر من الوسط ترفع المجموع فيرتفع الوسط، ولو أضفنا قيمة أصغر من الوسط لانخفض.", n: 8, pts: 10 },
 
@@ -455,26 +455,26 @@ const STORE_KEY = 'tabari-review-p1-2026-12-28';
 
 /* ================= أشكال ================= */
 function figSVG(kind){
-  const s = 'stroke="#1A0B2E" stroke-width="2.6" fill="rgba(58,24,92,.08)" stroke-linejoin="round"';
+  const T = 'stroke="#1A0B2E" stroke-width="2.6" fill="rgba(58,24,92,.07)" stroke-linejoin="round"';
+  const K = 'stroke="#b8232b" stroke-width="2" fill="none" stroke-linecap="round"';
   let g = '';
-  if(kind==='right'){
-    g = '<polygon points="16,74 16,18 96,74" '+s+'/>'
-      + '<path d="M16,62 L28,62 L28,74" fill="none" stroke="#b8232b" stroke-width="2.2"/>'
-      + '<path d="M60,64 a6,6 0 0 1 -6,-6" fill="none" stroke="#b8232b" stroke-width="1.6" opacity="0"/>';
-  } else if(kind==='equilateral'){
-    g = '<polygon points="18,74 102,74 60,24" '+s+'/>'
-      + '<path d="M40,74 l0,-5 M44,74 l0,-5" stroke="#b8232b" stroke-width="1.8"/>'
-      + '<path d="M78,49 l5,-3 M80,53 l5,-3" stroke="#b8232b" stroke-width="1.8"/>'
-      + '<path d="M60,74 l0,-5 M56,74 l0,-5" stroke="#b8232b" stroke-width="1.8"/>';
-  } else if(kind==='obtuse'){
-    g = '<polygon points="12,74 106,74 92,30" '+s+'/>'
-      + '<path d="M92,74 a10,10 0 0 0 -3,-9" fill="none" stroke="#b8232b" stroke-width="1.6" opacity="0"/>';
+  if(kind === 'right'){
+    g = '<polygon points="18,74 18,18 98,74" ' + T + '/>'
+      + '<path d="M18,60 L32,60 L32,74" ' + K + '/>';
+  } else if(kind === 'equilateral'){
+    g = '<polygon points="18,74 102,74 60,25" ' + T + '/>'
+      + '<path d="M60,79 L60,69" ' + K + '/>'
+      + '<path d="M35.8,46.7 L42.2,52.3" ' + K + '/>'
+      + '<path d="M77.8,52.3 L84.2,46.7" ' + K + '/>';
+  } else if(kind === 'obtuse'){
+    g = '<polygon points="12,74 108,74 60,42" ' + T + '/>'
+      + '<path d="M48.4,49.8 Q60,57.5 71.6,49.8" ' + K + '/>';
   } else {
-    g = '<polygon points="26,74 94,74 60,20" '+s+'/>'
-      + '<path d="M43,47 l0,-6 M47,47 l0,-6" stroke="#b8232b" stroke-width="1.8"/>'
-      + '<path d="M77,47 l0,-6 M73,47 l0,-6" stroke="#b8232b" stroke-width="1.8"/>';
+    g = '<polygon points="26,74 94,74 60,22" ' + T + '/>'
+      + '<path d="M40.2,46.1 L45.8,50.9" ' + K + '/>'
+      + '<path d="M74.2,50.9 L79.8,46.1" ' + K + '/>';
   }
-  return '<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">'+g+'</svg>';
+  return '<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">' + g + '</svg>';
 }
 
 /* ================= حالة ================= */

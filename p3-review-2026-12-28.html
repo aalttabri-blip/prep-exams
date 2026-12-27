@@ -428,11 +428,11 @@ const P  = (b,e) => b+'<sup>'+e+'</sup>';
 const QUESTIONS = [
   { type: "mcq", tag: "اختيار من متعدد", text: "في مثلث قائم الزاوية طول ضلعيه 6 سم و 8 سم. ما طول الوتر؟", opts: ["10", "12", "14", "9"], ans: 0, explain: "بنظرية فيثاغورس: مربع الوتر = <span class=\"m\" dir=\"ltr\">36 + 64 = 100</span>، فالوتر = <span class=\"m\" dir=\"ltr\">10</span> سم.", n: 1, pts: 10 },
 
-  { type: "num", tag: "إجابة رقم", text: "ما قيمة جذر <span class=\"m\" dir=\"ltr\">144</span>؟", ans: 12, explain: "لأن <span class=\"m\" dir=\"ltr\">12 × 12 = 144</span>.", n: 2, pts: 10 },
+  { type: "num", tag: "إجابة رقم", text: "ما قيمة <span class=\"rt\">√<span class=\"rb\">144</span></span>؟", ans: 12, explain: "لأن <span class=\"m\" dir=\"ltr\">12 × 12 = 144</span>.", n: 2, pts: 10 },
 
   { type: "word", tag: "إجابة كلمة", text: "ما اسم النظرية التي تربط أضلاع المثلث القائم: مربع الوتر يساوي مجموع مربعي الضلعين الآخرين؟", accept: ["فيثاغورس", "نظرية فيثاغورس"], explain: "هي نظرية فيثاغورس، وتُستخدم لإيجاد طول ضلع مجهول في المثلث القائم.", n: 3, pts: 10 },
 
-  { type: "match", tag: "توصيل", text: "وصّل كل عبارة في العمود (أ) بقيمتها في العمود (ب).", left: ["<span class=\"m\" dir=\"ltr\">2</span> أس 3 × <span class=\"m\" dir=\"ltr\">2</span> أس 2", "جذر <span class=\"m\" dir=\"ltr\">81</span>", "الوسط الحسابي للعددين <span class=\"m\" dir=\"ltr\">12</span> و <span class=\"m\" dir=\"ltr\">18</span>", "قيمة <span class=\"m\" dir=\"ltr\">(−5) + 12</span>"], right: ["9", "7", "32", "15"], ans: [2, 0, 3, 1], explain: "نجمع الأسس عند الضرب في نفس الأساس: <span class=\"m\" dir=\"ltr\">2⁵ = 32</span>، وجذر 81 = <span class=\"m\" dir=\"ltr\">9</span>، والوسط = <span class=\"m\" dir=\"ltr\">30</span> مقسومًا على <span class=\"m\" dir=\"ltr\">2</span> = <span class=\"m\" dir=\"ltr\">15</span>، و<span class=\"m\" dir=\"ltr\">−5 + 12 = 7</span>.", n: 4, pts: 10 },
+  { type: "match", tag: "توصيل", text: "وصّل كل عبارة في العمود (أ) بقيمتها في العمود (ب).", left: ["<span class=\"m\" dir=\"ltr\">2<sup>3</sup> × 2<sup>2</sup></span>", "<span class=\"rt\">√<span class=\"rb\">81</span></span>", "الوسط الحسابي للعددين <span class=\"m\" dir=\"ltr\">12</span> و <span class=\"m\" dir=\"ltr\">18</span>", "قيمة <span class=\"m\" dir=\"ltr\">(−5) + 12</span>"], right: ["9", "7", "32", "15"], ans: [2, 0, 3, 1], explain: "نجمع الأسس عند الضرب في نفس الأساس: <span class=\"m\" dir=\"ltr\">2<sup>5</sup> = 32</span>، و<span class=\"rt\">√<span class=\"rb\">81</span></span> = <span class=\"m\" dir=\"ltr\">9</span>، والوسط = <span class=\"m\" dir=\"ltr\">30</span> مقسومًا على <span class=\"m\" dir=\"ltr\">2</span> = <span class=\"m\" dir=\"ltr\">15</span>، و<span class=\"m\" dir=\"ltr\">−5 + 12 = 7</span>.", n: 4, pts: 10 },
 
   { type: "order", tag: "رتّب الخطوات", text: "رتّب خطوات إيجاد طول ضلع مجهول باستخدام التشابه.", steps: ["نتأكد أن المثلثين متشابهان من تساوي زاويتين متناظرتين.", "نكتب تناسبًا بين الأضلاع المتناظرة.", "نضرب ضربًا تبادليًا للتخلص من المقامات.", "نقسم على معامل الطول المجهول ونكتب الناتج."], show: [2, 0, 3, 1], explain: "التشابه أولًا، ثم التناسب بين الأضلاع المتناظرة، ثم الحل الجبري للمعادلة.", n: 5, pts: 10 },
 
@@ -444,7 +444,7 @@ const QUESTIONS = [
 
   { type: "mcq", tag: "اختيار من متعدد", text: "ما ناتج <span class=\"m\" dir=\"ltr\">(2³)²</span>؟", opts: ["32", "12", "16", "64"], ans: 3, explain: "قوة القوة نضرب الأسس: <span class=\"m\" dir=\"ltr\">3 × 2 = 6</span>، ثم <span class=\"m\" dir=\"ltr\">2⁶ = 64</span>.", n: 9, pts: 10 },
 
-  { type: "hard", tag: "السؤال الأصعب", text: "ما مجموع قياسات الزوايا الداخلية لمضلع خماسي؟", opts: ["540", "360", "720", "180"], ans: 0, explain: "مجموع الزوايا = <span class=\"m\" dir=\"ltr\">(n − 2) × 180</span> = <span class=\"m\" dir=\"ltr\">3 × 180 = 540</span> درجة.", n: 10, pts: 10 }
+  { type: "hard", tag: "السؤال الأصعب", text: "ما مجموع قياسات الزوايا الداخلية لمضلع خماسي؟", opts: ["540", "360", "720", "180"], ans: 0, explain: "مجموع الزوايا = <span class=\"m\" dir=\"ltr\">(n − 2) × 180°</span> = <span class=\"m\" dir=\"ltr\">3 × 180° = 540°</span>.", n: 10, pts: 10 }
 ];
 
 const TOTAL_PTS = QUESTIONS.reduce((a,q)=>a+q.pts,0);
@@ -455,26 +455,26 @@ const STORE_KEY = 'tabari-review-p3-2026-12-28';
 
 /* ================= أشكال ================= */
 function figSVG(kind){
-  const s = 'stroke="#1A0B2E" stroke-width="2.6" fill="rgba(58,24,92,.08)" stroke-linejoin="round"';
+  const T = 'stroke="#1A0B2E" stroke-width="2.6" fill="rgba(58,24,92,.07)" stroke-linejoin="round"';
+  const K = 'stroke="#b8232b" stroke-width="2" fill="none" stroke-linecap="round"';
   let g = '';
-  if(kind==='right'){
-    g = '<polygon points="16,74 16,18 96,74" '+s+'/>'
-      + '<path d="M16,62 L28,62 L28,74" fill="none" stroke="#b8232b" stroke-width="2.2"/>'
-      + '<path d="M60,64 a6,6 0 0 1 -6,-6" fill="none" stroke="#b8232b" stroke-width="1.6" opacity="0"/>';
-  } else if(kind==='equilateral'){
-    g = '<polygon points="18,74 102,74 60,24" '+s+'/>'
-      + '<path d="M40,74 l0,-5 M44,74 l0,-5" stroke="#b8232b" stroke-width="1.8"/>'
-      + '<path d="M78,49 l5,-3 M80,53 l5,-3" stroke="#b8232b" stroke-width="1.8"/>'
-      + '<path d="M60,74 l0,-5 M56,74 l0,-5" stroke="#b8232b" stroke-width="1.8"/>';
-  } else if(kind==='obtuse'){
-    g = '<polygon points="12,74 106,74 92,30" '+s+'/>'
-      + '<path d="M92,74 a10,10 0 0 0 -3,-9" fill="none" stroke="#b8232b" stroke-width="1.6" opacity="0"/>';
+  if(kind === 'right'){
+    g = '<polygon points="18,74 18,18 98,74" ' + T + '/>'
+      + '<path d="M18,60 L32,60 L32,74" ' + K + '/>';
+  } else if(kind === 'equilateral'){
+    g = '<polygon points="18,74 102,74 60,25" ' + T + '/>'
+      + '<path d="M60,79 L60,69" ' + K + '/>'
+      + '<path d="M35.8,46.7 L42.2,52.3" ' + K + '/>'
+      + '<path d="M77.8,52.3 L84.2,46.7" ' + K + '/>';
+  } else if(kind === 'obtuse'){
+    g = '<polygon points="12,74 108,74 60,42" ' + T + '/>'
+      + '<path d="M48.4,49.8 Q60,57.5 71.6,49.8" ' + K + '/>';
   } else {
-    g = '<polygon points="26,74 94,74 60,20" '+s+'/>'
-      + '<path d="M43,47 l0,-6 M47,47 l0,-6" stroke="#b8232b" stroke-width="1.8"/>'
-      + '<path d="M77,47 l0,-6 M73,47 l0,-6" stroke="#b8232b" stroke-width="1.8"/>';
+    g = '<polygon points="26,74 94,74 60,22" ' + T + '/>'
+      + '<path d="M40.2,46.1 L45.8,50.9" ' + K + '/>'
+      + '<path d="M74.2,50.9 L79.8,46.1" ' + K + '/>';
   }
-  return '<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">'+g+'</svg>';
+  return '<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">' + g + '</svg>';
 }
 
 /* ================= حالة ================= */
